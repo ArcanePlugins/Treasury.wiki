@@ -21,3 +21,7 @@ This page is temporary. It will receive a significant improvement once it is rea
 * `treasury.command.treasury.reload`
   * Gives user the ability to run the `/treasury reload` command.
   * Default: given to operators only.
+
+# Commands
+
+To see a description of each command in Treasury, please see the [Commands](https://github.com/lokka30/Treasury/wiki/Commands/) Wiki page.
