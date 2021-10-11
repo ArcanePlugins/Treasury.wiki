@@ -1,18 +1,18 @@
 # 🙋‍♂️ Who made Treasury possible?
 
-### 😎 Maintainers:
+### 💻 Maintainers:
 
 * [lokka30](https://github.com/lokka30)
 
-### 💻 Code Contributors:
+### 🙋‍♂️ Contributors:
 
-* N/A.
-
-### 🔍 Code Reviewers:
+Through PRs, suggestions and/or code review, these individuals made possible what Treasury is today!
 
 * [Hugo5551#4042](https://www.discord.com)
 * [Articdive](https://github.com/Articdive)
 * [kumpelblase2](https://www.spigotmc.org/members/kumpelblase2.14245/)
+* [Geolykt](https://github.com/Geolykt)
+* [MrNemo64](https://github.com/MrNemo64)
 
 ### 💵 Donators:
 
