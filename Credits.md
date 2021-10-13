@@ -13,6 +13,8 @@ Through PRs, suggestions and/or code review, these individuals made possible wha
 * [kumpelblase2](https://www.spigotmc.org/members/kumpelblase2.14245/)
 * [Geolykt](https://github.com/Geolykt)
 * [MrNemo64](https://github.com/MrNemo64)
+* [Jikoo](https://www.spigotmc.org/members/jikoo.514/)
+* [NoahvdAa](https://github.com/NoahvdAa)
 
 ### 💵 Donators:
 
