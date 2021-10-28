@@ -15,6 +15,7 @@ Through PRs, suggestions and/or code review, these individuals made possible wha
 * [Geolykt](https://github.com/Geolykt)
 * [MrNemo64](https://github.com/MrNemo64)
 * [NoahvdAa](https://github.com/NoahvdAa)
+* (and the maintainers of course).
 
 ### 💵 Donators:
 
