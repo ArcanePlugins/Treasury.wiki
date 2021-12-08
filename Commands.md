@@ -3,21 +3,49 @@
 <table>
     <tr>
         <th>Page Completion</th>
-        <th>Last Modified</th>
+        <th>Valid as of</th>
         <th>Notes</th>
     </tr>
     <tr>
-        <td>🟢 95%</td>
+        <td>🟢 100%</td>
         <td>v1.0.0</td>
-        <td>The link to Treasury's SpigotMC page is unavailable.</td>
+        <td>N/A</td>
     </tr>
 </table>
 
-***
+# Command List
 
-# List
+**Note:** Permissions are listed on the [Permissions](https://github.com/lokka30/Treasury/wiki/Permissions/) Wiki page.
 
-...
-
-# Permissions
-To see what each command's permission requirements are, please see the [Permissions](https://github.com/lokka30/Treasury/wiki/Permissions/) Wiki page.
+<table>
+    <tr>
+        <th>Command</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td colspan="2">Treasury Plugin</td>
+    </tr>
+    <tr>
+        <td><code>/treasury help</code></td>
+        <td>View a list of commands that Treasury provides.</td>
+    </tr>
+    <tr>
+        <td><code>/treasury reload</code></td>
+        <td>Re-loads Treasury's configuration files, making any changes to the file since starup or the last reload now apply to the plugin.</td>
+    </tr>
+    <tr>
+        <td><code>/treasury info</code></td>
+        <td>Prints a list of information about the Treasury plugin, e.g., what version is installed.</td>
+    </tr>
+    <tr>
+        <td colspan="2">Treasury Economy</td>
+    </tr>
+    <tr>
+        <td><code>/treasury economy info</code></td>
+        <td>Prints a list of information about the primary economy provider installed on the server.</td>
+    </tr>
+    <tr>
+        <td><code>/treasury economy migrate <providerFrom> <providerTo></code></td>
+        <td>Attempts to migrate all of the accounts data from one economy provider to another.</td>
+    </tr>
+</table>
