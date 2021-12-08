@@ -1,6 +1,17 @@
-# Warning
+# Page Information
 
-This page is temporary. It will receive a significant improvement once it is ready for release.
+<table>
+    <tr>
+        <th>Page Completion</th>
+        <th>Valid as of</th>
+        <th>Notes</th>
+    </tr>
+    <tr>
+        <td>🔴 ??%</td>
+        <td>Pre-release</td>
+        <td>This page has not been updated to use the proposed commands list in the Commands wiki page yet.</td>
+    </tr>
+</table>
 
 # List
 
