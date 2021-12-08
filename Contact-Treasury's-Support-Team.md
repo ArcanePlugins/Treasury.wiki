@@ -24,8 +24,11 @@ Please consider picking one of the [ways you can support the development of Trea
 Support is available via these methods; this list ordered in our preference:
 
 * [🟢 Join the ArcanePlugins Discord Server](https://www.discord.io/arcaneplugins), ask in the `#help-chat` or go to `#create-a-ticket`.
+  * Best choice for most users.
 * [🟢 Create a post on our Issue Tracker](https://github.com/lokka30/Treasury/issues).
+  * Best choice for experienced users.
 * [🟠 PM @lokka30 on SpigotMC.org](https://www.spigotmc.org/conversations/add?to=lokka30).
+  * Limited support available through this method.
 
 # Reviews Section Misuse
 
