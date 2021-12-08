@@ -1,11 +1,26 @@
-# 🙋‍♂️ Who made Treasury possible?
+# Page Information
 
-### 💻 Maintainers:
+<table>
+    <tr>
+        <th>Page Completion</th>
+        <th>Valid as of</th>
+        <th>Notes</th>
+    </tr>
+    <tr>
+        <td>🟢 100%</td>
+        <td>v1.0.0</td>
+        <td>None</td>
+    </tr>
+</table>
+
+# Who made Treasury possible?
+
+## 💻 Maintainers:
 
 * [lokka30](https://github.com/lokka30)
 * [Jikoo](https://www.spigotmc.org/members/jikoo.514/)
 
-### 🙋‍♂️ Contributors:
+## 🙋‍♂️ Contributors:
 
 Through PRs, suggestions and/or code review, these individuals made possible what Treasury is today!
 
@@ -22,6 +37,6 @@ A ⭐ beside a name denotes those who have contributed an exemplary amount of co
 * [MrIvanPlays](https://github.com/MrIvanPlays) ⭐
 * Treasury's maintainers, listed above. ⭐
 
-### 🤝 Supporters
+## 🤝 Supporters
 
 A big thank you to everyone who has [supported the development of Treasury](https://github.com/lokka30/Treasury/wiki/Support-Treasury-Development). Be it leaving a review, starring our repository, donating and whatnot, you are all awesome. ;)
