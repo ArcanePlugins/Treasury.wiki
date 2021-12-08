@@ -8,7 +8,7 @@
     </tr>
     <tr>
         <td>🔴 10%</td>
-        <td>v1.0.0</td>
+        <td>Pre-release</td>
         <td>Work in progress.</td>
     </tr>
 </table>
