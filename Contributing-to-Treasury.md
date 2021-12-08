@@ -76,7 +76,7 @@ if(true)
 
 Do not blindly allow your IDE to automatically fix warnings in the resource. Some things are meant to be but your IDE will complain about it, such as config variables which are *not* `final` on purpose.
 
-Do not use `Reformat Code` or `Rearrange Code` in IntelliJ! (Or equivalent in other IDEs.)
+Do not use `Reformat Code` or `Rearrange Code` in IntelliJ! (Or equivalent in other IDEs.) Definitely use `Optimize Imports` if you're sure it's choosing the correct imports (check before you commit).
 
 ## Is that all!?
 
