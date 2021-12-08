@@ -15,8 +15,6 @@
 
 # Command List
 
-**Note:** Permissions are listed on the [Permissions](https://github.com/lokka30/Treasury/wiki/Permissions/) Wiki page.
-
 <table>
     <tr>
         <th>Command</th>
@@ -49,3 +47,6 @@
         <td>Attempts to migrate all of the accounts data from one economy provider to another.</td>
     </tr>
 </table>
+
+# Treasury commands require certain permissions
+View these permissions on the [Permissions Wiki Page](https://github.com/lokka30/Treasury/wiki/Permissions/).
