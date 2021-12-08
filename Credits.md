@@ -9,16 +9,18 @@
 
 Through PRs, suggestions and/or code review, these individuals made possible what Treasury is today!
 
+A ⭐ beside a name denotes those who have contributed an exemplary amount of code addition and review.
+
 (Each new contributor is added to this list)
 
 * [Hugo5551#4042](https://www.discord.com)
 * [Articdive](https://github.com/Articdive)
 * [kumpelblase2](https://www.spigotmc.org/members/kumpelblase2.14245/)
-* [Geolykt](https://github.com/Geolykt)
-* [MrNemo64](https://github.com/MrNemo64)
+* [Geolykt](https://github.com/Geolykt) ⭐
+* [MrNemo64](https://github.com/MrNemo64) ⭐
 * [NoahvdAa](https://github.com/NoahvdAa)
-* [MrIvanPlays](https://github.com/MrIvanPlays)
-* Treasury's maintainers, listed above.
+* [MrIvanPlays](https://github.com/MrIvanPlays) ⭐
+* Treasury's maintainers, listed above. ⭐
 
 ### 🤝 Supporters
 
