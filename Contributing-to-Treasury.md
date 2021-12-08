@@ -40,7 +40,7 @@ Please follow the Process below. We can't accept all contributions, as we mainta
 
 ## Star imports
 
-Don't use star imports - disable them in your IDE. For example, this is what **not** to do:
+Don't use star imports - disable them in your IDE. For example, this is what ***not*** to do:
 ```java
 import org.bukkit.*;
 ```
