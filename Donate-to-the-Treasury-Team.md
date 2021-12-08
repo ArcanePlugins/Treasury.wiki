@@ -7,15 +7,13 @@
         <th>Notes</th>
     </tr>
     <tr>
-        <td>🟠 33%</td>
+        <td>🟢 100%</td>
         <td>Pre-release</td>
-        <td>None</td>
+        <td>Only the maintainers and contributors who have opted in to supplying their donation information to this page are displayed here.</td>
     </tr>
 </table>
 
 # Donations
-
-⚠ Only the maintainers and contributors who have opted in to supplying their donation information to this page are displayed here.
 
 ## Maintainers
 
