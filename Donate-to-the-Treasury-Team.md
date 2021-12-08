@@ -1,17 +1,31 @@
-# Work in Progress
+# Page Information
 
-This page is work in progress. It will be significantly expanded upon prior to Treasury's release.
+<table>
+    <tr>
+        <th>Page Completion</th>
+        <th>Valid as of</th>
+        <th>Notes</th>
+    </tr>
+    <tr>
+        <td>🟠 33%</td>
+        <td>Pre-release</td>
+        <td>None</td>
+    </tr>
+</table>
 
-***
+# Donations
 
-# **[@lokka30](https://github.com/lokka30)**
-* Author and lead developer of Treasury.
+⚠ Only the maintainers and contributors who have opted in to supplying their donation information to this page are displayed here.
+
+## Maintainers
+
+### **[@lokka30](https://github.com/lokka30)**
+* I am the author of Treasury.
 * Links:
   * [Ko-fi.com](https://ko-fi.com/lokka30)
-    * Preferred platform.
+    * My preferred platform.
+    * Doesn't have monthly subscription donations.
   * [BuyMeACoffee.com](https://www.buymeacoffee.com/lokka30)
-    * Alternative platform, allowing monthly subscription donations as well.
+    * This platform can facilitate monthly subscription donations as well as one-time donations.
 
-***
-
-More links will be added as more users join the Treasury team.
+## Contributors
