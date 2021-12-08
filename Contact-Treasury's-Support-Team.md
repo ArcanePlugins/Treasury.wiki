@@ -1,29 +1,40 @@
-# Work in Progress
+# Page Information
 
-This page is temporary. It will receive a significant improvement once it is ready for release.
+<table>
+    <tr>
+        <th>Page Completion</th>
+        <th>Valid as of</th>
+        <th>Notes</th>
+    </tr>
+    <tr>
+        <td>🟢 100%</td>
+        <td>v1.0.0</td>
+        <td>N/A</td>
+    </tr>
+</table>
 
-# A quick note
+# Note
 
-Treasury - the built project, its source code, and its support - are provided to you completely free of charge.
+Treasury's quality support is provided at no cost to you, out of the Treasury team's free time.
 
-Please provide us with respect and patience when contacting us, as we are not paid in any form to maintain this resource. It is done out of our free time.
+Please consider picking one of the [ways you can support the development of Treasury](https://github.com/lokka30/Treasury/wiki/Support-Treasury-Development) in return for our service. 😄 
 
-If you appreciate what we do, please consider [donating to us](https://github.com/lokka30/Treasury/wiki/Donate-to-the-Treasury-Team). 🙂 
+# How to Contact Support
 
-# Where to contact us:
+Support is available via these methods; this list ordered in our preference:
 
-Support is available via these methods, ordered in our preference:
+* [Join the ArcanePlugins Discord Server](https://www.discord.io/arcaneplugins), ask in the `#help-chat` or go to `#create-a-ticket`.
+* [Create a post on our Issue Tracker](https://github.com/lokka30/Treasury/issues).
+* [PM @lokka30 on SpigotMC.org](https://www.spigotmc.org/conversations/add?to=lokka30).
 
-* [Join the ArcanePlugins Discord Server](https://www.discord.io/arcaneplugins), ask in the help-chat or create a ticket.
-* [Create a post on our Issue Tracker](https://github.com/lokka30/Treasury/issues)
-* [PM @lokka30 on SpigotMC.org](https://www.spigotmc.org/conversations/add?to=lokka30)
-
-# Why can't I use the reviews section?
+# Reviews Section Misuse
 
 Absolutely no support will be provided in Treasury's reviews section on SpigotMC.org - this includes bug reports, feature requests, questions, and so on. You must instead use one of three contact methods outlined above.
+
 Here's why:
 * The reviews section was **never** designed to facilitate support
 * It only allows one-way replies, preventing the user from updating their situation or explaining their issues further
-* Since this makes it impossible for us to help you, it is completely pointless to do this anyways
+* Only Treasury's author can reply to you, resulting in significantly slower response times
+* Message formatting is used very frequently in software support - the reviews section has no message formatting available
 
 Those who abuse the reviews section will receive none of our support thereon as a price of being ignorant. Under certain circumstances we can pardon this for individuals.
