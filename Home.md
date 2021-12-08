@@ -1,3 +1,7 @@
-Welcome to the Treasury wiki!
+![Treasury Logo](https://i.ibb.co/gPN6x5P/Treasury250.png)
 
-The Wiki will be completed prior to Treasury's release (if that ever happens). For now, information is documented in the repository's README.
+# Welcome to the Treasury Wiki!
+
+Our Wiki documents most of what there is to know about Treasury - installing it, developing with it, and so on.
+
+To navigate, please see the list of Wiki pages on the right sidebar.
