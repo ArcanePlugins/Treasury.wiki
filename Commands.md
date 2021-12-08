@@ -1,17 +1,23 @@
-# Warning
-This page is temporary. It will receive a significant improvement once it is ready for release.
+# Page Information
+
+<table>
+    <tr>
+        <th>Page Completion</th>
+        <th>Last Modified</th>
+        <th>Notes</th>
+    </tr>
+    <tr>
+        <td>🟢 95%</td>
+        <td>v1.0.0</td>
+        <td>The link to Treasury's SpigotMC page is unavailable.</td>
+    </tr>
+</table>
+
+***
 
 # List
-* `/treasury`
-  * Base command, does nothing on its own
-* `/treasury help`
-  * Prints a list of available commands to the user
-* `/treasury info`
-  * Prints a list of information about Treasury and whichever economy provider the server is using.
-* `/treasury migrate <providerFrom> <providerTo>`
-  * Attempts to migrate all account data from one economy provider to another.
-* `/treasury reload`
-  * Reloads `settings.yml` and `messages.yml`.
+
+...
 
 # Permissions
 To see what each command's permission requirements are, please see the [Permissions](https://github.com/lokka30/Treasury/wiki/Permissions/) Wiki page.
