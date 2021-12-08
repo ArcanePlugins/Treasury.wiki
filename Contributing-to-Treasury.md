@@ -38,12 +38,16 @@ Please follow the Process below. We can't accept all contributions, as we mainta
 
 # Guidelines
 
-* Don't use star imports - disable them in your IDE. For example, this is what **not** to do:
+## Star imports
+
+Don't use star imports - disable them in your IDE. For example, this is what **not** to do:
 ```java
 import org.bukkit.*;
 ```
 
-* For if-else statements, you must use curly braces (`{` and `}`) in its structure. For example, this is what ***not*** to do:
+## Curly braces in if-else statements
+
+For if-else statements, you must use curly braces (`{` and `}`) in its structure. For example, this is what ***not*** to do:
 ```java
 if(shouldDoSomething)
   doSomething();
@@ -51,4 +55,29 @@ else
   dontDoSomething();
 ```
 
-* More guidelines to come later on.
+## Starting curly braces on the same line
+
+With very few exceptions, starting curly braces should not be on its own line. For example, this is what you ***should*** do:
+```java
+if(true) {
+  hello();
+}
+```
+
+This is what you should ***not*** do:
+```java
+if(true)
+{
+  hello();
+}
+```
+
+## Automatic refactoring
+
+Do not blindly allow your IDE to automatically fix warnings in the resource. Some things are meant to be but your IDE will complain about it, such as config variables which are *not* `final` on purpose.
+
+Do not use `Reformat Code` or `Rearrange Code` in IntelliJ! (Or equivalent in other IDEs.)
+
+## Is that all!?
+
+Not really - it's unfeasible for us to cover every single thing, so we're adding entries as we spot them. So long you're using common sense + standard Java programming principles such as `camelCase` for method names etc, there is a very low chance your code will have any problems here.
