@@ -20,9 +20,6 @@ Through PRs, suggestions and/or code review, these individuals made possible wha
 * [MrIvanPlays](https://github.com/MrIvanPlays)
 * Treasury's maintainers, listed above.
 
-### 💵 Donators
+### 🤝 Supporters
 
-A big thank you to everyone who has donated to the Treasury maintainers! ♥
-Although it is too difficult to list everyone's names here,
-many donators have opted to receive a role and/or public thank-you on our
-[Discord Server](https://www.discord.io/arcaneplugins). 😉
+A big thank you to everyone who has [supported the development of Treasury](https://github.com/lokka30/Treasury/wiki/Support-Treasury-Development). Be it leaving a review, starring our repository, donating and whatnot, you are all awesome. ;)
