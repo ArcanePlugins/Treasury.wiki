@@ -3,6 +3,9 @@
 ***
 
 # 📦 Treasury Project
+
+Information about the Treasury project, in general.
+
 * ~~**[🤔 What is Treasury?]()**~~ (N/A)
 * **[😄 Contacting Treasury's Team](https://github.com/lokka30/Treasury/wiki/Contact-Treasury's-Support-Team)**
 * **[🤝 Who made Treasury possible?](https://github.com/lokka30/Treasury/wiki/Credits)**
@@ -11,6 +14,9 @@
 * **[💸 Support Treasury's Development](https://github.com/lokka30/Treasury/wiki/Support-Treasury-Development)**
 
 # 🔌 Treasury Plugin
+
+Information about the Treasury plugin: documentation for server owners.
+
 * ~~**[🚥 Compatibility]()**~~ (N/A)
 * **[🔌 Installation](https://github.com/lokka30/Treasury/wiki/Installing-Treasury)**
 * **[👉 Commands](https://github.com/lokka30/Treasury/wiki/Commands)**
@@ -20,6 +26,9 @@
   * ~~**[🔧 messages.yml]()**~~ (N/A)
 
 # 📚 Treasury Code
+
+Information about Treasury's code: documentation for developers.
+
 * **[➕ Using Treasury in your Project]()**
   * ~~**[💰 Treasury Economy API]()**~~ (N/A)
   * ~~**[⛔ Treasury's Permission API]()**~~ (N/A)
