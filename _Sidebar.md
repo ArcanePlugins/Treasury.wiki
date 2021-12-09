@@ -1,0 +1,29 @@
+📜 Wiki Navigation
+
+***
+
+# 📦 Treasury Project
+* ~~**[🤔 What is Treasury?]()**~~ (N/A)
+* **[😄 Contacting Treasury's Team](https://github.com/lokka30/Treasury/wiki/Contact-Treasury's-Support-Team)**
+* **[🤝 Who made Treasury possible?](https://github.com/lokka30/Treasury/wiki/Credits)**
+* ~~**[🙋‍♀️ Frequently Asked Questions]()**~~ (N/A)
+* ~~**[👍 Treasury's Advantages & Disadvantages]()**~~ (N/A)
+* **[💸 Support Treasury's Development](https://github.com/lokka30/Treasury/wiki/Support-Treasury-Development)**
+
+# 🔌 Treasury Plugin
+* ~~**[🚥 Compatibility]()**~~ (N/A)
+* **[🔌 Installation](https://github.com/lokka30/Treasury/wiki/Installing-Treasury)**
+* **[👉 Commands](https://github.com/lokka30/Treasury/wiki/Commands)**
+* **[⛔ Permissions](https://github.com/lokka30/Treasury/wiki/Permissions)**
+* ~~**[🔧 Configuration]()**~~ (N/A)
+  * ~~**[🔧 settings.yml]()**~~ (N/A)
+  * ~~**[🔧 messages.yml]()**~~ (N/A)
+
+# 📚 Treasury Code
+* **[➕ Using Treasury in your Project]()**
+  * ~~**[💰 Treasury Economy API]()**~~ (N/A)
+  * ~~**[⛔ Treasury's Permission API]()**~~ (N/A)
+  * ~~**[💬 Treasury Chat API]()**~~ (N/A)
+  * ~~**[🚧 Treasury's Protection API]()**~~ (N/A)
+* **[✅ Compiling Treasury](https://github.com/lokka30/Treasury/wiki/Compiling-Treasury)**
+* **[🚀 Contributing to Treasury](https://github.com/lokka30/Treasury/wiki/Contributing-to-Treasury)**
