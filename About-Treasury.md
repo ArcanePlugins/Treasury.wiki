@@ -39,7 +39,7 @@ I am speaking with some developers about the possibility of their plugin having 
 The following plugins plan to include Treasury support:
 
 ## Economy Providers
-* [ElementalEconomy](https://github.com/lokka30/ElementalEconomy), by [@lokka30](https://github.com/lokka30/ElementalEconomy)
+* [ElementalEconomy](https://github.com/lokka30/ElementalEconomy), by [@lokka30](https://github.com/lokka30/)
 * [EasyConomyAdvanced](https://github.com/Geolykt/EasyConomyAdvanced), by [@Geolykt](https://github.com/Geolykt/)
 * [EconomyPlus](https://www.spigotmc.org/resources/economyplus.92975/), by [@_ItsWagPvP](https://www.spigotmc.org/resources/authors/_itswagpvp.445170/)
 
