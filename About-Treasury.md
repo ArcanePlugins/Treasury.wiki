@@ -7,9 +7,9 @@
         <th>Notes</th>
     </tr>
     <tr>
-        <td>❓ ??%</td>
+        <td>🟢 100%</td>
         <td>Pre-release</td>
-        <td>This page is work-in-progress.</td>
+        <td>None</td>
     </tr>
 </table>
 
@@ -29,3 +29,19 @@ Treasury was created to try offer a better alternative to Vault due to the ever 
 Treasury is under constant development and review by its maintainers and various contributors from the community. Our hope is that we can improve the opportunity for all server owners using Treasury in some capacity to improve their server, by allowing plugins which implement it to interact with each other in a better way.
 
 If you wish to see our comparison of Vault, Reserve and Treasury, please [click here]().
+
+# Who made Treasury possible?
+Please view the [Credits](https://www.spigotmc.org/resources/authors/llmdl.33402/) page to see the list of individuals that made Treasury what it is today.
+
+# What plugins can I use with Treasury?
+I am speaking with some developers about the possibility of their plugin having Treasury support.
+
+The following plugins plan to include Treasury support:
+
+## Economy Providers
+* [ElementalEconomy](https://github.com/lokka30/ElementalEconomy), by [@lokka30](https://github.com/lokka30/ElementalEconomy)
+* [EasyConomyAdvanced](https://github.com/Geolykt/EasyConomyAdvanced), by [@Geolykt](https://github.com/Geolykt/)
+* [EconomyPlus](https://www.spigotmc.org/resources/economyplus.92975/), by [@_ItsWagPvP](https://www.spigotmc.org/resources/authors/_itswagpvp.445170/)
+
+## Economy Consumers
+* [TownyAdvanced](https://www.spigotmc.org/resources/towny-advanced.72694/) by [@LlmDl](https://www.spigotmc.org/resources/authors/llmdl.33402/)
