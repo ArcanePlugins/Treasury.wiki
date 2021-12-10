@@ -21,16 +21,11 @@ Treasury is a multi-platform library plugin that offers APIs which offer a centr
 
 We define provider plugins as those which offer a service to the server, such as, your Permissions plugin (e.g. LuckPerms), your Economy plugin (e.g. Essentials), your Chat plugin (e.g. VentureChat) and so on.
 
-Treasury was created to try offer an alternative to the popular though rotting, lacking APIs offered by Vault. We are also interested in adding other APIs, such as for land protection plugins.
+# Mission
+Vault has served us all well for a decade now, gathering more than 8 million downloads, and has been *the* choice for economy plugins. However, its APIs have increasingly become outdated and neglected, due to its stagnant development inflicted by the author's conservatism for the project. If your change breaks a plugin that hasn't been updated for 7 years, forget it.
 
-Treasury is under constant development and review by its maintainers and various contributors from the community.
+Treasury was created to try offer a better alternative to Vault due to the ever growing demands of server owners and plugins to achieve more, which we believe Vault is bottlenecking. We are also interested in adding other APIs, such as for land protection.
 
-# Economy API
+Treasury is under constant development and review by its maintainers and various contributors from the community. Our hope is that we can improve the opportunity for all server owners using Treasury in some capacity to improve their server, by allowing plugins which implement it to interact with each other in a better way.
 
-Treasury contains an Economy API, allowing plugins to check and manage balances of Player and Bank accounts.
-
-![Example Economy API Diagram](https://i.ibb.co/5vSJswf/Treasury-Economy-API-Example-Diagram.png)
-
-# Planned APIs
-
-Treasury is planned to feature Permission, Chat and Protection APIs in the future (although, not with Treasury's release).
+If you wish to see our comparison of Vault, Reserve and Treasury, please [click here]().
