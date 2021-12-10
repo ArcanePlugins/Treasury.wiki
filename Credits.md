@@ -19,6 +19,7 @@
 
 * [lokka30](https://github.com/lokka30)
 * [Jikoo](https://www.spigotmc.org/members/jikoo.514/)
+* [MrIvanPlays](https://github.com/MrIvanPlays)
 
 ## 🙋‍♂️ Contributors:
 
@@ -34,7 +35,6 @@ A ⭐ beside a name denotes those who have contributed an exemplary amount of co
 * [Geolykt](https://github.com/Geolykt) ⭐
 * [MrNemo64](https://github.com/MrNemo64) ⭐
 * [NoahvdAa](https://github.com/NoahvdAa)
-* [MrIvanPlays](https://github.com/MrIvanPlays) ⭐
 * Treasury's maintainers, listed above. ⭐
 
 ## 🤝 Supporters
