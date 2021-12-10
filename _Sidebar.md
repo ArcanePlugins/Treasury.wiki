@@ -6,7 +6,7 @@
 
 Information about the Treasury project, in general.
 
-* ~~**[🤔 What is Treasury?]()**~~ (N/A)
+* **[🤔 What is Treasury?](https://github.com/lokka30/Treasury/wiki/About-Treasury)**
 * **[😄 Contacting Treasury's Team](https://github.com/lokka30/Treasury/wiki/Contact-Treasury's-Support-Team)**
 * **[🤝 Who made Treasury possible?](https://github.com/lokka30/Treasury/wiki/Credits)**
 * ~~**[🙋‍♀️ Frequently Asked Questions]()**~~ (N/A)
