@@ -30,7 +30,7 @@ Information about the Treasury plugin: documentation for server owners.
 Information about Treasury's code: documentation for developers.
 
 * **[➕ Using Treasury in your Project]()**
-  * ~~**[💰 Treasury Economy API]()**~~ (N/A)
+  * **[💰 Treasury Economy API](https://github.com/lokka30/Treasury/wiki/Treasury's-Economy-API)**
   * ~~**[⛔ Treasury's Permission API]()**~~ (N/A)
   * ~~**[💬 Treasury Chat API]()**~~ (N/A)
   * ~~**[🚧 Treasury's Protection API]()**~~ (N/A)
