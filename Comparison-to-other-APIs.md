@@ -13,14 +13,12 @@
     </tr>
 </table>
 
-# Comparison
-
-## Notes
+# Notes
 * This page is written in our own opinion.
 * Please let us know if you disagree with anything here. We can always edit this page, we wish for it to be accurate.
 * `🟢 = good`, `🟡 = okay`, `🟠 = bad`, `🔴 = terrible`. This is a score, not specifically an indicator on if a feature is included or not. For example, see Treasury's multi-world support comment.
 
-## Table
+# Economy API Comparison
 <table>
     <tr>
         <th>Feature</th>
