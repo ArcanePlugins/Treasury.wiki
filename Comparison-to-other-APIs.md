@@ -69,7 +69,7 @@
         <td>🟢</td>
         <td>🔴</td>
         <td>❓</td>
-        <td>Vault's support is terrible. We are unsure about Reserve's, it's probably decent.</td>
+        <td>Vault's has pretty much no support. You can e-mail the maintainer to ask basic things and expect a reply in a few year's time. We are unsure about Reserve's, it's probably decent.</td>
     </tr>
     <tr>
         <td>Concurrency support</td>
