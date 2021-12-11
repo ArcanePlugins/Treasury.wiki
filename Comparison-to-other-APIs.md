@@ -28,9 +28,9 @@
     </tr>
     <tr>
         <td>Adoption</td>
-        <td>❓</td>
+        <td>🔴</td>
         <td>🟢</td>
-        <td>Treasury is brand new, so we have no idea.</td>
+        <td>Treasury is brand new, so we have no idea how much it will be adopted. Currently very little adoption has taken place for this reason.</td>
     </tr>
     <tr>
         <td>Documentation (Wiki & javadocs)</td>
@@ -48,7 +48,7 @@
         <td>Stability</td>
         <td>❓</td>
         <td>🟢</td>
-        <td>Treasury is currently in pre-release development, so we are unable to compare stability of the API. It will only be determined with time.</td>
+        <td>Treasury is currently in pre-release development, so we are unable to compare stability of the API. It will only be determined with time. We are striving to keep a stable API by trying to do things right the first time.</td>
     </tr>
     <tr>
         <td>Multi-platform</td>
