@@ -41,7 +41,7 @@
         <td>🟢</td>
         <td>🟡</td>
         <td>🟠</td>
-        <td>Treasury has the best documentation of the three projects. Vault's is okay, but it is also missing some key information. [Reserve's Wiki](https://github.com/TheNewEconomy/Reserve/wiki) is poor, but its javadocs are decent at least.</td>
+        <td>Treasury has a great degree of documentation so server owners and developers can understand how to use it. Vault's documentation is.. okay, there is a good amount of room for improvement. [Reserve's Wiki](https://github.com/TheNewEconomy/Reserve/wiki) is even worse.</td>
     </tr>
     <tr>
         <td>Time since release</td>
@@ -103,8 +103,8 @@
         <td>Bank accounts</td>
         <td>🟢</td>
         <td>🟡</td>
-        <td>🟡</td>
-        <td>Vault's bank accounts require an owner which is not suitable for all implementations. They also do not use UUIDs. Treasury's bank accounts surpass those from Vault and Reserve. Vault's require an owner.</td>
+        <td>🟠</td>
+        <td>Vault's bank accounts require an owner which is not suitable for all implementations. Vault's bank accounts also do not use UUIDs. Reserve does not include bank member permissions, instead opting to carry on Vault's member/owner system. Treasury's bank accounts have none of these issues.</td>
     </tr>
     <tr>
         <td>Multi-currency</td>
@@ -118,7 +118,7 @@
         <td>🟢</td>
         <td>🟡</td>
         <td>🟠</td>
-        <td>Reserve's EconomyAPI class is 3000 lines long of methods, have fun using that. Vault's is better, but not as good as Treasury's organisation choices.</td>
+        <td>See for yourself.</td>
     </tr>
     <tr>
         <td>Multi-world</td>
