@@ -26,34 +26,29 @@
         <th>Feature</th>
         <th>Treasury</th>
         <th>Vault</th>
-        <th>Reserve</th>
         <th>Comment</th>
     </tr>
     <tr>
         <td>Adoption</td>
         <td>❓</td>
         <td>🟢</td>
-        <td>🔴</td>
-        <td>Treasury is brand new, so we have no idea. Reserve has been out for a few years but has still not gathered any noticeable adoption.</td>
+        <td>Treasury is brand new, so we have no idea.</td>
     </tr>
     <tr>
         <td>Documentation (Wiki & javadocs)</td>
         <td>🟢</td>
         <td>🟡</td>
-        <td>🟠</td>
-        <td>Treasury has a great degree of documentation so server owners and developers can understand how to use it. Vault's documentation is.. okay, there is a good amount of room for improvement. [Reserve's Wiki](https://github.com/TheNewEconomy/Reserve/wiki) is even worse.</td>
+        <td>Treasury has a great degree of documentation so server owners and developers can understand how to use it. Vault's documentation is.. okay, there is a good amount of room for improvement.</td>
     </tr>
     <tr>
         <td>Time since release</td>
         <td>🔴</td>
         <td>🟢</td>
-        <td>🟢</td>
-        <td>Treasury: approx. early 2022. Vault: Oct 2011. Reserve: Dec 2017.</td>
+        <td>Treasury: approx. early 2022. Vault: Oct 2011.</td>
     </tr>
     <tr>
         <td>Stability</td>
         <td>❓</td>
-        <td>🟢</td>
         <td>🟢</td>
         <td>Treasury is currently in pre-release development, so we are unable to compare stability of the API. It will only be determined with time.</td>
     </tr>
@@ -61,84 +56,73 @@
         <td>Multi-platform</td>
         <td>🟢</td>
         <td>🔴</td>
-        <td>🔴</td>
-        <td>Vault and Reserve are only operational on Bukkit, whilst Treasury's APIs are platform-independent.</td>
+        <td>Vault is only operational on Bukkit, whilst Treasury's APIs are platform-independent.</td>
     </tr>
     <tr>
         <td>Quality support</td>
         <td>🟢</td>
         <td>🔴</td>
-        <td>❓</td>
-        <td>Vault's has pretty much no support. You can e-mail the maintainer to ask basic things and expect a reply in a few year's time. We are unsure about Reserve's, it's probably decent.</td>
+        <td>Vault's has pretty much no support. You can e-mail the maintainer to ask basic things and expect a reply in a few year's time.</td>
     </tr>
     <tr>
         <td>Concurrency support</td>
         <td>🟢</td>
         <td>🔴</td>
-        <td>🟡</td>
-        <td>Treasury uses a specialized EconomySubscriber class which can also be converted into a CompletableFuture. Reserve makes CompletableFutures available through their async methods but they are optional to use, which is detrimental. Vault has no concurrency support whatsoever. Concurrency support is important as an economy plugin may need to make a query to a database - when completed synchronously in Vault or Reserve, it will freeze the server until the request is completed. Database queries are not instantaneous due to possible load at the time and connection speed if it is ran on a different server.</td>
+        <td>Treasury uses a specialized EconomySubscriber class which can also be converted into a CompletableFuture. Vault has no concurrency support whatsoever. Concurrency support is important as an economy plugin may need to make a query to a database - when completed synchronously in Vault, it will freeze the server until the request is completed. Database queries are not instantaneous due to possible load at the time and connection speed if it is ran on a different server.</td>
     </tr>
     <tr>
         <td>Willingness for change (relative)</td>
         <td>🟢</td>
         <td>🔴</td>
-        <td>❓</td>
-        <td>If your proposed change to Vault breaks a plugin that hasn't been updated for 7 years, then forget it. We are unsure about Reserve since it does not appear to have received many contributions, especially on Treasury's scale, so we can't tell. Treasury will always strive to maintain some degree of legacy support, but we will not let it drag the project behind.</td>
+        <td>If your proposed change to Vault breaks a plugin that hasn't been updated for 7 years, then forget it. Treasury will always strive to maintain some degree of legacy support, but we will not let it drag the project behind.</td>
     </tr>
     <tr>
         <td>Non-bloated APIs</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td>🟡</td>
-        <td>Treasury and Vault are quite strict against having bloated APIs. Reserve on the other hand has some unnecessary features.</td>
+        <td>Treasury and Vault are quite strict against having bloated APIs.</td>
     </tr>
     <tr>
         <td>Adoption of UUIDs</td>
         <td>🟢</td>
         <td>🟠</td>
-        <td>🟢</td>
-        <td>Vault still has deprecated APIs from years ago that people still decide to use which have player names instead of UUIDs. In addition, bank accounts are identified by name instead of UUID. Vault uses UUIDs through OfflinePlayer objects, but this can cause unnecessary server freezes whilst it needs to request data of a player from Mojang's servers. Treasury and Reserve have a concrete use of UUIDs.</td>
+        <td>Vault still has deprecated APIs from years ago that people still decide to use which have player names instead of UUIDs. In addition, bank accounts are identified by name instead of UUID. Vault uses UUIDs through OfflinePlayer objects, but this can cause unnecessary server freezes whilst it needs to request data of a player from Mojang's servers.</td>
     </tr>
     <tr>
         <td>Bank accounts</td>
         <td>🟢</td>
         <td>🟡</td>
         <td>🟠</td>
-        <td>Vault's bank accounts require an owner which is not suitable for all implementations. Vault's bank accounts also do not use UUIDs. Reserve does not include bank member permissions, instead opting to carry on Vault's member/owner system. Treasury's bank accounts have none of these issues.</td>
+        <td>Vault's bank accounts require an owner which is not suitable for all implementations. Vault's bank accounts also do not use UUIDs. reasury's bank accounts have none of these issues.</td>
     </tr>
     <tr>
         <td>Multi-currency</td>
         <td>🟢</td>
         <td>🔴</td>
-        <td>🟢</td>
         <td>Vault does not offer any multi-currency support whatsoever.</td>
     </tr>
     <tr>
         <td>Code quality</td>
         <td>🟢</td>
         <td>🟡</td>
-        <td>🟠</td>
         <td>See for yourself.</td>
     </tr>
     <tr>
         <td>Multi-world</td>
         <td>🟡</td>
         <td>🟡</td>
-        <td>🟡</td>
-        <td>Vault and Reserve makes it optional to use their multi-world methods, which in essence, self-defeats the feature. Treasury started out with Multi-World support, but we removed it since we believe that it is better left in the hands of the economy provider. Treasury's historic multi-world support also brought about more confusion in using the API. We believe it is advantageous that Treasury does not have multi-world support for this reason. Multi-world economies are also difficult to manage.</td>
+        <td>Vault makes it optional to use their multi-world methods, which in essence, self-defeats the feature. Treasury started out with Multi-World support, but we removed it since we believe that it is better left in the hands of the economy provider. Treasury's historic multi-world support also brought about more confusion in using the API. We believe it is advantageous that Treasury does not have multi-world support for this reason. Multi-world economies are also difficult to manage and difficult for plugins to support.</td>
     </tr>
     <tr>
         <td>Well-designed EconomyResponse</td>
         <td>🟢</td>
         <td>🟠</td>
-        <td>🟡</td>
         <td>Treasury has opted to build upon Vault's EconomyResponse by making it a generic class instead, significantly upgrading its capability. It also supplies better communication potential through the economy API by supplying a variety of reasons why a transaction was unsuccessful, other than a 'yes or no' result. Oh, and you don't have to use the 'success' or 'fail' as a 'yes' or 'no'.. for some reason Vault does that.. :)</td>
     </tr>
     <tr>
         <td>Transaction history</td>
         <td>🟢</td>
         <td>🔴</td>
-        <td>🟢</td>
         <td>Vault does not offer this functionality.</td>
     </tr>
 </table>
