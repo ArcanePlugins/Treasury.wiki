@@ -91,7 +91,6 @@
     <tr>
         <td>Bank accounts</td>
         <td>🟢</td>
-        <td>🟡</td>
         <td>🟠</td>
         <td>Vault's bank accounts require an owner which is not suitable for all implementations. Vault's bank accounts also do not use UUIDs. reasury's bank accounts have none of these issues.</td>
     </tr>
