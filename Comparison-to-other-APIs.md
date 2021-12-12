@@ -90,7 +90,7 @@
         <td>Bank accounts</td>
         <td>🟢</td>
         <td>🟠</td>
-        <td>Vault's bank accounts require an owner which is not suitable for all implementations. Vault's bank accounts also do not use UUIDs. reasury's bank accounts have none of these issues.</td>
+        <td>Vault's bank accounts require an owner, which is not suitable for all implementations. Vault's bank accounts also do not use UUIDs. Treasury's bank accounts have none of these issues, on top of a unique per-member bank permissions list, providing a greater degree of control for economy providers.</td>
     </tr>
     <tr>
         <td>Multi-currency</td>
