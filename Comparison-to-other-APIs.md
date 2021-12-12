@@ -14,9 +14,9 @@
 </table>
 
 # Notes
-* This page is written in our own opinion.
-* Please let us know if you disagree with anything here. We can always edit this page, we wish for it to be accurate.
-* `🟢 = good`, `🟡 = okay`, `🟠 = bad`, `🔴 = terrible`. This is a score, not specifically an indicator on if a feature is included or not. For example, see Treasury's multi-world support comment.
+* This page is written in our own opinion: it's completely valid that you may disagree with any of the thoughts we have.
+* If you have any comments, suggestions and/or criticisms for this page, please do [post them on this issue](https://github.com/lokka30/Treasury/issues/66).
+* Key: `🟢 = good`, `🟡 = okay`, `🟠 = bad`, `🔴 = terrible`. This is a score, not specifically an indicator on if a feature is included or not. For example, see Treasury's multi-world support comparison on the Economy API.
 
 # Economy API Comparison
 <table>
