@@ -17,7 +17,7 @@
 
 ![Treasury Logo](https://i.ibb.co/gPN6x5P/Treasury250.png)
 
-Treasury is a multi-platform library plugin that offers APIs which offer a central place for provider and consumer plugins to interact with each other.
+Treasury is an intermediary between *consumer* and *provider* plugins on Minecraft servers by allowing them to easily hook using our modern, multi-platform APIs. 
 
 We define provider plugins as those which offer a service to the server, such as, your Permissions plugin (e.g. LuckPerms), your Economy plugin (e.g. Essentials), your Chat plugin (e.g. VentureChat) and so on.
 
