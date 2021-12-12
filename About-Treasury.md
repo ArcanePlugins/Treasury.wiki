@@ -17,9 +17,7 @@
 
 ![Treasury Logo](https://i.ibb.co/gPN6x5P/Treasury250.png)
 
-Treasury is an intermediary between *consumer* and *provider* plugins on Minecraft servers by allowing them to easily hook using our modern, multi-platform APIs. 
-
-We define provider plugins as those which offer a service to the server, such as, your Permissions plugin (e.g. LuckPerms), your Economy plugin (e.g. Essentials), your Chat plugin (e.g. VentureChat) and so on.
+Treasury acts as an intermediary between *consumer* and *provider* plugins on Minecraft servers by allowing them to easily hook using our modern, multi-platform APIs. We define provider plugins as those which offer a service to the server, such as, your Permissions plugin (e.g. LuckPerms), your Economy plugin (e.g. Essentials), your Chat plugin (e.g. VentureChat) and so on.
 
 # Mission
 Vault has served us all well for a decade now, gathering more than 8 million downloads, and has been *the* choice for economy plugins. However, its APIs have increasingly become outdated and neglected, due to its stagnant development inflicted by the author's conservatism for the project. If your change breaks a plugin that hasn't been updated for 7 years, forget it.
