@@ -23,4 +23,10 @@
   * [Ko-fi.com](https://ko-fi.com/lokka30) - for one-time (non-subscription) donations
   * [BuyMeACoffee.com](https://www.buymeacoffee.com/lokka30) - for monthly subscription donations
 
+### **[@MrIvanPlays](https://github.com/MrIvanPlays)**
+* I am the man behind a bunch of ideas for Treasury's API, whilst also implementing 95% of them.
+* Links:
+  * [BuyMeACoffee.com](https://www.buymeacoffee.com/MrIvanPlays) - for one-time and/or monthly subscription donations
+  * [PayPal](https://paypal.me/IvanMrIvanPlays) - for one-time donations if you prefer PayPal over BuyMeACoffee
+
 ## Contributors
