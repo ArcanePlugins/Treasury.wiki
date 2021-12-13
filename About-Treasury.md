@@ -26,7 +26,7 @@ Treasury was created to try offer a better alternative to Vault due to the ever 
 
 Treasury is under constant development and review by its maintainers and various contributors from the community. Our hope is that we can improve the opportunity for all server owners using Treasury in some capacity to improve their server, by allowing plugins which implement it to interact with each other in a better way.
 
-If you wish to see our comparison of Vault, Reserve and Treasury, please [click here]().
+If you wish to see our comparison of Vault and Treasury, please [click here]().
 
 # Who made Treasury possible?
 Please view the [Credits](https://www.spigotmc.org/resources/authors/llmdl.33402/) page to see the list of individuals that made Treasury what it is today.
