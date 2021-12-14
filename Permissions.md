@@ -7,9 +7,9 @@
         <th>Notes</th>
     </tr>
     <tr>
-        <td>🔴 ??%</td>
+        <td>🟢 100%</td>
         <td>Pre-release</td>
-        <td>This page has not been updated to use the proposed commands list in the Commands wiki page yet.</td>
+        <td></td>
     </tr>
 </table>
 
@@ -25,12 +25,23 @@
   * Default: given to all users.
 * `treasury.command.treasury.info`
   * Gives user the ability to run the `/treasury info` command.
-  * Default: given to all users.
-* `treasury.command.treasury.migrate`
-  * Gives user the ability to run the `/treasury migrate` command.
   * Default: given to operators only.
 * `treasury.command.treasury.reload`
   * Gives user the ability to run the `/treasury reload` command.
+  * Default: given to operators only.
+* `treasury.command.treasury.economy`
+  * Gives user the ability to run the `/treasury economy` command.
+  * Does not give access to its subcommands.
+  * Required to run its subcommands.
+  * Default: given to all users.
+* `treasury.command.treasury.economy.help`
+  * Gives user the ability to run the `/treasury economy help` command.
+  * Default: given to all users.
+* `treasury.command.treasury.economy.info`
+  * Gives user the ability to run the `/treasury economy info` command.
+  * Default: given to operators only.
+* `treasury.command.treasury.economy.migrate`
+  * Gives user the ability to run the `/treasury economy migrate` command.
   * Default: given to operators only.
 
 # Commands
