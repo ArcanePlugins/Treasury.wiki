@@ -70,17 +70,7 @@ Treasury offers Transaction Events which can be optionally made available by the
 The ever-popular question: to that, we have answers! To avoid bloating this post with the answer, please view the [Comparison Wiki page](https://github.com/lokka30/Treasury/wiki/Comparison-to-other-APIs) where I explain my own comparison of Treasury against Vault. :smiley:
 
 # What plugins can I use with Treasury?
-I am speaking with some developers about the possibility of their plugin having Treasury support.
-
-The following plugins plan to include Treasury support:
-
-## Economy Providers
-* [ElementalEconomy](https://github.com/lokka30/ElementalEconomy), by [@lokka30](https://github.com/lokka30/)
-* [EasyConomyAdvanced](https://github.com/Geolykt/EasyConomyAdvanced), by [@Geolykt](https://github.com/Geolykt/)
-* [EconomyPlus](https://www.spigotmc.org/resources/economyplus.92975/), by [@_ItsWagPvP](https://www.spigotmc.org/resources/authors/_itswagpvp.445170/)
-
-## Economy Consumers
-* [TownyAdvanced](https://www.spigotmc.org/resources/towny-advanced.72694/) by [@LlmDl](https://www.spigotmc.org/resources/authors/llmdl.33402/)
+I am speaking with some developers about the possibility of their plugin having Treasury support. A list is maintained near the bottom of [the Spigot showcase thread's original post](https://www.spigotmc.org/threads/new-economy-api-looking-for-feedback-from-developers-server-owners.527805/).
 
 # License
 The [MIT License](https://github.com/lokka30/Treasury/blob/master/LICENSE.md), which is a very popular choice for open source software like Treasury, bringing many freedoms to those who wish to utilize the resource.
