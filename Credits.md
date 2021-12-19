@@ -35,6 +35,7 @@ A ⭐ beside a name denotes those who have contributed an exemplary amount of co
 * [Geolykt](https://github.com/Geolykt) ⭐
 * [MrNemo64](https://github.com/MrNemo64) ⭐
 * [NoahvdAa](https://github.com/NoahvdAa)
+* [creatorfromhell](https://github.com/creatorfromhell)
 * Treasury's maintainers, listed above. ⭐
 
 ## 🤝 Supporters
