@@ -7,7 +7,7 @@
         <th>Notes</th>
     </tr>
     <tr>
-        <td>🟢 80%</td>
+        <td>🟢 85%</td>
         <td>Pre-release</td>
         <td>Need more guidelines added.</td>
     </tr>
@@ -72,11 +72,63 @@ if(true)
 }
 ```
 
+## Javadocs
+
+If you are going to write a new API addition, you 100% need to document it, including an `@author` and `@since` other than the already required `@param` for all parameters and `@return` if the method's gonna return any data. The `@since` tag should include a `{@link` to the specific API version e.g. if you're going to add something to the Economy API, your `@since` would be `@since {@link EconomyAPIVersion#v1_0 v1.0}.
+
+Example ~~(not written inside an IDE so it is not particularly ideal)~~:
+```java
+/**
+* Retrieves the {@link Foo} data of this {@code Something}
+* 
+* @param subscription the {@link EconomySubscriber> accepting the {@link Foo} data
+* @author MrIvanPlays
+* @since {@link EconomyAPIVersion#v1_0 v1.0}
+*/
+void retrieveFooData(EconomySubscriber<Foo> subscription);
+```
+
+If you need a code example in a javadoc, you shall use a combination of `<pre>` and `{@code}` e.g:
+```java
+/**
+* Retrieves the {@link Foo} data of this {@code Something}
+* <p>
+* An example of how you should handle {@code Foo} data: 
+* <p>
+* <pre>{@code
+*    retrieveFooData(new EconomySubscriber<Foo>() {
+*        @Override
+*        public void succeed(Foo foo) {
+*            foo.requiredToCall();
+*            // ...
+*        }
+*        // failure method
+*        // ...
+*    });
+* }</pre>
+* @param subscription the {@link EconomySubscriber> accepting the {@link Foo} data
+* @author MrIvanPlays
+* @since {@link EconomyAPIVersion#v1_0 v1.0}
+*/
+void retrieveFooData(EconomySubscriber<Foo> subscription);
+```
+
+If you are modifying an already existing method, you might want to add yourself as an author e.g
+```java
+/*
+// ...
+* @author MrIvanPlays, Ceca
+*/
+// ...
+```
+
 ## Automatic refactoring
 
 Do not blindly allow your IDE to automatically fix warnings in the resource. Some things are meant to be but your IDE will complain about it, such as config variables which are *not* `final` on purpose.
 
 Do not use `Reformat Code` or `Rearrange Code` in IntelliJ! (Or equivalent in other IDEs.) Definitely use `Optimize Imports` if you're sure it's choosing the correct imports (check before you commit).
+
+Treasury includes a `.editorconfig` for IntelliJ, but that won't stop IntelliJ from refactoring some stuff if you use `Rearrange Code` or some other stuff other than `Ctrl + Alt + L`.
 
 ## Is that all!?
 
