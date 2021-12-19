@@ -81,7 +81,7 @@ Example ~~(not written inside an IDE so it is not particularly ideal)~~:
 /**
 * Retrieves the {@link Foo} data of this {@code Something}
 * 
-* @param subscription the {@link EconomySubscriber> accepting the {@link Foo} data
+* @param subscription the {@link EconomySubscriber} accepting the {@link Foo} data
 * @author MrIvanPlays
 * @since {@link EconomyAPIVersion#v1_0 v1.0}
 */
@@ -106,7 +106,7 @@ If you need a code example in a javadoc, you shall use a combination of `<pre>` 
 *        // ...
 *    });
 * }</pre>
-* @param subscription the {@link EconomySubscriber> accepting the {@link Foo} data
+* @param subscription the {@link EconomySubscriber} accepting the {@link Foo} data
 * @author MrIvanPlays
 * @since {@link EconomyAPIVersion#v1_0 v1.0}
 */
@@ -115,7 +115,7 @@ void retrieveFooData(EconomySubscriber<Foo> subscription);
 
 If you are modifying an already existing method, you might want to add yourself as an author e.g
 ```java
-/*
+/**
 // ...
 * @author MrIvanPlays, Ceca
 */
