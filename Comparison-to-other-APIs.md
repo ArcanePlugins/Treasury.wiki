@@ -108,7 +108,7 @@
         <td>Multi-world</td>
         <td>🟡</td>
         <td>🟡</td>
-        <td>Vault makes it optional to use their multi-world methods, which in essence, self-defeats the feature. Treasury started out with Multi-World support, but we removed it since we believe that it is better left in the hands of the economy provider. Treasury's historic multi-world support also brought about more confusion in using the API. We believe it is advantageous that Treasury does not have multi-world support for this reason. Multi-world economies are also difficult to manage and difficult for plugins to support.</td>
+        <td>Vault makes it optional to use their multi-world methods, which in essence, self-defeats the feature. Although Treasury does not have direct multi-world methods, it does make it easy for individual currencies to operate in a per-world manner, effectively achieving multi-world support without the burden of bloating the rest of the API with it. Such economies are only used by a handful of servers relatively speaking as they are difficult to manage in the first place.</td>
     </tr>
     <tr>
         <td>Well-designed EconomyResponse</td>
