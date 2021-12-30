@@ -15,6 +15,64 @@
 
 # Minecraft Versions
 
+<details>
+    <summary>Table Headings</summary>
+    <blockquote>
+        <ul>
+            <li><code>Minecraft Version</code> - the specific Minecraft version noted.</li>
+            <li><code>Compat Status</code> - how compatible Treasury is with the Minecraft version.</li>
+            <li><code>Support Status</code> - how much support Treasury users can expect to receive when running Treasury using the Minecraft version.</li>
+            <li><code>Comment</code> - a general comment on the ratings given.</li>
+        </ul>
+    </blockquote>
+</details>
+
+<details>
+    <summary>Table Keys</summary>
+    <blockquote>
+        <ul>
+            <li><code>🟢</code> - substantial.</li>
+            <li><code>🟡</code> - partial.</li>
+            <li><code>🟠</code> - limited.</li>
+            <li><code>🔴</code> - none / very limited.</li>
+            <li><code>❓</code> - unsure / not tested.</li>
+        </ul>
+    </blockquote>
+</details>
+
+<table>
+    <tr>
+        <th>Minecraft Version</th>
+        <th>Compat Status</th>
+        <th>Support Status</th>
+        <th>Comment</th>
+    </tr>
+    <tr>
+        <td>Newer, unlisted versions</td>
+        <td>❓</td>
+        <td>🟢</td>
+        <td>Should run perfectly, although, untested.</td>
+    </tr>
+    <tr>
+        <td>1.16.x - 1.18.x</td>
+        <td>🟢</td>
+        <td>🟢</td>
+        <td>Perfect. Thank you for running newer versions of Minecraft, making development easier. :)</td>
+    </tr>
+    <tr>
+        <td>1.7.x - 1.15.x</td>
+        <td>🟢</td>
+        <td>🟢</td>
+        <td>Perfect, except no RGB colored messages are available as this was added in 1.16. Please consider updating your server.</td>
+    </tr>
+    <tr>
+        <td>1.6.x and older</td>
+        <td>❓</td>
+        <td>🔴</td>
+        <td>Prehistoric versions of Minecraft. Obviously we can't feasibly support these Minecraft versions. Compatibility is untested and mostly insignificant.</td>
+    </tr>
+</table>
+
 # Java Versions
 
 <details>
