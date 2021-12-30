@@ -7,12 +7,16 @@
         <th>Notes</th>
     </tr>
     <tr>
-        <td>❓ ??%</td>
+        <td>🟢 100%</td>
         <td>v1.0.0</td>
-        <td>This page is work-in-progress.</td>
+        <td>This page will be expanded upon over time.</td>
     </tr>
 </table>
 
 # Q/A
 
-Work-in-progress.
+<details>
+  <summary>How does Treasury compare against Vault (or competing APIs)?</summary>
+
+  > Please see [this](https://github.com/lokka30/Treasury/wiki/Comparison-to-other-APIs) page.
+</details>
