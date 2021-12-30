@@ -10,7 +10,7 @@ Information about the Treasury project, in general.
 * **[😄 Contacting Treasury's Team](https://github.com/lokka30/Treasury/wiki/Contact-Treasury's-Support-Team)**
 * **[🤝 Who made Treasury possible?](https://github.com/lokka30/Treasury/wiki/Credits)**
 * **[🙋‍♀️ Frequently Asked Questions](https://github.com/lokka30/Treasury/wiki/Frequently-Asked-Questions)**
-* **[👍 Treasury's vs other APIs](https://github.com/lokka30/Treasury/wiki/Comparison-to-other-APIs)**
+* **[👍 Treasury vs. other libraries](https://github.com/lokka30/Treasury/wiki/Comparison-to-other-APIs)**
 * **[💸 Support Treasury's Development](https://github.com/lokka30/Treasury/wiki/Support-Treasury-Development)**
 
 # 🔌 Treasury Plugin
