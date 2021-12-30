@@ -7,9 +7,9 @@
         <th>Notes</th>
     </tr>
     <tr>
-        <td>🔴 10%</td>
-        <td>Pre-release</td>
-        <td>Work in progress.</td>
+        <td>❓ ??%</td>
+        <td>v1.0.0</td>
+        <td>This page is work-in-progress.</td>
     </tr>
 </table>
 
