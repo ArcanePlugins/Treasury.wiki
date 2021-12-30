@@ -50,6 +50,12 @@
         <th>Comment</th>
     </tr>
     <tr>
+        <td>Newer, unlisted versions</td>
+        <td>❓</td>
+        <td>🟢</td>
+        <td>Untested. Highly likely to work perfectly.</td>
+    </tr>
+    <tr>
         <td>J17</td>
         <td>🟢</td>
         <td>🟢</td>
@@ -65,7 +71,7 @@
         <td>J7 and older</td>
         <td>🔴</td>
         <td>🔴</td>
-        <td>Ouch... you really need to upgrade. Badly.</td>
+        <td>Ouch... you really need to upgrade. Badly. Treasury (and many, many other plugins) are built on Java 8 and thus require it.</td>
     </tr>
 </table>
 
@@ -124,12 +130,12 @@
     <tr>
         <td>Other Bukkit-Based Software</td>
         <td>❓</td>
-        <td>🟠</td>
-        <td>It is highly likely that Treasury works on server software based on the Bukkit API (this includes Spigot forks, Paper forks, etc). We have not tested the compatibility of these, nor can we recommend any of these. Therefore, only limited support is provided.</td>
+        <td>🟡</td>
+        <td>It is highly likely that Treasury works on server software based on the Bukkit API (this includes Spigot forks, Paper forks, etc). We have not tested the compatibility of these, nor can we recommend any of these. Therefore, only partial support is provided.</td>
     </tr>
     <tr>
         <td>'Bukkit on Forge' Software</td>
-        <td>🟢*</td>
+        <td>❓</td>
         <td>🔴</td>
         <td>Zero support will be provided to users who use software which tries to add Bukkit plugin support on Forge servers, such as Cauldron and Mohist. They are renown for breaking plugins in unusual ways. So long they have properly implemented the content we use from the Bukkit API, Treasury should work perfectly.</td>
     </tr>
@@ -177,6 +183,6 @@ Since Treasury is a library plugin, it is unlikely for any of your plugins to be
         <td>Vault & Reserve</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td>No incompatibility whatsoever, they can even be ran in parallel.</td>
+        <td>No compatibility issues whatsoever, they can even be ran in parallel.</td>
     </tr>
 </table>
