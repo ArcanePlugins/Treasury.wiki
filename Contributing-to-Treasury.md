@@ -7,9 +7,9 @@
         <th>Notes</th>
     </tr>
     <tr>
-        <td>🟢 85%</td>
-        <td>Pre-release</td>
-        <td>Need more guidelines added.</td>
+        <td>🟢 100%</td>
+        <td>v1.0.0</td>
+        <td>More guidelines will be added over time.</td>
     </tr>
 </table>
 
