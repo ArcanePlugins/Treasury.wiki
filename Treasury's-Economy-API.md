@@ -23,7 +23,7 @@ Here is a diagram which might help illustrate how plugins use Treasury's Economy
 
 # Accounts
 
-This API is built on the foundation that there are Player and Bank accounts.
+This API is built on the foundation that there are Player and Non-Player accounts.
 
 ## Player Accounts
 Player Accounts are owned by individual players. Treasury does not pose any limits for players to manage their own balances.
