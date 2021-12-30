@@ -32,9 +32,10 @@ Please follow the Process below. We can't accept all contributions, as we mainta
 * Edit the fork by programming your ideas in
 * Push your commits to your fork's repository
 * Submit a pull request to Treasury's repository
+  * Please target a suitable development branch in Treasury's repository
 * Mark your pull request as a draft if it is not complete
 * Request the Treasury maintainers to review your pull request
-* Respond to feedback on your PR
+* Respond and act to the feedback on your PR
 
 # Guidelines
 
