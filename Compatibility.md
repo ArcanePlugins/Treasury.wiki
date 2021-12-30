@@ -21,7 +21,7 @@
     <summary>Table Key</summary>
     <blockquote>
         <ul>
-            <li><code>Java Version(s)</code> - the specific Java version(s) noted.</li>
+            <li><code>Java Versions</code> - the specific Java version(s) noted.</li>
             <li><code>Compat Status</code> - how compatible Treasury is with the Java version(s).</li>
             <li><code>Support Status</code> - how much support Treasury users can expect to receive when running Treasury using the Java version(s).</li>
             <li><code>Comment</code> - a general comment on the ratings given.</li>
@@ -31,7 +31,7 @@
 
 <table>
     <tr>
-        <th>Plugin</th>
+        <th>Java Versions</th>
         <th>Compat Status</th>
         <th>Support Status</th>
         <th>Comment</th>
