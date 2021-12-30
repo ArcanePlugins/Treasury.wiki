@@ -7,9 +7,9 @@
         <th>Notes</th>
     </tr>
     <tr>
-        <td>❓ ??%</td>
+        <td>🟢 100%</td>
         <td>v1.0.0</td>
-        <td>This page is work-in-progress.</td>
+        <td>None</td>
     </tr>
 </table>
 
@@ -18,13 +18,26 @@
 # Java Versions
 
 <details>
-    <summary>Table Key</summary>
+    <summary>Table Headings</summary>
     <blockquote>
         <ul>
             <li><code>Java Versions</code> - the specific Java version(s) noted.</li>
             <li><code>Compat Status</code> - how compatible Treasury is with the Java version(s).</li>
             <li><code>Support Status</code> - how much support Treasury users can expect to receive when running Treasury using the Java version(s).</li>
             <li><code>Comment</code> - a general comment on the ratings given.</li>
+        </ul>
+    </blockquote>
+</details>
+
+<details>
+    <summary>Table Keys</summary>
+    <blockquote>
+        <ul>
+            <li><code>🟢</code> - substantial.</li>
+            <li><code>🟡</code> - partial.</li>
+            <li><code>🟠</code> - limited.</li>
+            <li><code>🔴</code> - none / very limited.</li>
+            <li><code>❓</code> - unsure / not tested.</li>
         </ul>
     </blockquote>
 </details>
@@ -37,7 +50,7 @@
         <th>Comment</th>
     </tr>
     <tr>
-        <td>J17 and newer</td>
+        <td>J17</td>
         <td>🟢</td>
         <td>🟢</td>
         <td>Thank you for making development easier for us all. :)</td>
@@ -46,7 +59,7 @@
         <td>J8 - J16</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td>⚠️ We <i>highly</i> recommend all users switch to Java 17. Java 8 is old: it is a burden for many developers to support outdated software. We may target Java 17 in the future if a large majority of server owners running Treasury decide to update their Java. Please note that Treasury is still fully compatible with Java 8+ - we just wish for users to update.</td>
+        <td>We <i>highly</i> recommend all users switch to Java 17. Java 8 is old: it is a burden for many developers to support outdated software. We may target Java 17 in the future if a large majority of server owners running Treasury decide to update their Java. Please note that Treasury is still fully compatible with Java 8+ - we just wish for users to update.</td>
     </tr>
     <tr>
         <td>J7 and older</td>
@@ -58,6 +71,69 @@
 
 # Server Software
 
+<details>
+    <summary>Table Headings</summary>
+    <blockquote>
+        <ul>
+            <li><code>Server Software</code> - the specific server software noted.</li>
+            <li><code>Compat Status</code> - how compatible Treasury is with the server software.</li>
+            <li><code>Support Status</code> - how much support Treasury users can expect to receive when running Treasury using the server software.</li>
+            <li><code>Comment</code> - a general comment on the ratings given.</li>
+        </ul>
+    </blockquote>
+</details>
+
+<details>
+    <summary>Table Keys</summary>
+    <blockquote>
+        <ul>
+            <li><code>🟢</code> - substantial.</li>
+            <li><code>🟡</code> - partial.</li>
+            <li><code>🟠</code> - limited.</li>
+            <li><code>🔴</code> - none / very limited.</li>
+            <li><code>❓</code> - unsure / not tested.</li>
+        </ul>
+    </blockquote>
+</details>
+
+<table>
+    <tr>
+        <th>Server Software</th>
+        <th>Compat Status</th>
+        <th>Support Status</th>
+        <th>Comment</th>
+    </tr>
+    <tr>
+        <td>SpigotMC, PaperMC, Tuinity, Airplane & PurpurMC</td>
+        <td>🟢</td>
+        <td>🟢</td>
+        <td>Perfect.</td>
+    </tr>
+    <tr>
+        <td>CraftBukkit</td>
+        <td>🟢</td>
+        <td>🟡</td>
+        <td>Treasury works perfectly fine on CraftBukkit (except for no RGB-colored message support). However, you should really switch to better software such as SpigotMC (its successor for years now) or PaperMC.</td>
+    </tr>
+    <tr>
+        <td>Sponge, BungeeCord & Velocity</td>
+        <td>🔴</td>
+        <td>🔴</td>
+        <td>We're looking to add implementations for these software in the future.</td>
+    </tr>
+    <tr>
+        <td>Other Bukkit-Based Software</td>
+        <td>❓</td>
+        <td>🟠</td>
+        <td>It is highly likely that Treasury works on server software based on the Bukkit API (this includes Spigot forks, Paper forks, etc). We have not tested the compatibility of these, nor can we recommend any of these. Therefore, only limited support is provided.</td>
+    </tr>
+    <tr>
+        <td>'Bukkit on Forge' Software</td>
+        <td>🟢*</td>
+        <td>🔴</td>
+        <td>Zero support will be provided to users who use software which tries to add Bukkit plugin support on Forge servers, such as Cauldron and Mohist. They are renown for breaking plugins in unusual ways. So long they have properly implemented the content we use from the Bukkit API, Treasury should work perfectly.</td>
+    </tr>
+</table>
 
 # Other Plugins
 
@@ -66,13 +142,26 @@ Any unlisted plugins can be assumed to be compatible. As we find incompatible pl
 Since Treasury is a library plugin, it is unlikely for any of your plugins to be incompatible with it.
 
 <details>
-    <summary>Table Key</summary>
+    <summary>Table Headings</summary>
     <blockquote>
         <ul>
             <li><code>Plugin</code> - the name(s) of the plugin(s).</li>
             <li><code>Compat Status</code> - how compatible Treasury is with the plugin(s).</li>
             <li><code>Support Status</code> - how much support Treasury users can expect to receive when running Treasury in combination with the plugin(s).</li>
             <li><code>Comment</code> - a general comment on the ratings given.</li>
+        </ul>
+    </blockquote>
+</details>
+
+<details>
+    <summary>Table Keys</summary>
+    <blockquote>
+        <ul>
+            <li><code>🟢</code> - substantial.</li>
+            <li><code>🟡</code> - partial.</li>
+            <li><code>🟠</code> - limited.</li>
+            <li><code>🔴</code> - none / very limited.</li>
+            <li><code>❓</code> - unsure / not tested.</li>
         </ul>
     </blockquote>
 </details>
