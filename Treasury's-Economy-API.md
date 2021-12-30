@@ -28,5 +28,5 @@ This API is built on the foundation that there are Player and Bank accounts.
 ## Player Accounts
 Player Accounts are owned by individual players. Treasury does not pose any limits for players to manage their own balances.
 
-## Bank Accounts
-Bank Accounts, however, are not owned by any single user. Instead, bank accounts can have any amount of *members*, which are individual players with their own set of bank management permissions which control their access to interacting with the bank account.
+## Non-Player Accounts
+Non-Player Accounts, however, are not owned by any single user. Instead, these accounts can have any amount of *members*, which are individual players with their own set of account management permissions which control their access to interacting with the non-player account.
