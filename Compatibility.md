@@ -207,9 +207,15 @@ Since Treasury is a library plugin, it is unlikely for any of your plugins to be
         <th>Comment</th>
     </tr>
     <tr>
-        <td>Vault & Reserve</td>
+        <td>Other libraries e.g. Vault & Reserve</td>
         <td>🟢</td>
         <td>🟢</td>
         <td>No compatibility issues whatsoever, they can even be ran in parallel.</td>
+    </tr>
+    <tr>
+        <td>PerWorldPlugins</td>
+        <td>❓</td>
+        <td>🔴</td>
+        <td>Do not use PerWorldPlugins to manage Treasury! Treasury is a library plugin, there is zero point in managing it via PWP. In fact, you could potentially damage your server's economy by trying to disable it using PWP, because your plugins will suddenly not be able to access it. PWP is known to cause many issues, please run a Velocity/Waterfall/BungeeCord network instead if you need a multi-gamemode server network.</td>
     </tr>
 </table>
