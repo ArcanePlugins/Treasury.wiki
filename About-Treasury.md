@@ -64,12 +64,12 @@ Non-player accounts are very useful for land protection plugins such as Factions
 
 ## Transactions
 
-Transactions can store information about a specific transaction, e.g., the server deposits `$50` in his account from reaching a new playtime goal, which later withdraws this amount after he buys some iron ingots from the Shop GUI.
+Transactions can store information about a specific transaction. An example transaction: the server deposits `$50` in Dinnerbone's account due to reaching a new playtime goal. Later on, he withdraws this amount after he buys some iron ingots from the Shop GUI.
 
-Treasury offers Transaction Events which can be optionally made available by the economy provider. If utilized, this allows plugins to spy on transactions and cancel them from happening at their choice. Currently, Transaction Events are only available for the Bukkit implementation of Treasury, but we aim to support other platforms which also have events.
+Treasury offers Transaction Events which can be optionally made available by the economy provider. If utilized, this allows plugins to spy on transactions and cancel them from happening at their choice. Currently, Transaction Events are only available for the Bukkit implementation of Treasury, but we aim to add this feature for other platforms which also have events.
 
 # 'Why do we need a Vault competitor?'
-The ever-popular question: to that, we have answers! To avoid bloating this post with the answer, please view the [Comparison Wiki page](https://github.com/lokka30/Treasury/wiki/Comparison-to-other-APIs) where I explain my own comparison of Treasury against Vault. :smiley:
+The ever-popular question: to that, we have answers! To avoid bloating this post with the answer, please view the [Comparison Wiki page](https://github.com/lokka30/Treasury/wiki/Comparison-to-other-APIs) where I (@lokka30) explain my own comparison of Treasury against Vault. :smiley:
 
 # What plugins can I use with Treasury?
 I am speaking with some developers about the possibility of their plugin having Treasury support. A list is maintained near the bottom of [the Spigot showcase thread's original post](https://www.spigotmc.org/threads/new-economy-api-looking-for-feedback-from-developers-server-owners.527805/).
