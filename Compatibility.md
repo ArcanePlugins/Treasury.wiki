@@ -13,19 +13,7 @@
     </tr>
 </table>
 
-# Minecraft Versions
-
-<details>
-    <summary>Table Headings</summary>
-    <blockquote>
-        <ul>
-            <li><code>Minecraft Version</code> - the specific Minecraft version noted.</li>
-            <li><code>Compat Status</code> - how compatible Treasury is with the Minecraft version.</li>
-            <li><code>Support Status</code> - how much support Treasury users can expect to receive when running Treasury using the Minecraft version.</li>
-            <li><code>Comment</code> - a general comment on the ratings given.</li>
-        </ul>
-    </blockquote>
-</details>
+# Notes
 
 <details>
     <summary>Table Keys</summary>
@@ -36,6 +24,20 @@
             <li><code>🟠</code> - limited.</li>
             <li><code>🔴</code> - none / very limited.</li>
             <li><code>❓</code> - unsure / not tested.</li>
+        </ul>
+    </blockquote>
+</details>
+
+# Minecraft Versions
+
+<details>
+    <summary>Table Headings</summary>
+    <blockquote>
+        <ul>
+            <li><code>Minecraft Version</code> - the specific Minecraft version noted.</li>
+            <li><code>Compat Status</code> - how compatible Treasury is with the Minecraft version.</li>
+            <li><code>Support Status</code> - how much support Treasury users can expect to receive when running Treasury using the Minecraft version.</li>
+            <li><code>Comment</code> - a general comment on the ratings given.</li>
         </ul>
     </blockquote>
 </details>
@@ -87,22 +89,9 @@
     </blockquote>
 </details>
 
-<details>
-    <summary>Table Keys</summary>
-    <blockquote>
-        <ul>
-            <li><code>🟢</code> - substantial.</li>
-            <li><code>🟡</code> - partial.</li>
-            <li><code>🟠</code> - limited.</li>
-            <li><code>🔴</code> - none / very limited.</li>
-            <li><code>❓</code> - unsure / not tested.</li>
-        </ul>
-    </blockquote>
-</details>
-
 <table>
     <tr>
-        <th>Java Versions</th>
+        <th>Java Version</th>
         <th>Compat Status</th>
         <th>Support Status</th>
         <th>Comment</th>
@@ -147,19 +136,6 @@
     </blockquote>
 </details>
 
-<details>
-    <summary>Table Keys</summary>
-    <blockquote>
-        <ul>
-            <li><code>🟢</code> - substantial.</li>
-            <li><code>🟡</code> - partial.</li>
-            <li><code>🟠</code> - limited.</li>
-            <li><code>🔴</code> - none / very limited.</li>
-            <li><code>❓</code> - unsure / not tested.</li>
-        </ul>
-    </blockquote>
-</details>
-
 <table>
     <tr>
         <th>Server Software</th>
@@ -180,13 +156,19 @@
         <td>Treasury works perfectly fine on CraftBukkit (except for no RGB-colored message support). However, you should really switch to better software such as SpigotMC (its successor for years now) or PaperMC.</td>
     </tr>
     <tr>
-        <td>Sponge, BungeeCord & Velocity</td>
+        <td>Sponge, BungeeCord / Waterfall & Velocity</td>
         <td>🔴</td>
         <td>🔴</td>
-        <td>We're looking to add implementations for these software in the future.</td>
+        <td>We're looking to add implementations for these platforms in the future.</td>
     </tr>
     <tr>
-        <td>Other Bukkit-Based Software</td>
+        <td>Unlisted Non-Bukkit-Based Software</td>
+        <td>🔴</td>
+        <td>🔴</td>
+        <td>Please let us know if you would like us to add implementations for certain platforms.</td>
+    </tr>
+    <tr>
+        <td>Unlisted Bukkit-Based Software</td>
         <td>❓</td>
         <td>🟡</td>
         <td>It is highly likely that Treasury works on server software based on the Bukkit API (this includes Spigot forks, Paper forks, etc). We have not tested the compatibility of these, nor can we recommend any of these. Therefore, only partial support is provided.</td>
@@ -213,19 +195,6 @@ Since Treasury is a library plugin, it is unlikely for any of your plugins to be
             <li><code>Compat Status</code> - how compatible Treasury is with the plugin(s).</li>
             <li><code>Support Status</code> - how much support Treasury users can expect to receive when running Treasury in combination with the plugin(s).</li>
             <li><code>Comment</code> - a general comment on the ratings given.</li>
-        </ul>
-    </blockquote>
-</details>
-
-<details>
-    <summary>Table Keys</summary>
-    <blockquote>
-        <ul>
-            <li><code>🟢</code> - substantial.</li>
-            <li><code>🟡</code> - partial.</li>
-            <li><code>🟠</code> - limited.</li>
-            <li><code>🔴</code> - none / very limited.</li>
-            <li><code>❓</code> - unsure / not tested.</li>
         </ul>
     </blockquote>
 </details>
