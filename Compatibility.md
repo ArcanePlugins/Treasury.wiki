@@ -218,4 +218,10 @@ Since Treasury is a library plugin, it is unlikely for any of your plugins to be
         <td>🔴</td>
         <td>Do not use PerWorldPlugins to manage Treasury! Treasury is a library plugin, there is zero point in managing it via PWP. In fact, you could potentially damage your server's economy by trying to disable it using PWP, because your plugins will suddenly not be able to access it. PWP is known to cause many issues, please run a Velocity/Waterfall/BungeeCord network instead if you need a multi-gamemode server network.</td>
     </tr>
+    <tr>
+        <td>PlugMan</td>
+        <td>❓</td>
+        <td></td>
+        <td>We recommend that you don't use <code>/reload</code> or PlugMan, it causes problems with your server software and many plugins, possibly Treasury as well (although unlikely).</td>
+    </tr>
 </table>
