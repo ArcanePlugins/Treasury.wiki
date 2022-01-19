@@ -7,12 +7,34 @@
         <th>Notes</th>
     </tr>
     <tr>
-        <td>❓ ??%</td>
+        <td>🟢 100%</td>
         <td>v1.0.0</td>
-        <td>This page is work-in-progress.</td>
+        <td>N/A</td>
     </tr>
 </table>
 
 # Compiling the Plugin
-* We use Maven.
-* Command: `mvn clean package`
+We use Maven.
+
+# Build the project
+
+This requires you to either use Maven via IntelliJ's own side-panel, or alternatively, using the command line with Treasury's source code.
+
+Follow these steps:
+
+* On `Treasury-Parent`, simply run `mvn clean package`
+* Wait until it has completed.
+
+Done! So long there are no errors, you have compiled Treasury.
+
+# Copy compiled JARs to use on servers
+
+## Bukkit
+
+Follow these steps:
+
+* Go to the directory: `platform/bukkit/plugin/target/`
+* Copy the file that starts with `treasury-bukkit-`, not the one that starts with `original`
+* Paste it wherever you wish to use it
+
+Done! So long there are no errors, you've got a working JAR to use on a Bukkit server.
