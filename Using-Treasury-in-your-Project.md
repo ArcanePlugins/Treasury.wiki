@@ -1,20 +1,29 @@
-# Methods
+# TO-DO add page data to top.
 
-* **Maven**
-  * The recommended and supported method.
-  * See the instructions below for adding the Maven Dependency to your project. It's very simple :)
+# Quick Navigation
 
-* **Adding external JAR**
-  * Not recommended, nor supported, but it is a possible method.
-  * Involves downloading the latest version of Treasury, and adding it as an external JAR to your project.
-  * Documentation will not be provided for this method.
+Click on a link to navigate.
 
-# Maven Dependency
+* [MrIvanPlays Repository]()
+  * [Maven Setup]()
+  * [Gradle Setup]()
+* [CodeMC Repository]()
+  * [Maven Setup]()
+  * [Gradle Setup]()
+* [JitPack Repository]()
+  * [Maven Setup]()
+  * [Gradle Setup]()
 
-## Add repository
+# Official Repositories
 
-### MrIvanPlays's repository (main)
-Add the `repository` to your `repositories` list in `pom.xml`.
+## [MrIvanPlays Repository](https://mrivanplays.com/)
+
+This is Treasury's primary repository since it has high uptime and the owner, MrIvanPlays, also happens to be one of Treasury's maintainers. This means we can quickly address any issues with the repository, especially relative to the other repositories we make available.
+
+### Maven
+
+Add the repository:
+
 ```xml
 <repositories>
     <repository>
@@ -24,21 +33,49 @@ Add the `repository` to your `repositories` list in `pom.xml`.
 <repositories>
 ```
 
-## Add dependency
-Add the `dependency` to your `dependencies` list in `pom.xml`.
+Add the dependency:
 
-⚠️ **Make sure to change the version!**
+> ⚠️ **Make sure you change the version!** The latest API verison is listed on Treasury's resource page on SpigotMC.
 
-If you want to use platform-specific API features, change the artifact id too.
+> 🪣 If you want to use platform-specific API features, change the Artifact ID as well.
 
 ```xml
 <dependencies>
     <dependency>
         <groupId>me.lokka30</groupId>
-        <!-- Artifact id could also be treasury-api-<platform> -->
         <artifactId>treasury-api</artifactId>
         <version><!-- PUT THE LATEST API VERSION HERE --></version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
 ```
+
+### Gradle
+
+Add the repository:
+
+```json
+repositories {
+    maven { url 'https://repo.mrivanplays.com/repository/other-developers/' }
+}
+```
+
+Add the dependency:
+
+> ⚠️ **Make sure you change the version!** The latest API verison is listed on Treasury's resource page on SpigotMC.
+
+> 🪣 If you want to use platform-specific API features, change the Artifact ID as well.
+
+```json
+dependencies {
+    compileOnly "me.lokka30:treasury-api:PUT-THE-LATEST-API-VERSION-HERE"
+}
+```
+
+## [CodeMC](https://codemc.io)
+
+Currently unavailable, as our request is pending.
+
+## [JitPack](https://jitpack.io)
+
+Currently unavailable.
