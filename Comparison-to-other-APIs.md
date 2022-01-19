@@ -140,4 +140,10 @@
         <td>🟡</td>
         <td>We believe our migration system is more refined.</td>
     </tr>
+    <tr>
+        <td>Licensing</td>
+        <td>🟢</td>
+        <td>🟡</td>
+        <td>Treasury is licensed under the more permissive MIT license, whilst Vault is licensed under LGPL.</td>
+    </tr>
 </table>
