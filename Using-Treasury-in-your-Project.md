@@ -33,6 +33,8 @@ Click on a link to navigate.
 
 This is Treasury's primary repository since it has high uptime and the owner, MrIvanPlays, also happens to be one of Treasury's maintainers. This means we can quickly address any issues with the repository, especially relative to the other repositories we make available.
 
+We also offer CodeMC and JitPack for additional redundancy and to offer more choice to developers.
+
 ### Maven
 
 Add the repository:
