@@ -18,18 +18,22 @@ We use Maven.
 
 # Build the project
 
-This requires you to either use Maven via IntelliJ's own side-panel, or alternatively, using the command line with Treasury's source code.
+> This requires you to either use Maven via IntelliJ's own side-panel, or alternatively, using the command line with Treasury's source code.
 
 Follow these steps:
 
 * On `Treasury-Parent`, simply run `mvn clean package`
 * Wait until it has completed.
 
-Done! So long there are no errors, you have compiled Treasury.
+> Done! So long there are no errors, you have compiled Treasury.
 
 # Copy compiled JARs to use on servers
 
 ## Bukkit
+
+> This will instruct you on how to build the Treasury plugin JAR for the Bukkit platform.
+> 
+> This requires you to build the project first.
 
 Follow these steps:
 
@@ -37,4 +41,4 @@ Follow these steps:
 * Copy the file that starts with `treasury-bukkit-`, not the one that starts with `original`
 * Paste it wherever you wish to use it
 
-Done! So long there are no errors, you've got a working JAR to use on a Bukkit server.
+> Done! So long there are no errors, you've got a working JAR to use on a Bukkit server.
