@@ -44,3 +44,5 @@ Here's why:
 * Message formatting is used very frequently in software support - the reviews section has no message formatting available. Can't upload pictures, files, etc.
 
 Those who abuse the reviews section will receive none of our support thereon as a cost of being ignorant. Under certain circumstances we can pardon this for individuals.
+
+Simply contact us via the handful of methods we have made available.
