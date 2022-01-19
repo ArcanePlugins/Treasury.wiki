@@ -54,7 +54,7 @@ Add the dependency:
 
 Add the repository:
 
-```json
+```gradle
 repositories {
     maven { url 'https://repo.mrivanplays.com/repository/other-developers/' }
 }
@@ -66,7 +66,7 @@ Add the dependency:
 
 > 🪣 If you want to use platform-specific API features, change the Artifact ID as well.
 
-```json
+```gradle
 dependencies {
     compileOnly "me.lokka30:treasury-api:PUT-THE-LATEST-API-VERSION-HERE"
 }
