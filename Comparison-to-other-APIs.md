@@ -128,4 +128,16 @@
         <td>🔴</td>
         <td>Vault does not offer this functionality.</td>
     </tr>
+    <tr>
+        <td>Translatable & customisable messages</td>
+        <td>🟢</td>
+        <td>🔴</td>
+        <td>Vault does not offer this functionality.</td>
+    </tr>
+    <tr>
+        <td>Economy migration</td>
+        <td>🟢</td>
+        <td>🟡</td>
+        <td>We believe our migration system is more refined.</td>
+    </tr>
 </table>
