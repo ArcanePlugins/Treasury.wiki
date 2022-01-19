@@ -26,9 +26,9 @@ Vault has served us all well for a decade now, gathering more than 8 million dow
 
 Treasury was created to try offer a greater alternative to Vault due to the ever growing demands of server owners and plugins to just achieve more with their server - which we believe Vault is bottle-necking. We are also interested in adding other APIs, such as for land protection, to bring greater integration between the plugins on Minecraft servers.
 
-Treasury receives frequent development and review by its maintainers and various kind contributors from across the community. Our hope is that we can improve the opportunity for all server owners using Treasury in some capacity to improve their server, by allowing plugins which implement it to integrate to a greater - and seamless - extent.
+Treasury receives frequent development and review by its maintainers and various kind contributors from across the community. Our hope is that we can improve the opportunity for all server owners using Treasury in some capacity to improve their server, by allowing plugins which implement it to seamlessly integrate to a greater extent.
 
-If you wish to see our comparison of Vault and Treasury, please [click here](https://github.com/lokka30/Treasury/wiki/Comparison-to-other-APIs).
+If you wish to see our own comparison of Vault against Treasury, please [click here](https://github.com/lokka30/Treasury/wiki/Comparison-to-other-APIs).
 
 # Who made Treasury possible?
 Please view the [Credits](https://www.spigotmc.org/resources/authors/llmdl.33402/) page to see the list of individuals that made Treasury what it is today. They have contributed an enormous role in bringing Treasury to what it is today.
