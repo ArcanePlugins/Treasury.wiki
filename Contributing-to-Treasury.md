@@ -28,15 +28,13 @@ Please follow the Process below. We can't accept all contributions, as we mainta
 
 * Ask Treasury's maintainers if your contribution idea is worth working on.
   * Usually, opening an issue that describes your idea is the best way to go, as contributors can also comment on it.
-* Fork Treasury's repository.
+* If people say it sounds good, fork Treasury's repository and begin your work.
 * Check the guidelines below, ensure you follow them throughout your code.
-* Edit the fork by programming your ideas in.
-* Push your commits to your fork's repository.
+* Do a last check-up to make sure it follows the guidelines. It saves us a lot of time.
+* Push all of your commits to your fork's repository.
 * Submit a pull request to Treasury's repository.
-  * Please target a suitable development branch in Treasury's repository. If you can't, just target `master` and we will change it for you later.
-* Mark your pull request as a draft if it is not complete.
-* Request the Treasury maintainers to review your pull request.
-* Respond and act to the feedback and comments on your PR.
+* Mark your pull request as a draft if it is not complete. Otherwise, we will expect that it is ready to be merged as-is.
+* Respond and act to the feedback and comments on your PR. One or more Treasury maintainers will take a look at your PR as well. It will either be merged or closed in the future.
 
 # Guidelines
 
