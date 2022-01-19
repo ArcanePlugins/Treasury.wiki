@@ -9,7 +9,7 @@
     <tr>
         <td>🟢 100%</td>
         <td>v1.0.0</td>
-        <td>N/A</td>
+        <td>None</td>
     </tr>
 </table>
 
