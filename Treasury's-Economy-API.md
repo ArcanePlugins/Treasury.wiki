@@ -23,10 +23,10 @@ Here is a diagram which might help illustrate how plugins use Treasury's Economy
 
 # Accounts
 
-This API is built on the foundation that there are Player and Non-Player accounts.
+The Economy API offers Player and Non-Player accounts.
 
 ## Player Accounts
 Player Accounts are owned by individual players. Treasury does not pose any limits for players to manage their own balances.
 
 ## Non-Player Accounts
-Non-Player Accounts, however, are not owned by any single user. Instead, these accounts can have any amount of *members*, which are individual players with their own set of account management permissions which control their access to interacting with the non-player account.
+Non-Player Accounts, however, are not owned by any single user. Instead, these accounts can have any amount of *members*, which are individual players with their own set of account management permissions which control their access to interacting with the non-player account. Non-Player accounts can also serve as bank accounts through using the Account Members and Account Permissions systems, built-in. Treasury does not limit any transactions, it is up to the economy provider to ensure a player has permission to modify a non-player account (if such feature is available in the provider).
