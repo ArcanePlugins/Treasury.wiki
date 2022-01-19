@@ -21,8 +21,9 @@ Information about the Treasury plugin: documentation for server owners.
 * **[🔌 Installation](https://github.com/lokka30/Treasury/wiki/Installing-Treasury)**
 * **[👉 Commands](https://github.com/lokka30/Treasury/wiki/Commands)**
 * **[⛔ Permissions](https://github.com/lokka30/Treasury/wiki/Permissions)**
-* 🔧 Configuration
-  * ~~**[🔧 settings.yml]()**~~ (N/A)
+* 🗂 Default Configuration Files
+  * **[🔧 settings.yml](https://github.com/lokka30/Treasury/wiki/settings.yml)**
+  * **[💬 messages.yml](https://github.com/lokka30/Treasury/wiki/messages.yml)**
 
 # 📚 Treasury Code
 
