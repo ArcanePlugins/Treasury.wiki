@@ -38,7 +38,7 @@ Follow these steps:
 Follow these steps:
 
 * Go to the directory: `platform/bukkit/plugin/target/`
-* Copy the file that starts with `treasury-bukkit-`, not the one that starts with `original`
+* Copy the file that is named using the format `treasury-bukkit-???something???.jar`. If there is a file that starts with `original`, ignore it.
 * Paste it wherever you wish to use it
 
 > Done! So long there are no errors, you've got a working JAR to use on a Bukkit server.
