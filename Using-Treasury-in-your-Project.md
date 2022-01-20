@@ -45,7 +45,7 @@ Add the repository:
         <id>other-developers</id>
         <url>https://repo.mrivanplays.com/repository/other-developers/</url>
     </repository>
-<repositories>
+</repositories>
 ```
 
 Add the dependency:
