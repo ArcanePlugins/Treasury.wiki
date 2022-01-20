@@ -37,6 +37,7 @@ A ⭐ beside a name denotes those who have contributed an exemplary amount of co
 * [NoahvdAa](https://github.com/NoahvdAa)
 * [creatorfromhell](https://github.com/creatorfromhell) ⭐
 * [portlek](https://github.com/portlek)
+* [yannicklamprecht](https://github.com/yannicklamprecht)
 * Treasury's maintainers, listed above. ⭐
 
 ## 🤝 Supporters
