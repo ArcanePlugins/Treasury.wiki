@@ -20,9 +20,6 @@ Click on a link to navigate.
 * [MrIvanPlays Repository]()
   * [Maven Setup]()
   * [Gradle Setup]()
-* [CodeMC Repository]()
-  * [Maven Setup]()
-  * [Gradle Setup]()
 * [JitPack Repository]()
   * [Maven Setup]()
   * [Gradle Setup]()
@@ -87,10 +84,61 @@ dependencies {
 }
 ```
 
-## [CodeMC](https://codemc.io)
-
-Currently unavailable, as our request is pending.
-
 ## [JitPack](https://jitpack.io)
 
-Currently unavailable.
+### Maven
+
+Add the repository:
+
+```xml
+<repositories>
+    <repository>
+        <id>JitPack</id>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
+```
+
+Add the dependency:
+
+> ⚠️ **Make sure you change the version!** The latest API verison is listed on Treasury's resource page on SpigotMC.
+
+> 🪣 If you want to use platform-specific API features, change the Artifact ID as well.
+
+```xml
+<dependencies>
+    <dependency>
+        <groupId>com.github.lokka30.treasury</groupId>
+        <artifactId>treasury-api</artifactId>
+        <version><!-- PUT THE LATEST API VERSION HERE --></version>
+        <scope>provided</scope>
+    </dependency>
+</dependencies>
+```
+
+### Gradle
+
+Add the repository:
+
+```gradle
+repositories {
+    maven { url 'https://jitpack.io' }
+}
+```
+
+Add the dependency:
+
+> ⚠️ **Make sure you change the version!** The latest API verison is listed on Treasury's resource page on SpigotMC.
+
+> 🪣 If you want to use platform-specific API features, change the Artifact ID as well.
+
+```gradle
+dependencies {
+    compileOnly "com.github.lokka30.treasury:treasury-api:PUT-THE-LATEST-API-VERSION-HERE"
+}
+```
+
+## [CodeMC](https://codemc.io)
+
+> 🙁 Currently unavailable, as our request is pending.
+
