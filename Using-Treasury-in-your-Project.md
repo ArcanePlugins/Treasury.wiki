@@ -87,6 +87,8 @@ dependencies {
 
 ## [JitPack](https://jitpack.io)
 
+> [Treasury on JitPack](https://jitpack.io/#lokka30/Treasury)
+
 ### Maven
 
 Add the repository:
