@@ -17,14 +17,15 @@
 
 Click on a link to navigate.
 
-* [MrIvanPlays Repository]()
-  * [Maven Setup]()
-  * [Gradle Setup]()
-* [JitPack Repository]()
-  * [Maven Setup]()
-  * [Gradle Setup]()
+* [MrIvanPlays Repository](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#mrivanplays-repository)
+  * [Maven Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#maven)
+  * [Gradle Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#gradle)
+* [JitPack Repository](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#jitpack)
+  * [Maven Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#maven-1)
+  * [Gradle Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#gradle-1)
+* [CodeMC Repository](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#codemc)
 
-# Official Repositories
+# Maven Dependency Guide
 
 ## [MrIvanPlays Repository](https://mrivanplays.com/)
 
