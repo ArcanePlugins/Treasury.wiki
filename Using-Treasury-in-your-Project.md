@@ -29,9 +29,7 @@ Click on a link to navigate.
 
 ## [MrIvanPlays Repository](https://mrivanplays.com/)
 
-This is Treasury's primary repository since it has high uptime and the owner, MrIvanPlays, also happens to be one of Treasury's maintainers. This means we can quickly address any issues with the repository, especially relative to the other repositories we make available.
-
-We also offer CodeMC and JitPack for additional redundancy and to offer more choice to developers.
+MrIvanPlays is a Treasury maintainer, who is kindly hosting a maven repository with Treasury on it, and is also hosting Treasury's javadocs. It has high uptime and speed, and Ivan is very easy to contact if there are any issues. In addition to Ivan's repository, we also support using the alternative repositories (listed below) to achieve additional redundancy and more choice for developers.
 
 ### Maven
 
