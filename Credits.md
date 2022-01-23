@@ -29,16 +29,16 @@ A ⭐ beside a name denotes those who have contributed an exemplary amount of co
 
 (Each new contributor is added to this list)
 
-* [Hugo5551#4042](https://www.discord.com)
+* [Hugo5551#4042](https://www.discord.io/arcaneplugins)
 * [Articdive](https://github.com/Articdive)
 * [kumpelblase2](https://www.spigotmc.org/members/kumpelblase2.14245/)
-* [Geolykt](https://github.com/Geolykt) ⭐
-* [MrNemo64](https://github.com/MrNemo64) ⭐
+* [Geolykt](https://github.com/Geolykt) (⭐)
+* [MrNemo64](https://github.com/MrNemo64) (⭐)
 * [NoahvdAa](https://github.com/NoahvdAa)
-* [creatorfromhell](https://github.com/creatorfromhell) ⭐
+* [creatorfromhell](https://github.com/creatorfromhell) (⭐)
 * [portlek](https://github.com/portlek)
 * [yannicklamprecht](https://github.com/yannicklamprecht)
-* Treasury's maintainers, listed above. ⭐
+* Treasury's maintainers, listed above. (⭐)
 
 ## 🤝 Supporters
 
