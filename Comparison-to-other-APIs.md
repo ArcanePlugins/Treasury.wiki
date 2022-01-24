@@ -36,7 +36,7 @@
         <td>Documentation (Wiki & javadocs)</td>
         <td>🟢</td>
         <td>🟡</td>
-        <td>Treasury has a great degree of documentation so server owners and developers can understand how to use it. Vault's documentation is.. okay, there is a good amount of room for improvement.</td>
+        <td>Treasury will have a far greater degree of documentation than Vault, so server owners and developers can understand how to use it. Vault's documentation is.. okay, there is a good amount of room for improvement.</td>
     </tr>
     <tr>
         <td>Time since release</td>
