@@ -20,16 +20,18 @@ Click on a link to navigate.
 * [MrIvanPlays Repository](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#mrivanplays-repository)
   * [Maven Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#maven)
   * [Gradle Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#gradle)
-* [JitPack Repository](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#jitpack)
+* [CodeMC Repository](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#codemc)
   * [Maven Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#maven-1)
   * [Gradle Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#gradle-1)
-* [CodeMC Repository](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#codemc)
+* [JitPack Repository](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#jitpack)
+  * [Maven Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#maven-2)
+  * [Gradle Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#gradle-2)
 
 # Maven Dependency Guide
 
 ## [MrIvanPlays Repository](https://mrivanplays.com/)
 
-MrIvanPlays is a Treasury maintainer, who is kindly hosting a maven repository with Treasury on it, and is also hosting Treasury's javadocs. It has high uptime and speed, and Ivan is very easy to contact if there are any issues. In addition to Ivan's repository, we also support using the alternative repositories (listed below) to achieve additional redundancy and more choice for developers.
+MrIvanPlays is a Treasury maintainer, who is kindly hosting a maven repository with Treasury on it, and is also hosting Treasury's javadocs. It has high uptime and speed, and Ivan is very easy to contact if there are any issues. In addition to Ivan's repository, we also support using the alternative repositories (listed below) to achieve additional redundancy and more choice for developers. It has the least load out of all of the repositories listed, so it should also be the fastest to build.
 
 ### Maven
 
@@ -87,6 +89,8 @@ dependencies {
 
 > [Treasury on CodeMC](https://ci.codemc.io/job/lokka30/job/Treasury/)
 
+CodeMC is a respected community which kindly offers a CI and Nexus repository, both of which Treasury utilizes.
+
 ### Maven
 
 Add the repository:
@@ -142,6 +146,8 @@ dependencies {
 ## [JitPack](https://jitpack.io)
 
 > [Treasury on JitPack](https://jitpack.io/#lokka30/Treasury)
+
+For those who just want a third option - we've got you covered. JitPack can build specific commits, releases, branches, etc for you, upon request.
 
 ### Maven
 
