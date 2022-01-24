@@ -83,6 +83,62 @@ dependencies {
 }
 ```
 
+## [CodeMC](https://codemc.io)
+
+> [Treasury on CodeMC](https://ci.codemc.io/job/lokka30/job/Treasury/)
+
+### Maven
+
+Add the repository:
+
+```xml
+<repositories>
+    <repository>
+        <id>CodeMC</id>
+        <url>https://repo.codemc.org/repository/maven-public</url>
+    </repository>
+</repositories>
+```
+
+Add the dependency:
+
+> ⚠️ **Make sure you change the version!** The latest API verison is listed on Treasury's resource page on SpigotMC.
+
+> 🪣 If you want to use platform-specific API features, change the Artifact ID as well.
+
+```xml
+<dependencies>
+    <dependency>
+        <groupId>me.lokka30</groupId>
+        <artifactId>treasury-api</artifactId>
+        <version><!-- PUT THE LATEST API VERSION HERE --></version>
+        <scope>provided</scope>
+    </dependency>
+</dependencies>
+```
+
+### Gradle
+
+Add the repository:
+
+```gradle
+repositories {
+    maven { url 'https://repo.codemc.org/repository/maven-public' }
+}
+```
+
+Add the dependency:
+
+> ⚠️ **Make sure you change the version!** The latest API verison is listed on Treasury's resource page on SpigotMC.
+
+> 🪣 If you want to use platform-specific API features, change the Artifact ID as well.
+
+```gradle
+dependencies {
+    compileOnly "me.lokka30:treasury-api:PUT-THE-LATEST-API-VERSION-HERE"
+}
+```
+
 ## [JitPack](https://jitpack.io)
 
 > [Treasury on JitPack](https://jitpack.io/#lokka30/Treasury)
@@ -138,8 +194,3 @@ dependencies {
     compileOnly "com.github.lokka30.treasury:treasury-api:PUT-THE-LATEST-API-VERSION-HERE"
 }
 ```
-
-## [CodeMC](https://codemc.io)
-
-> 🙁 Currently unavailable, as our request is pending.
-
