@@ -36,6 +36,10 @@
         <td>Prints a list of information about the Treasury plugin, e.g., what version is installed.</td>
     </tr>
     <tr>
+        <td><code>/treasury downloadLatest</code></td>
+        <td>Downloads the latest Treasury jar</td>
+    </tr>
+    <tr>
         <td colspan="2">Treasury Economy</td>
     </tr>
     <tr>
