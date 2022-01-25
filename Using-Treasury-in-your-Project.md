@@ -38,11 +38,22 @@
 
 ## [MrIvanPlays Repository](https://mrivanplays.com/)
 
-> ℹ️ MrIvanPlays is a Treasury maintainer, who is kindly hosting a maven repository with Treasury on it, and is also hosting Treasury's javadocs. It has high uptime and speed, and Ivan is very easy to contact if there are any issues. In addition to Ivan's repository, we also support using the alternative repositories (listed below) to achieve additional redundancy and more choice for developers. It has the least load out of all of the repositories listed, so it should also be the fastest to build.
+> ℹ️ MrIvanPlays is a Treasury maintainer, who is kindly hosting a maven repository with Treasury on it, also hosting Treasury's javadocs and a jenkins job, where you can download Treasury plugin from. It has high uptime and speed, and Ivan is very easy to contact if there are any issues. In addition to Ivan's repository, we also support using the alternative repositories (listed below) to achieve additional redundancy and more choice for developers. It has the least load out of all of the repositories listed, so it should also be the fastest to build.
 
 ### Maven
 
-Add the repository:
+If you are using any other library of MrIvanPlays's, you can replace your current repo.mrivanplays.com repository with:
+
+```xml
+<repositories>
+    <repository>
+        <id>maven-all</id>
+        <url>https://repo.mrivanplays.com/repository/maven-all/</url>
+    </repository>
+</repositories>
+```
+
+Otherwise this is the repository you want to use to pull Treasury:
 
 ```xml
 <repositories>
@@ -72,7 +83,16 @@ Add the dependency:
 
 ### Gradle
 
-Add the repository:
+If you are using any other library of MrIvanPlays's, you can replace your current repo.mrivanplays.com repository with:
+
+```gradle
+repositories {
+    maven { url 'https://repo.mrivanplays.com/repository/maven-all/' }
+}
+```
+
+Otherwise this is the repository you want to use to pull Treasury:
+
 
 ```gradle
 repositories {
