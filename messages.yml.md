@@ -64,21 +64,34 @@ commands:
     # Placeholders: %prefix%, %label%
     invalid-usage-unspecified:
         - "%prefix% Invalid usage - please specify a subcommand."
-        - "%prefix% For a list of available subcommands, try "&b/%label% help&7"."
+        - "%prefix% For a list of available subcommands, try '&b/%label% help&7'."
     subcommands:
+      downloadLatest:
+        # Placeholders: %prefix%, %label%
+        invalid-usage: "%prefix% Invalid usage, try '&b/%label% downloadLatest&7'."
+        # Placeholders: %prefix%
+        started: "%prefix% &7Download process started."
+        # Placeholders: %prefix%
+        error-occurred: "%prefix% &7Unable to retrieve information/download jar. See console for more details."
+        # Placeholders: %prefix%
+        couldnt-parse: "%prefix% &7Something went wrong whilst parsing latest build download data. Please notify a Treasury developer ASAP!"
+        # Placeholders: %prefix%
+        already-latest: "%prefix% &7You are already running the latest version of Treasury!"
+        # Placeholders: %prefix%, %time%
+        success: "%prefix% &7Successfully downloaded the latest Treasury jar (took &b%time%ms&7). Please restart your server in order for it to take effect."
       economy:
         # Placeholders: %prefix%, %label%
         invalid-usage-unspecified:
             - "%prefix% Invalid usage - please specify a subcommand."
-            - "%prefix% For a list of available subcommands, try "&b/%label% economy help&7"."
+            - "%prefix% For a list of available subcommands, try '&b/%label% economy help&7'."
         # Placeholders: %prefix%, %label%, %subcomand%
         invalid-usage-specified:
-            - "%prefix% Invalid subcommand "&b%subcommand%&7"."
-            - "%prefix% For a list of available subcommands, try "&b/%label% economy help&7"."
+            - "%prefix% Invalid subcommand '&b%subcommand%&7'."
+            - "%prefix% For a list of available subcommands, try '&b/%label% economy help&7'."
         info:
           # Placeholders: %prefix%, %label%
           invalid-usage:
-              - "%prefix% Invalid usage, try "&b/%label% economy help&7"."
+              - "%prefix% Invalid usage, try '&b/%label% economy help&7'."
           # Placeholders: %prefix%
           economy-provider-unavailable:
               - "&f&nEconomy Provider"
@@ -99,7 +112,7 @@ commands:
         help:
           # Placeholders: %prefix%, %label%
           invalid-usage:
-              - "%prefix% Invalid usage, try "&b/%label% economy help&7"."
+              - "%prefix% Invalid usage, try '&b/%label% economy help&7'."
           # Placeholders: %prefix%
           available-commands:
               - "%prefix% Available commands:"
@@ -109,18 +122,19 @@ commands:
       help:
         # Placeholders: %prefix%, %label%
         invalid-usage:
-            - "%prefix% Invalid usage, try "&b/%label% help&7"."
+            - "%prefix% Invalid usage, try '&b/%label% help&7'."
         # Placeholders: %prefix%
         available-commands:
             - "%prefix% Available commands:"
             - " &8&m->&b /treasury help &8- &7view a list of Treasury's commands."
             - " &8&m->&b /treasury info &8- &7view info about Treasury."
             - " &8&m->&b /treasury reload &8- &7re-load all of Treasury's configuration files."
+            - " &8&m->&b /treasury downloadLatest &8- &7downloads the latest Treasury plugin jar."
             - " &8&m->&b /treasury economy &8 - &7economy specific commands"
       info:
         # Placeholders: %prefix%, %label%
         invalid-usage:
-            - "%prefix% Invalid usage, try "&b/%label% info&7"."
+            - "%prefix% Invalid usage, try '&b/%label% info&7'."
         # Placeholders: %prefix%, %version%, %description%, %credits%,
         #               %latest-api-version%, %repository%
         treasury:
@@ -134,11 +148,11 @@ commands:
         # Placeholders: %prefix%
         misc-info:
             - "&f&nMiscellaneous Info:"
-            - "&8 &m->&7 For a list of commands, run "&b/treasury help&7"."
+            - "&8 &m->&7 For a list of commands, run '&b/treasury help&7'."
       migrate:
         # Placeholders: %prefix%, %label%, %providers%
         invalid-usage:
-            - "%prefix% Invalid usage, try "&b/%label% migrate <providerFrom> <providerTo>&7"."
+            - "%prefix% Invalid usage, try '&b/%label% migrate <providerFrom> <providerTo>&7'."
             - "%prefix% Valid economy providers: &b%providers%&7."
         # Placeholders: %prefix%
         requires-two-providers:
@@ -173,7 +187,7 @@ commands:
       reload:
         # Placeholders: %prefix%, %label%
         invalid-usage:
-            - "%prefix% Invalid usage, try "&b/%label% reload&7"."
+            - "%prefix% Invalid usage, try '&b/%label% reload&7'."
         # Placeholders: %prefix%
         reload-start:
             - "%prefix% Reloading Treasury..."
@@ -182,7 +196,6 @@ commands:
             - "%prefix% Reload successful &8(&7took &b%time%ms&8)&7."
     # Placeholders: %prefix%, %label%, %subcomand%
     invalid-usage-specified:
-        - "%prefix% Invalid subcommand "&b%subcommand%&7"."
-        - "%prefix% For a list of available subcommands, try "&b/%label% help&7"."
-
+        - "%prefix% Invalid subcommand '&b%subcommand%&7'."
+        - "%prefix% For a list of available subcommands, try '&b/%label% help&7'."
 ```
