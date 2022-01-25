@@ -2,7 +2,7 @@
 
 ***
 
-# 📦 Treasury Project
+# 🏦 Treasury Project
 
 Information about the Treasury project, in general.
 
@@ -25,7 +25,7 @@ Information about the Treasury plugin: documentation for server owners.
   * **[🔧 settings.yml](https://github.com/lokka30/Treasury/wiki/settings.yml)**
   * **[💬 messages.yml](https://github.com/lokka30/Treasury/wiki/messages.yml)**
 
-# 📚 Treasury Code
+# 📚 Treasury Development
 
 Information about Treasury's code: documentation for developers.
 
