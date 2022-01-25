@@ -29,6 +29,9 @@
 * `treasury.command.treasury.reload`
   * Gives user the ability to run the `/treasury reload` command.
   * Default: given to operators only.
+* `treasury.command.treasury.downloadLatest`
+  * Gives user the ability to run the `/treasury downloadLatest` command.
+  * Default: given to operators only.
 * `treasury.command.treasury.economy`
   * Gives user the ability to run the `/treasury economy` command.
   * Does not give access to its subcommands.
