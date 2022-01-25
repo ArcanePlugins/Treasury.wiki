@@ -19,7 +19,7 @@ To use Treasury in your project, you'll need to import it so your IDE recognizes
 
 Click on a link to navigate.
 
-## [Dependency Guide]()
+## [Dependency Guide](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#dependency-guide-1)
 
 1. [MrIvanPlays Repository](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#mrivanplays-repository)
     * [Maven Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#maven)
@@ -31,7 +31,7 @@ Click on a link to navigate.
     * [Maven Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#maven-2)
     * [Gradle Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#gradle-2)
 
-## [Available APIs]()
+## [Available APIs](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#available-apis-1)
 * [Economy API](https://github.com/lokka30/Treasury/wiki/Treasury's-Economy-API)
 
 # Dependency Guide
