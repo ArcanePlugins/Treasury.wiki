@@ -7,26 +7,120 @@
         <th>Notes</th>
     </tr>
     <tr>
-        <td>❓ ??%</td>
+        <td>🟠 60%</td>
         <td>v1.0.0</td>
         <td>This page is work-in-progress.</td>
     </tr>
 </table>
 
-# About
+# **Description**
 
-Treasury contains an Economy API which facilitates the interaction between Economy Providers and Consumers. For example, a shop plugin can request the balance of a player, and withdraw from their balance.
+Treasury's main feature is its Economy API. The Economy API facilitates the interaction between consumer plugins to economy service providers. Instead of a plugin needing to provide individual support for each economy provider out there, they can simply do it all through Treasury, which acts as a middleman between an economy service provider plugin and whichever consumer plugin desires to utilize it.
 
-Here is a diagram which might help illustrate how plugins use Treasury's Economy API:
+Many Minecraft servers have adopted virtual economies over the years, necessitating the use of three main types of plugins to achieve it:
+1. An economy service provider, such as [TheNewEconomy](), [EssentialsX]() or [ElementalEconomy](). These store all of the player data for the economy (i.e. player's balances), and offers commands such as `/pay` and `/baltop` for simple balance management on an individual basis.
+2. An economy consumer plugin, such as [JobsReborn](), [Shopkeepers]() or [ChestShop](). These create transactions (i.e. withdrawals and deposits) for players.
+3. An economy API, such as [Treasury](), [Reserve]() or [Vault](). These sit in between the provider and consumer plugins to maintain very easy indirect integration between them.
 
-![Example Economy API Diagram](https://i.ibb.co/5vSJswf/Treasury-Economy-API-Example-Diagram.png)
+The API is the result of multiple developers reflecting upon Vault's popular yet flawed API, then building a new API from scratch to solve all of the issues. Feel free to read more about the comparison with Vault's API [here](https://github.com/lokka30/Treasury/wiki/Comparison-to-other-APIs).
 
-# Accounts
+> 📜 **Note:** Treasury is not an economy provider or consumer. It is intentionally designed not to fulfill any of these tasks, since it is a library plugin.
 
-The Economy API offers Player and Non-Player accounts.
+> 🔗 **Link:** [Click here](https://lokka30.github.io/Treasury/javadocs/) to view Treasury's javadocs, which explain how all of the internals work.
 
-## Player Accounts
-Player Accounts are owned by individual players. Treasury does not pose any limits for players to manage their own balances.
+# **Fundamental Systems**
 
-## Non-Player Accounts
-Non-Player Accounts, however, are not owned by any single user. Instead, these accounts can have any amount of *members*, which are individual players with their own set of account management permissions which control their access to interacting with the non-player account. Non-Player accounts can also serve as bank accounts through using the Account Members and Account Permissions systems, built-in. Treasury does not limit any transactions, it is up to the economy provider to ensure a player has permission to modify a non-player account (if such feature is available in the provider). We've made this extremely easy to check.
+Treasury's Economy API is made up of several components which interlink to facilitate the economy system for servers.
+
+## **Accounts**
+
+An Account is an object which holds balances in any amount of currencies.
+
+There are two types of accounts, and two sub-systems of the Accounts system, all described below.
+
+All accounts are bound by an identifier, which is simply any text (`String`), e.g. `MiningCompanyBank`.
+
+### **Type: Player Accounts**
+
+Player accounts are owned by an individual player, which is assumed to have full control over all of their balances. These accounts are bound to the owning player's unique ID (UUID) of their Minecraft account.
+
+Example usage:
+* Player `Notch` joins the server for the **first time**. "Welcome!"
+* Economy service providing plugin, `SampleEconomy`:
+  * creates a new account for `Notch`.
+  * adds the default balance of `$50 Dollars` to `Notch`.
+* Economy consumer plugin `DailyReward` gives a join reward to `Notch` of `1 Token`.
+* Player `jeb_` gifts the player `Notch` an amount of `$12.34 Dollars`.
+* Player `Notch` purchases tools from the server shop provided by the economy consumer plugin `ChestShop` using all of their balance in `Dollars`. They still have `1 Token`.
+
+### **Type: Non-Player Accounts**
+
+Non-player accounts are different to player accounts in that they are not bound to any player. Instead, they can hold a list of 'account members' (this sub-system is described below), each of which has their own 'account permissions' (this sub-system is also described below).
+
+Our Non-Player Accounts contrast against Vault's Bank Accounts, since the latter requires an owning player and has no permissions functionality. We believe our system is better since there are many cases where an account is desired which is not bound to a specific player, such as a town/faction balance.
+
+### **Sub-System: Account Members**
+
+> 📜 **Note:** By design, as a default, Treasury limits Player Accounts to only having one member, being the Player associated with each account. This can be easily overriden by the Provider, although it is not recommended. We advise consumer plugins to avoid modifying account members on Player Accounts.
+
+Account Members are Players who have at least one Account Permission with an associated account. For example, a village could have a non-player account named `VillageBank`, with `Notch` and `jeb_` as account members.
+
+### **Sub-System: Account Permissions**
+
+> 📜 **Note:** By design, as a default, Treasury limits Player Accounts to having the Player associated with each PlayerAccount to hold all available Account Permissions. This can be easily overriden by the Provider, although it is not recommended. We advise consumer plugins to avoid modifying account permissions on Player Accounts.
+
+Account Members can have one or more Account Permissions. These signal what each account member is allowed to do with the account. For example, an account member may have the `BALANCE` permission (to view its balance) and the `DEPOSIT` permission, but not the `WITHDRAW` permission.
+
+> ⚠ **Warning:** Treasury does not care if a transaction occurs with a user who does not have adequate Account Permissions to do so. The economy provider is expected to handle the permissions side of things, Treasury just sets the standard of which permissions exist, how to retrieve them, etc. Such is the case because Treasury is designed to possess minimal interference in its APIs, which gives more control to the plugins utilizing them.
+
+## **Currencies**
+
+Another one of Treasury's signature features is multi-currency support.
+
+Even economy consumers can attempt to register new currencies! Of course, this is all in the control by the economy provider in use, such requests can be outright rejected, it's all up to the economy provider.
+
+Each currency has its own:
+* identifier (e.g. `dollar`).
+* symbol (e.g. `$`)
+* decimal character (e.g. `.`)
+* singular display name (e.g. `Dollar`)
+* plural display name (e.g. `Dollars`)
+* starting balance (e.g. `$50.00`)
+  * Treasury allows starting balances to differ per-player, whilst still also allowing a 'global' starting balance for each currency to be retrieved. (e.g. `Notch`'s starting balance is `$100.00`)
+
+An economy provider is also expected to make a single currency a primary one - e.g. `Dollars`. This acts as the 'main' currency which is used most commonly.
+
+Treasury also facilitates the conversion between currencies, e.g. from `Dollars` to `Tokens`. This is handled by the economy provider, although it is common to see currencies being assigned a 'relative value multiplier' to represent how much each currency is worth. For example, `Tokens` may be worth 12x more than `Dollars`, so it requires `$12` to convert to `1 Token`.
+
+Lastly, Treasury makes it simple for any plugin to get a formatted amount of a currency. For example, a balance of `10.239014` in the currency `dollar` can be translated to `$10.24` or `10.24 Dollars`. Lots of customization potential! 😃
+
+## **Subscriptions**
+
+// TODO. Reference: https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/response/EconomySubscriber.java
+
+## **Transactions**
+
+// TODO. Reference: https://github.com/lokka30/Treasury/tree/master/api/src/main/java/me/lokka30/treasury/api/economy/transaction
+
+## **Economy API Version**
+
+// TODO. Reference: https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/misc/EconomyAPIVersion.java
+
+## **Optional Features**
+
+### **Negative Balances**
+
+Economy providers can choose whether they wish to store balances of accounts which are negative (below-zero).
+
+### **Bukkit Events**
+
+// TODO. Reference: https://github.com/lokka30/Treasury/tree/master/platform/bukkit/api/src/main/java/me/lokka30/treasury/api/economy/event
+
+# **Plugin-Side Utilities**
+
+The Treasury plugin offers a few utilities to aid in managing the economy. These being:
+
+1. Simple migration between economy providers, using `/treasury economy migrate`;
+2. View generic information about the primary economy provider on the server, using `/treasury economy info`.
+
+More utility features may be added upon request. The current list is not final. 🙂
