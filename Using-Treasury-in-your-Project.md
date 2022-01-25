@@ -13,8 +13,6 @@
     </tr>
 </table>
 
-# Dependency Guide
-
 To use Treasury in your project, you'll need to import it so your IDE recognizes the API's code. 
 
 # Quick Navigation
