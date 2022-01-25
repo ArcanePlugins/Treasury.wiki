@@ -71,4 +71,11 @@ update-checker:
   # This setting allows you to enable/disable the update checker.
   # Type: Boolean | Default: `true`
   enabled: true
+
+# ## Where to download latest Treasury version from
+# This is for /treasury downloadLatest command
+# Available options:
+#  - mrivanplays: specifies to download from ci.mrivanplays.com
+#  - codemc: specifies to download from ci.codemc.io
+download-platform: "mrivanplays"
 ```
