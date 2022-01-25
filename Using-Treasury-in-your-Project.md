@@ -13,7 +13,7 @@
     </tr>
 </table>
 
-To use Treasury in your project, you'll need to import it so your IDE recognizes the API's code. 
+> ℹ️ To use Treasury in your project, you'll need to import it so your IDE recognizes the API's code. 
 
 # Quick Navigation
 
@@ -38,7 +38,7 @@ Click on a link to navigate.
 
 ## [MrIvanPlays Repository](https://mrivanplays.com/)
 
-MrIvanPlays is a Treasury maintainer, who is kindly hosting a maven repository with Treasury on it, and is also hosting Treasury's javadocs. It has high uptime and speed, and Ivan is very easy to contact if there are any issues. In addition to Ivan's repository, we also support using the alternative repositories (listed below) to achieve additional redundancy and more choice for developers. It has the least load out of all of the repositories listed, so it should also be the fastest to build.
+> ℹ️ MrIvanPlays is a Treasury maintainer, who is kindly hosting a maven repository with Treasury on it, and is also hosting Treasury's javadocs. It has high uptime and speed, and Ivan is very easy to contact if there are any issues. In addition to Ivan's repository, we also support using the alternative repositories (listed below) to achieve additional redundancy and more choice for developers. It has the least load out of all of the repositories listed, so it should also be the fastest to build.
 
 ### Maven
 
