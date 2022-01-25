@@ -31,7 +31,7 @@ Click on a link to navigate.
     * [Maven Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#maven-2)
     * [Gradle Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#gradle-2)
 
-## [Available APIs](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#available-apis-1)
+## [Available APIs](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#economy-api)
 * [Economy API](https://github.com/lokka30/Treasury/wiki/Treasury's-Economy-API)
 
 # Dependency Guide
