@@ -17,7 +17,7 @@
 
 # Quick Navigation
 
-Click on a link to navigate.
+> ℹ️ Click on a link to navigate.
 
 ## [Dependency Guide](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#dependency-guide-1)
 
