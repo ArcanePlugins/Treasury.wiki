@@ -104,7 +104,9 @@ Lastly, Treasury makes it simple for any plugin to get a formatted amount of a c
 
 ## **Economy API Version**
 
-// TODO. Reference: https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/misc/EconomyAPIVersion.java
+To enhance compatibility between API changes, Treasury makes it very easy for economy consumers to see which Economy API Version an economy service provider is using.
+
+The versions are stored in the [EconomyAPIVersion](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/misc/EconomyAPIVersion.java) enum, formatted as `v[MAJOR].[MINOR]` (notice the exclusion of `[PATCH]`, which is only used for Treasury's *plugin* version).
 
 ## **Optional Features**
 
