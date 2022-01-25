@@ -13,21 +13,30 @@
     </tr>
 </table>
 
+# Dependency Guide
+
+To use Treasury in your project, you'll need to import it so your IDE recognizes the API's code. 
+
 # Quick Navigation
 
 Click on a link to navigate.
 
-* [MrIvanPlays Repository](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#mrivanplays-repository)
-  * [Maven Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#maven)
-  * [Gradle Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#gradle)
-* [CodeMC Repository](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#codemc)
-  * [Maven Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#maven-1)
-  * [Gradle Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#gradle-1)
-* [JitPack Repository](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#jitpack)
-  * [Maven Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#maven-2)
-  * [Gradle Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#gradle-2)
+## [Dependency Guide]()
 
-# Maven Dependency Guide
+1. [MrIvanPlays Repository](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#mrivanplays-repository)
+    * [Maven Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#maven)
+    * [Gradle Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#gradle)
+2. [CodeMC Repository](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#codemc)
+    * [Maven Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#maven-1)
+    * [Gradle Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#gradle-1)
+3. [JitPack Repository](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#jitpack)
+    * [Maven Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#maven-2)
+    * [Gradle Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#gradle-2)
+
+## [Available APIs]()
+* [Economy API](https://github.com/lokka30/Treasury/wiki/Treasury's-Economy-API)
+
+# Dependency Guide
 
 ## [MrIvanPlays Repository](https://mrivanplays.com/)
 
@@ -200,3 +209,11 @@ dependencies {
     compileOnly "com.github.lokka30.treasury:treasury-api:PUT-THE-LATEST-API-VERSION-HERE"
 }
 ```
+
+# Available APIs
+
+## [Economy API](https://github.com/lokka30/Treasury/wiki/Treasury's-Economy-API)
+
+Treasury's Economy API is designed to be a direct upgrade to Vault's, unlocking far more potential with any plugin that interfaces with the server's economy.
+
+> ## ...more are on their way! :smiley:...
