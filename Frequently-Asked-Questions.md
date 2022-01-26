@@ -9,7 +9,7 @@
     <tr>
         <td>🟢 100%</td>
         <td>v1.0.0</td>
-        <td>This page will be expanded upon over time.</td>
+        <td>This page will be expanded upon over time. Ask us questions! 😛</td>
     </tr>
 </table>
 
