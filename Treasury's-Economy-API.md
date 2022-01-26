@@ -9,7 +9,14 @@
     <tr>
         <td>🟠 60%</td>
         <td>v1.0.0</td>
-        <td>This page is work-in-progress.</td>
+        <td>
+            <p>To-do list:</p>
+            <ul>
+                <li>Add links to the 'Description' section.</li>
+                <li>Complete the 'Subscriptions' section.</li>
+                <li>Convert source code links to Javadoc links.</li>
+            </ul>
+        </td>
     </tr>
 </table>
 
@@ -102,7 +109,21 @@ Lastly, Treasury makes it simple for any plugin to get a formatted amount of a c
 
 ## **Transactions**
 
-// TODO. Reference: https://github.com/lokka30/Treasury/tree/master/api/src/main/java/me/lokka30/treasury/api/economy/transaction
+[Transactions](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/transaction/EconomyTransaction.java) are objects which contain data about a deposit or withdrawal into an account.
+
+Each transaction contains the following data:
+* `Currency ID`: what currency was used
+* `Initiator`: who/what initiated the transaction (player, plugin or server)
+* `Timestamp` (`now` by default): when the transaction occurred
+* `Type`: whether the transaction was a deposit or withdrawal
+* `Reason` (optional): why the transaction occurred
+* `Amount`: how much money was involved in the transaction
+* `Importance`: how important the transaction was. Example:
+  * `HIGH`: payments with `/pay`
+  * `MEDIUM`: transactions in the server store
+  * `LOW`: payments from quests & jobs
+
+Treasury also allows for an account's [transaction history to be retrieved from the economy provider](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/account/Account.java#L377).
 
 ## **Economy API Version**
 
