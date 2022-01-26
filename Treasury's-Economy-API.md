@@ -12,7 +12,7 @@
         <td>
             <p>To-do list:</p>
             <ul>
-                <li>Add links to the 'Description' section.</li>
+                <li>Add URLs to the links. Almost all of them are missing.</li>
                 <li>Convert source code links to Javadoc links.</li>
             </ul>
         </td>
@@ -21,7 +21,7 @@
 
 # **Description**
 
-Treasury's main feature is its Economy API. The Economy API facilitates the interaction between consumer plugins to economy providers. Instead of a plugin needing to provide individual support for each economy provider out there, they can simply do it all through Treasury, which acts as a middleman between an economy provider plugin and whichever consumer plugin desires to utilize it.
+Treasury's main feature is its [Economy API](). The Economy API facilitates the interaction between consumer plugins to economy providers. Instead of a plugin needing to provide individual support for each economy provider out there, they can simply do it all through Treasury, which acts as a middleman between an economy provider plugin and whichever consumer plugin desires to utilize it.
 
 Many Minecraft servers have adopted virtual economies over the years, necessitating the use of three main types of plugins to achieve it:
 1. An economy provider, such as [TheNewEconomy](), [EssentialsX]() or [ElementalEconomy](). These store all of the player data for the economy (i.e. player's balances), and offers commands such as `/pay` and `/baltop` for simple balance management on an individual basis.
@@ -40,15 +40,15 @@ Treasury's Economy API is made up of several components which interlink to facil
 
 ## **Accounts**
 
-An Account is an object which holds balances in any amount of currencies.
+An [Account]() is an object which holds balances in any amount of currencies [(currencies are described below)]().
 
-There are two types of accounts, and two sub-systems of the Accounts system, all described below.
+There are two types of accounts, and two sub-systems of the Accounts system.
 
-All accounts are bound by an identifier, which is simply any text (`String`), e.g. `MiningCompanyBank`.
+All accounts are bound by an identifier, which is simply any text (`String`), e.g. `MiningCompanyBank` or `ValleyTown`.
 
 ### **Type: Player Accounts**
 
-Player accounts are owned by an individual player, which is assumed to have full control over all of their balances. These accounts are bound to the owning player's unique ID (UUID) of their Minecraft account.
+[Player accounts]() are owned by an individual player, which is assumed to have full control over all of their balances. These accounts are bound to the owning player's unique ID (UUID) of their Minecraft account.
 
 Example usage:
 * Player `Notch` joins the server for the **first time**. "Welcome!"
@@ -61,29 +61,29 @@ Example usage:
 
 ### **Type: Non-Player Accounts**
 
-Non-player accounts are different to player accounts in that they are not bound to any player. Instead, they can hold a list of 'account members' (this sub-system is described below), each of which has their own 'account permissions' (this sub-system is also described below).
+[Non-player accounts]() are different to player accounts in that they are not bound to any player. Instead, they can hold a list of 'account members' (this sub-system is described below), each of which has their own 'account permissions' (this sub-system is also described below).
 
-Our Non-Player Accounts contrast against Vault's Bank Accounts, since the latter requires an owning player and has no permissions functionality. We believe our system is better since there are many cases where an account is desired which is not bound to a specific player, such as a town/faction balance.
+Our Non-Player Accounts contrast against Vault's Bank Accounts, as the latter requires an owning player and has no permissions functionality. We believe our system is better since there are many cases where an account is desired which is not bound to a specific player, such as a town/faction balance.
 
 ### **Sub-System: Account Members**
 
-> 📜 **Note:** By design, as a default, Treasury limits Player Accounts to only having one member, being the Player associated with each account. This can be easily overriden by the Provider, although it is not recommended. We advise consumer plugins to avoid modifying account members on Player Accounts.
+[Account Members]() are players who have at least one Account Permission [(described below)]() with an associated account. For example, a village could have a non-player account named `VillageBank`, with `Notch` and `jeb_` as account members.
 
-Account Members are Players who have at least one Account Permission with an associated account. For example, a village could have a non-player account named `VillageBank`, with `Notch` and `jeb_` as account members.
+> 📜 **Note:** By design, as a default, Treasury limits Player Accounts to only having one member, being the Player associated with each account. This can be easily overriden by the Provider, although it is not recommended. We advise consumer plugins to avoid modifying account members on Player Accounts.
 
 ### **Sub-System: Account Permissions**
 
+Account Members can have one or more [Account Permissions](). These signal what each account member is allowed to do with the account. For example, an account member may have the [`BALANCE`]() permission (to view its balance) and the [`DEPOSIT`]() permission, but not the [`WITHDRAW`]() permission.
+
+Account permissions are handled with [`TriState`]() values, being [`TRUE`](), [`FALSE`]() or [`UNSPECIFIED`]().
+
 > 📜 **Note:** By design, as a default, Treasury limits Player Accounts to having the Player associated with each PlayerAccount to hold all available Account Permissions. This can be easily overriden by the Provider, although it is not recommended. We advise consumer plugins to avoid modifying account permissions on Player Accounts.
-
-Account Members can have one or more Account Permissions. These signal what each account member is allowed to do with the account. For example, an account member may have the `BALANCE` permission (to view its balance) and the `DEPOSIT` permission, but not the `WITHDRAW` permission.
-
-Account permissions are handled with `TriState` values, being `TRUE`, `FALSE` or `UNSPECIFIED`.
 
 > ⚠ **Warning:** Treasury does not care if a transaction occurs with a user who does not have adequate Account Permissions to do so. The economy provider is expected to handle the permissions side of things, Treasury just sets the standard of which permissions exist, how to retrieve them, etc. Such is the case because Treasury is designed to possess minimal interference in its APIs, which gives more control to the plugins utilizing them.
 
 ## **Currencies**
 
-Another one of Treasury's signature features is multi-currency support.
+Another one of Treasury's signature features is multi-currency support through our [`Currency`]() interface.
 
 Even economy consumers can attempt to register new currencies! Of course, this is all in the control by the economy provider in use, such requests can be outright rejected, it's all up to the economy provider.
 
@@ -104,13 +104,13 @@ Lastly, Treasury makes it simple for any plugin to get a formatted amount of a c
 
 ## **Subscriptions**
 
-Gone are the days where your server freezes whilst your economy provider makes a query to the database. Treasury has made achieving concurrency throughout the Economy API extremely easy, through the [EconomySubscriber](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/response/EconomySubscriber.java) interface.
+Gone are the days where your server freezes whilst your economy provider makes a query to the database. Treasury has made achieving concurrency throughout the Economy API extremely easy, through the [`EconomySubscriber`](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/response/EconomySubscriber.java) interface.
 
-This interface is very simple: economy consumers call a method such as `retrieveBalance`, and await a response from the economy provider. The economy provider will respond with a `success` (accompanied with the value requested), or a `failure` (accompanied with an [EconomyException](), which describes the error that occurred).
+This interface is very simple: economy consumers call a method such as [`retrieveBalance`](), and await a response from the economy provider. This is usually achieved within milliseconds, depending on the speed of the economy provider's database. The economy provider will respond with a [`success`]() (accompanied with the value requested), or a [`failure`]() (accompanied with an [`EconomyException`](), which describes whichever error that occurred).
 
 What this achieves, is that you can ask the economy provider to do something, without having to expect it to happen instantly. Most of the time it doesn't need to happen instantly, but other APIs such as Vault force it to, lagging the server unnecessarily.
 
-The EconomySubscriber was designed with the intention to be very easy for lesser skilled developers to adopt. If you are comfortable with doing so, converting it to a [CompletableFuture](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/CompletableFuture.html) and using that will make your code cleaner (and you can use additional logic thanks to the class). This is achieved using the [`EconomySubscriber#asFuture` method](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/response/EconomySubscriber.java#L76). In addition, where any subscriptions are required to happen instantly (like in Vault), you can utilize the CompletableFuture conversion to stall the thread until the request is complete (not recommended of course).
+The EconomySubscriber was designed with the intention to be very easy for lesser skilled developers to adopt. If you are comfortable with doing so, converting it to a [`CompletableFuture`](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/CompletableFuture.html) and using that will make your code cleaner (and you can use additional logic thanks to the class). This is achieved using the [`EconomySubscriber#asFuture` method](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/response/EconomySubscriber.java#L76). In addition, where any subscriptions are required to happen instantly (like in Vault), you can utilize the CompletableFuture conversion to stall the thread until the request is complete (not recommended of course).
 
 Example (`EconomySubscriber`), setting a balance from a command:
 ```java
