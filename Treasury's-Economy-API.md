@@ -7,7 +7,7 @@
         <th>Notes</th>
     </tr>
     <tr>
-        <td>🟡 85%</td>
+        <td>🟢 90%</td>
         <td>v1.0.0</td>
         <td>
             <p>To-do list:</p>
@@ -85,7 +85,7 @@ Account permissions are handled with [`TriState`]() values, being [`TRUE`](), [`
 
 Another one of Treasury's signature features is multi-currency support through our [`Currency`]() interface.
 
-Even economy consumers can attempt to register new currencies! Of course, this is all in the control by the economy provider in use, such requests can be outright rejected, it's all up to the economy provider.
+Even economy consumers can [attempt to register new currencies]()! Of course, this is all in the control by the economy provider in use, such requests can be outright rejected, it's all up to the economy provider. 😉
 
 Each currency has its own:
 * identifier (e.g. `dollar`).
@@ -96,11 +96,11 @@ Each currency has its own:
 * starting balance (e.g. `$50.00`)
   * Treasury allows starting balances to differ per-player, whilst still also allowing a 'global' starting balance for each currency to be retrieved. (e.g. `Notch`'s starting balance is `$100.00`)
 
-An economy provider is also expected to make a single currency a primary one - e.g. `Dollars`. This acts as the 'main' currency which is used most commonly.
+An economy provider is also expected to make a single currency a [primary]() one - e.g. `Dollars`. This acts as the 'main' currency which is used most commonly.
 
-Treasury also facilitates the conversion between currencies, e.g. from `Dollars` to `Tokens`. This is handled by the economy provider, although it is common to see currencies being assigned a 'relative value multiplier' to represent how much each currency is worth. For example, `Tokens` may be worth 12x more than `Dollars`, so it requires `$12` to convert to `1 Token`.
+Treasury also facilitates the [conversion]() between currencies, e.g. from `Dollars` to `Tokens`. This is handled by the economy provider, although it is common to see currencies being assigned a 'relative value multiplier' to represent how much each currency is worth. For example, `Tokens` may be worth 12x more than `Dollars`, so it requires `$12` to convert to `1 Token`.
 
-Lastly, Treasury makes it simple for any plugin to get a formatted amount of a currency. For example, a balance of `10.239014` in the currency `dollar` can be translated to `$10.24` or `10.24 Dollars`. Lots of customization potential! 😃
+Lastly, Treasury makes it simple for any plugin to [get a formatted amount]() of a currency. For example, a balance of `10.239014` in the currency `dollar` can be translated to `$10.24` or `10.24 Dollars`. Lots of customization potential! 😃
 
 ## **Subscriptions**
 
@@ -200,8 +200,6 @@ public void setBalance(
     });
 }
 ```
-
-// TODO. Reference: https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/response/EconomySubscriber.java
 
 ## **Transactions**
 
