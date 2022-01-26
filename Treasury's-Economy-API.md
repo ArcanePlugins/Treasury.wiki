@@ -124,13 +124,7 @@ public void setBalance(
     // Create initiator object: check if CommandSender is a player or not
     final EconomyTransactionInitiator<?> initiator;
     if(sender instanceof Player) {
-        initiator = new EconomyTransactionInitiator<>() {
-            @Override
-            public Object getData() { return ((Player) sender).getUniqueId(); }
-
-            @Override
-            public @NotNull Type getType() { return Type.PLAYER;}
-        };
+        initiator = EconomyTransactionInitiator.createInitiator(Type.PLAYER, ((Player sender).getUniqueId());
     } else {
         initiator = EconomyTransactionInitiator.SERVER;
     }
@@ -172,13 +166,7 @@ public void setBalance(
     // Create initiator object: check if CommandSender is a player or not
     final EconomyTransactionInitiator<?> initiator;
     if(sender instanceof Player) {
-        initiator = new EconomyTransactionInitiator<>() {
-            @Override
-            public Object getData() { return ((Player) sender).getUniqueId(); }
-
-            @Override
-            public @NotNull Type getType() { return Type.PLAYER;}
-        };
+        initiator = EconomyTransactionInitiator.createInitiator(Type.PLAYER, ((Player sender).getUniqueId());
     } else {
         initiator = EconomyTransactionInitiator.SERVER;
     }
