@@ -9,7 +9,7 @@
     <tr>
         <td>🟢 100%</td>
         <td>v1.0.0</td>
-        <td>Missing links for the Spigot page at the moment.</td>
+        <td>None</td>
     </tr>
 </table>
 
@@ -20,7 +20,7 @@
 Follow these steps in order:
 
 * Download the latest version of the **Treasury** plugin:
-  * Bukkit/Spigot/Paper/etc Servers: ~~[Download from SpigotMC.org]()~~.
+  * Bukkit/Spigot/Paper/etc Servers: ~~[Download from SpigotMC.org](https://www.spigotmc.org/resources/99531/)~~.
 * Move the downloaded file into your server's `/plugins/` directory.
 * Ensure you have a suitable economy provider plugin installed. If you are unsure, feel free to [contact our support](https://github.com/lokka30/Treasury/wiki/Contact-Treasury's-Support-Team) and we can recommend you some.
 * Re-start / start your server.
