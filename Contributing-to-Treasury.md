@@ -88,14 +88,14 @@ Example ~~(not written inside an IDE so it is not particularly ideal)~~:
 void retrieveFooData(EconomySubscriber<Foo> subscription);
 ```
 
-If you need a code example in a javadoc, you shall use a combination of `<pre>` and `{@code}` e.g:
+If you need a code example in a javadoc, you should use the `<pre>` tag.
 ```java
 /**
 * Retrieves the {@link Foo} data of this {@code Something}
 * <p>
 * An example of how you should handle {@code Foo} data: 
 * <p>
-* <pre>{@code
+* <pre>
 *    retrieveFooData(new EconomySubscriber<Foo>() {
 *        @Override
 *        public void succeed(Foo foo) {
@@ -105,7 +105,7 @@ If you need a code example in a javadoc, you shall use a combination of `<pre>` 
 *        // failure method
 *        // ...
 *    });
-* }</pre>
+* </pre>
 * @param subscription the {@link EconomySubscriber} accepting the {@link Foo} data
 * @author MrIvanPlays
 * @since {@link EconomyAPIVersion#v1_0 v1.0}
@@ -117,7 +117,7 @@ If you are modifying an already existing method, you might want to add yourself 
 ```java
 /**
 // ...
-* @author MrIvanPlays, Ceca
+* @author MrIvanPlays, YourNameHere
 */
 // ...
 ```
