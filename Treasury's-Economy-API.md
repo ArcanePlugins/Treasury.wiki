@@ -7,13 +7,12 @@
         <th>Notes</th>
     </tr>
     <tr>
-        <td>🟡 70%</td>
+        <td>🟡 85%</td>
         <td>v1.0.0</td>
         <td>
             <p>To-do list:</p>
             <ul>
                 <li>Add links to the 'Description' section.</li>
-                <li>Complete the 'Subscriptions' section.</li>
                 <li>Convert source code links to Javadoc links.</li>
             </ul>
         </td>
@@ -104,6 +103,103 @@ Treasury also facilitates the conversion between currencies, e.g. from `Dollars`
 Lastly, Treasury makes it simple for any plugin to get a formatted amount of a currency. For example, a balance of `10.239014` in the currency `dollar` can be translated to `$10.24` or `10.24 Dollars`. Lots of customization potential! 😃
 
 ## **Subscriptions**
+
+Gone are the days where your server freezes whilst your economy provider makes a query to the database. Treasury has made achieving concurrency throughout the Economy API extremely easy, through the [EconomySubscriber](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/response/EconomySubscriber.java) interface.
+
+This interface is very simple: economy consumers call a method such as `retrieveBalance`, and await a response from the economy provider. The economy provider will respond with a `success` (accompanied with the value requested), or a `failure` (accompanied with an [EconomyException](), which describes the error that occurred).
+
+What this achieves, is that you can ask the economy provider to do something, without having to expect it to happen instantly. Most of the time it doesn't need to happen instantly, but other APIs such as Vault force it to, lagging the server unnecessarily.
+
+The EconomySubscriber was designed with the intention to be very easy for lesser skilled developers to adopt. If you are comfortable with doing so, converting it to a [CompletableFuture`](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/CompletableFuture.html) and using that will make your code cleaner (and you can use additional logic thanks to the class). This is achieved using the [`EconomySubscriber#asFuture` method](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/response/EconomySubscriber.java#L76). In addition, where any subscriptions are required to happen instantly (like in Vault), you can utilize the CompletableFuture conversion to stall the thread until the request is complete (not recommended of course).
+
+Example (`EconomySubscriber`), setting a balance from a command:
+```java
+public void setBalance(
+        @NotNull CommandSender sender,
+        @NotNull UUID target,
+        @NotNull BigDecimal balance,
+        @NotNull Currency currency
+) {
+    final EconomyProvider economy = //Obtain provider
+
+    // Create initiator object: check if CommandSender is a player or not
+    final EconomyTransactionInitiator<?> initiator;
+    if(sender instanceof Player) {
+        initiator = new EconomyTransactionInitiator<>() {
+            @Override
+            public Object getData() { return ((Player) sender).getUniqueId(); }
+
+            @Override
+            public @NotNull Type getType() { return Type.PLAYER;}
+        };
+    } else {
+        initiator = EconomyTransactionInitiator.SERVER;
+    }
+
+    economy.retrievePlayerAccount(target, new EconomySubscriber<>() {
+        @Override
+        public void succeed(@NotNull PlayerAccount account) {
+            account.setBalance(balance, initiator, currency, new EconomySubscriber<>() {
+                @Override
+                public void succeed(@NotNull BigDecimal newBalance) {
+                    sender.sendMessage(String.format("Set balance to %s.", newBalance));
+                }
+
+                @Override
+                public void fail(@NotNull EconomyException exception) {
+                    sender.sendMessage("Something went wrong!");
+                }
+            });
+        }
+
+        @Override
+        public void fail(@NotNull EconomyException exception) {
+            sender.sendMessage("Something went wrong!");
+        }
+    });
+}
+```
+
+Example (`CompletableFuture`), setting a balance from a command:
+```java
+public void setBalance(
+    @NotNull CommandSender issuer,
+    @NotNull UUID target,
+    @NotNull BigDecimal balance,
+    @NotNull Currency currency
+) {
+    final EconomyProvider economy = // Obtain provider
+
+    // Create initiator object: check if CommandSender is a player or not
+    final EconomyTransactionInitiator<?> initiator;
+    if(sender instanceof Player) {
+        initiator = new EconomyTransactionInitiator<>() {
+            @Override
+            public Object getData() { return ((Player) sender).getUniqueId(); }
+
+            @Override
+            public @NotNull Type getType() { return Type.PLAYER;}
+        };
+    } else {
+        initiator = EconomyTransactionInitiator.SERVER;
+    }
+
+    // Then we need to obtain the account.
+    EconomySubscriber.asFuture(subscriber -> economy.retrievePlayerAccount(target, subscriber))
+
+    // Then we set the balance.
+    .thenCompose(account -> EconomySubscriber.asFuture(subscriber -> account.setBalance(balance, initiator, currency, subscriber)))
+
+    // And then we can use the final value however we like.
+    .whenComplete((newBalance, exception) -> {
+        if (exception != null) {
+            ender.sendMessage("Something went wrong!");
+        } else {
+            sender.sendMessage(String.format("Set balance to %s.", newBalance));
+        }
+    });
+}
+```
 
 // TODO. Reference: https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/response/EconomySubscriber.java
 
