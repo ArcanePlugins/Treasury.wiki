@@ -249,3 +249,7 @@ The Treasury plugin offers a few utilities to aid in managing the economy. These
 > 📜 View more info about Treasury's commands [here](https://github.com/lokka30/Treasury/wiki/Commands).
 
 More utility features may be added upon request. The current list is not final. 🙂
+
+# **How to use Individual Methods**
+
+All of Treasury's internals are documented in the [javadocs](https://lokka30.github.io/Treasury/javadocs/).
