@@ -7,7 +7,7 @@
         <th>Notes</th>
     </tr>
     <tr>
-        <td>🟠 60%</td>
+        <td>🟡 70%</td>
         <td>v1.0.0</td>
         <td>
             <p>To-do list:</p>
