@@ -15,10 +15,10 @@
 
 # **Description**
 
-Treasury's main feature is its Economy API. The Economy API facilitates the interaction between consumer plugins to economy service providers. Instead of a plugin needing to provide individual support for each economy provider out there, they can simply do it all through Treasury, which acts as a middleman between an economy service provider plugin and whichever consumer plugin desires to utilize it.
+Treasury's main feature is its Economy API. The Economy API facilitates the interaction between consumer plugins to economy providers. Instead of a plugin needing to provide individual support for each economy provider out there, they can simply do it all through Treasury, which acts as a middleman between an economy provider plugin and whichever consumer plugin desires to utilize it.
 
 Many Minecraft servers have adopted virtual economies over the years, necessitating the use of three main types of plugins to achieve it:
-1. An economy service provider, such as [TheNewEconomy](), [EssentialsX]() or [ElementalEconomy](). These store all of the player data for the economy (i.e. player's balances), and offers commands such as `/pay` and `/baltop` for simple balance management on an individual basis.
+1. An economy provider, such as [TheNewEconomy](), [EssentialsX]() or [ElementalEconomy](). These store all of the player data for the economy (i.e. player's balances), and offers commands such as `/pay` and `/baltop` for simple balance management on an individual basis.
 2. An economy consumer plugin, such as [JobsReborn](), [Shopkeepers]() or [ChestShop](). These create transactions (i.e. withdrawals and deposits) for players.
 3. An economy API, such as [Treasury](), [Reserve]() or [Vault](). These sit in between the provider and consumer plugins to maintain very easy indirect integration between them.
 
@@ -71,6 +71,8 @@ Account Members are Players who have at least one Account Permission with an ass
 
 Account Members can have one or more Account Permissions. These signal what each account member is allowed to do with the account. For example, an account member may have the `BALANCE` permission (to view its balance) and the `DEPOSIT` permission, but not the `WITHDRAW` permission.
 
+Account permissions are handled with `TriState` values, being `TRUE`, `FALSE` or `UNSPECIFIED`.
+
 > ⚠ **Warning:** Treasury does not care if a transaction occurs with a user who does not have adequate Account Permissions to do so. The economy provider is expected to handle the permissions side of things, Treasury just sets the standard of which permissions exist, how to retrieve them, etc. Such is the case because Treasury is designed to possess minimal interference in its APIs, which gives more control to the plugins utilizing them.
 
 ## **Currencies**
@@ -104,7 +106,7 @@ Lastly, Treasury makes it simple for any plugin to get a formatted amount of a c
 
 ## **Economy API Version**
 
-To enhance compatibility between API changes, Treasury makes it very easy for economy consumers to see which Economy API Version an economy service provider is using.
+To enhance compatibility between API changes, Treasury makes it very easy for economy consumers to see which Economy API Version an economy provider is using.
 
 The versions are stored in the [EconomyAPIVersion](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/misc/EconomyAPIVersion.java) enum, formatted as `v[MAJOR].[MINOR]` (notice the exclusion of `[PATCH]`, which is only used for Treasury's *plugin* version).
 
@@ -112,11 +114,16 @@ The versions are stored in the [EconomyAPIVersion](https://github.com/lokka30/Tr
 
 ### **Negative Balances**
 
-Economy providers can choose whether they wish to store balances of accounts which are negative (below-zero).
+Economy providers can choose whether they wish to store balances of accounts which are negative (below-zero). Without negative balance support, an economy provider should deny any account withdrawals that will result in a negative balance.
 
 ### **Bukkit Events**
 
-// TODO. Reference: https://github.com/lokka30/Treasury/tree/master/platform/bukkit/api/src/main/java/me/lokka30/treasury/api/economy/event
+Treasury offers a selection of Events for the Bukkit platform that allow economy consumers to listen to them and intercept transactions if they wish to. This is a feature which is optional for economy providers to support. Treasury does not fire these events, the economy providers do.
+
+* **[AccountEvent](https://github.com/lokka30/Treasury/blob/master/platform/bukkit/api/src/main/java/me/lokka30/treasury/api/economy/event/AccountEvent.java)**: Not meant to be fired or listened to, simply a class for other account-based events to extend from. Implements `Cancellable`.
+* **[AccountTransactionEvent](https://github.com/lokka30/Treasury/blob/master/platform/bukkit/api/src/main/java/me/lokka30/treasury/api/economy/event/AccountTransactionEvent.java)**: Fired when any account attempts to make a transaction. Implements `Cancellable`.
+* **[NonPlayerAccountTransactionEvent](https://github.com/lokka30/Treasury/blob/master/platform/bukkit/api/src/main/java/me/lokka30/treasury/api/economy/event/NonPlayerAccountTransactionEvent.java)**: Fired when a non-player account attempts to make a transaction. Implements `Cancellable`.
+* **[PlayerAccountTransactionEvent](https://github.com/lokka30/Treasury/blob/master/platform/bukkit/api/src/main/java/me/lokka30/treasury/api/economy/event/PlayerAccountTransactionEvent.java)**: Fired when a player account attempts to make a transaction. Implements `Cancellable`.
 
 # **Plugin-Side Utilities**
 
