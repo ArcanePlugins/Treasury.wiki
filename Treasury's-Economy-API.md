@@ -7,14 +7,9 @@
         <th>Notes</th>
     </tr>
     <tr>
-        <td>🟢 95%</td>
+        <td>🟢 100%</td>
         <td>v1.0.0</td>
-        <td>
-            <p>Page to-do list:</p>
-            <ul>
-                <li>Convert source code links to Javadoc links.</li>
-            </ul>
-        </td>
+        <td>None</td>
     </tr>
 </table>
 
@@ -39,7 +34,7 @@ Treasury's Economy API is made up of several components which interlink to facil
 
 ## **Accounts**
 
-An [Account](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/account/Account.java) is an object which holds balances in any amount of currencies [(currencies are described below)](https://github.com/lokka30/Treasury/wiki/Treasury's-Economy-API#currencies).
+An [Account](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/account/Account.html) is an object which holds balances in any amount of currencies [(currencies are described below)](https://github.com/lokka30/Treasury/wiki/Treasury's-Economy-API#currencies).
 
 All accounts are bound by an identifier, which is simply any text (`String`), e.g. `MiningCompanyBank` or `ValleyTown`.
 
@@ -47,7 +42,7 @@ There are two types of accounts, and two sub-systems of the Accounts system. Rea
 
 ### **Type: Player Accounts**
 
-[Player accounts](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/account/PlayerAccount.java) are owned by an individual player, which is assumed to have full control over all of their balances. These accounts are bound to the owning player's unique ID (UUID) of their Minecraft account.
+[Player accounts](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/account/PlayerAccount.html) are owned by an individual player, which is assumed to have full control over all of their balances. These accounts are bound to the owning player's unique ID (UUID) of their Minecraft account.
 
 Example usage:
 * Player `Notch` joins the server for the **first time**. "Welcome!"
@@ -60,21 +55,21 @@ Example usage:
 
 ### **Type: Non-Player Accounts**
 
-[Non-player accounts](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/account/NonPlayerAccount.java) are different to player accounts in that they are not bound to any player. Instead, they can hold a list of 'account members' (this sub-system is described below), each of which has their own 'account permissions' (this sub-system is also described below).
+[Non-player accounts](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/account/NonPlayerAccount.html) are different to player accounts in that they are not bound to any player. Instead, they can hold a list of 'account members' (this sub-system is described below), each of which has their own 'account permissions' (this sub-system is also described below).
 
 Our Non-Player Accounts contrast against Vault's Bank Accounts, as the latter requires an owning player and has no permissions functionality. We believe our system is better since there are many cases where an account is desired which is not bound to a specific player, such as a town/faction balance.
 
 ### **Sub-System: Account Members**
 
-[Account Members](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/account/Account.java#L421) are players who have at least one Account Permission [(described below)](https://github.com/lokka30/Treasury/wiki/Treasury's-Economy-API#sub-system-account-permissions) with an associated account. For example, a village could have a non-player account named `VillageBank`, with `Notch` and `jeb_` as account members.
+[Account Members](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/account/Account.html#isMember-java.util.UUID-me.lokka30.treasury.api.economy.response.EconomySubscriber-) are players who have at least one Account Permission [(described below)](https://github.com/lokka30/Treasury/wiki/Treasury's-Economy-API#sub-system-account-permissions) with an associated account. For example, a village could have a non-player account named `VillageBank`, with `Notch` and `jeb_` as account members.
 
 > 📜 **Note:** By design, as a default, Treasury limits Player Accounts to only having one member, being the Player associated with each account. This can be easily overriden by the Provider, although it is not recommended. We advise consumer plugins to avoid modifying account members on Player Accounts.
 
 ### **Sub-System: Account Permissions**
 
-Account Members can have one or more [Account Permissions](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/account/AccountPermission.java). These signal what each account member is allowed to do with the account. For example, an account member may have the [`BALANCE`](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/account/AccountPermission.java#L29) permission (to view its balance) and the [`DEPOSIT`](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/account/AccountPermission.java#L45) permission, but not the [`WITHDRAW`](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/account/AccountPermission.java#L37) permission.
+Account Members can have one or more [Account Permissions](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/account/AccountPermission.html). These signal what each account member is allowed to do with the account. For example, an account member may have the [`BALANCE`](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/account/AccountPermission.html#BALANCE) permission (to view its balance) and the [`DEPOSIT`](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/account/AccountPermission.html#DEPOSIT) permission, but not the [`WITHDRAW`](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/account/AccountPermission.html#WITHDRAW) permission.
 
-Account permissions are handled with [`TriState`](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/common/misc/TriState.java) values, being [`TRUE`](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/common/misc/TriState.java#L17), [`FALSE`](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/common/misc/TriState.java#L18) or [`UNSPECIFIED`](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/common/misc/TriState.java#L19).
+Account permissions are handled with [`TriState`](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/common/misc/TriState.html) values, being [`TRUE`](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/common/misc/TriState.html#TRUE), [`FALSE`](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/common/misc/TriState.html#FALSE) or [`UNSPECIFIED`](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/common/misc/TriState.html#UNSPECIFIED).
 
 > 📜 **Note:** By design, as a default, Treasury limits Player Accounts to having the Player associated with each PlayerAccount to hold all available Account Permissions. This can be easily overriden by the Provider, although it is not recommended. We advise consumer plugins to avoid modifying account permissions on Player Accounts.
 
@@ -82,9 +77,9 @@ Account permissions are handled with [`TriState`](https://github.com/lokka30/Tre
 
 ## **Currencies**
 
-Another one of Treasury's signature features is multi-currency support through our [`Currency`](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/currency/Currency.java) interface.
+Another one of Treasury's signature features is multi-currency support through our [`Currency`](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/currency/Currency.html) interface.
 
-Even economy consumers can [attempt to register new currencies](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/EconomyProvider.java#L397)! Of course, this is all in the control by the economy provider in use, such requests can be outright rejected, it's all up to the economy provider. 😉
+Even economy consumers can [attempt to register new currencies](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/EconomyProvider.html#registerCurrency-me.lokka30.treasury.api.economy.currency.Currency-me.lokka30.treasury.api.economy.response.EconomySubscriber-)! Of course, this is all in the control by the economy provider in use, such requests can be outright rejected, it's all up to the economy provider. 😉
 
 Each currency has its own:
 * identifier (e.g. `dollar`).
@@ -95,21 +90,21 @@ Each currency has its own:
 * starting balance (e.g. `$50.00`)
   * Treasury allows starting balances to differ per-player, whilst still also allowing a 'global' starting balance for each currency to be retrieved. (e.g. `Notch`'s starting balance is `$100.00`)
 
-An economy provider is also expected to make a single currency a [primary](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/EconomyProvider.java#L351) one - e.g. `Dollars`. This acts as the 'main' currency which is used most commonly.
+An economy provider is also expected to make a single currency a [primary](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/EconomyProvider.html#getPrimaryCurrency--) one - e.g. `Dollars`. This acts as the 'main' currency which is used most commonly.
 
-Treasury also facilitates the [conversion](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/currency/Currency.java#L108) between currencies, e.g. from `Dollars` to `Tokens`. This is handled by the economy provider, although it is common to see currencies being assigned a 'relative value multiplier' to represent how much each currency is worth. For example, `Tokens` may be worth 12x more than `Dollars`, so it requires `$12` to convert to `1 Token`.
+Treasury also facilitates the [conversion](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/currency/Currency.html#to-me.lokka30.treasury.api.economy.currency.Currency-java.math.BigDecimal-me.lokka30.treasury.api.economy.response.EconomySubscriber-) between currencies, e.g. from `Dollars` to `Tokens`. This is handled by the economy provider, although it is common to see currencies being assigned a 'relative value multiplier' to represent how much each currency is worth. For example, `Tokens` may be worth 12x more than `Dollars`, so it requires `$12` to convert to `1 Token`.
 
-Lastly, Treasury makes it simple for any plugin to [get a formatted amount](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/currency/Currency.java#L168) of a currency. For example, a balance of `10.239014` in the currency `dollar` can be translated to `$10.24` or `10.24 Dollars`. This can even be [parsed from the formatted value](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/currency/Currency.java#L128), back into the amount itself! Lots of customization potential! 😃
+Lastly, Treasury makes it simple for any plugin to [get a formatted amount](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/currency/Currency.html#format-java.math.BigDecimal-java.util.Locale-int-) of a currency. For example, a balance of `10.239014` in the currency `dollar` can be translated to `$10.24` or `10.24 Dollars`. This can even be [parsed from the formatted value](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/currency/Currency.html#parse-java.lang.String-me.lokka30.treasury.api.economy.response.EconomySubscriber-), back into the amount itself! Lots of customization potential! 😃
 
 ## **Subscriptions**
 
-Gone are the days where your server freezes whilst your economy provider makes a query to the database. Treasury has made achieving concurrency throughout the Economy API extremely easy, through the [`EconomySubscriber`](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/response/EconomySubscriber.java) interface.
+Gone are the days where your server freezes whilst your economy provider makes a query to the database. Treasury has made achieving concurrency throughout the Economy API extremely easy, through the [`EconomySubscriber`](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/response/EconomySubscriber.html) interface.
 
-This interface is very simple: economy consumers call a method such as [`retrieveBalance`](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/account/Account.java#L78), and await a response from the economy provider. This is usually achieved within milliseconds, depending on the speed of the economy provider's database. The economy provider will respond with a [`success`](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/response/EconomySubscriber.java#L76) (accompanied with the value requested), or a [`failure`](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/response/EconomySubscriber.java#L85) (accompanied with an [`EconomyException`](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/response/EconomyException.java), which describes whichever error that occurred). Most of the common errors are specified in the [`EconomyFailureReason` enum](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/response/EconomyFailureReason.java), which drop right into the exception mentioned.
+This interface is very simple: economy consumers call a method such as [`retrieveBalance`](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/account/Account.html#retrieveBalance-me.lokka30.treasury.api.economy.currency.Currency-me.lokka30.treasury.api.economy.response.EconomySubscriber-), and await a response from the economy provider. This is usually achieved within milliseconds, depending on the speed of the economy provider's database. The economy provider will respond with a [`success`](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/response/EconomySubscriber.html#succeed-T-) (accompanied with the value requested), or a [`failure`](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/response/EconomySubscriber.html#fail-me.lokka30.treasury.api.economy.response.EconomyException-) (accompanied with an [`EconomyException`](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/response/EconomyException.html), which describes whichever error that occurred). Most of the common errors are specified in the [`EconomyFailureReason` enum](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/response/EconomyFailureReason.html), which drop right into the exception mentioned.
 
 What this achieves, is that you can ask the economy provider to do something, without having to expect it to happen instantly. Most of the time it doesn't need to happen instantly, but other APIs such as Vault force it to, lagging the server unnecessarily.
 
-The EconomySubscriber was designed with the intention to be very easy for lesser skilled developers to adopt. If you are comfortable with doing so, converting it to a [`CompletableFuture`](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/CompletableFuture.html) and using that will make your code cleaner (and you can use additional logic thanks to the class). This is achieved using the [`EconomySubscriber#asFuture` method](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/response/EconomySubscriber.java#L76). In addition, where any subscriptions are required to happen instantly (like in Vault), you can utilize the CompletableFuture conversion to stall the thread until the request is complete (not recommended of course).
+The EconomySubscriber was designed with the intention to be very easy for lesser skilled developers to adopt. If you are comfortable with doing so, converting it to a [`CompletableFuture`](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/CompletableFuture.html) and using that will make your code cleaner (and you can use additional logic thanks to the class). This is achieved using the [`EconomySubscriber#asFuture` method](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/response/EconomySubscriber.html#asFuture-java.util.function.Consumer-). In addition, where any subscriptions are required to happen instantly (like in Vault), you can utilize the CompletableFuture conversion to stall the thread until the request is complete (not recommended of course).
 
 Example (`EconomySubscriber`), setting a balance from a command:
 ```java
@@ -190,7 +185,7 @@ public void setBalance(
 
 ## **Transactions**
 
-[Transactions](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/transaction/EconomyTransaction.java) are objects which contain data about a deposit or withdrawal into an account.
+[Transactions](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/transaction/EconomyTransaction.html) are objects which contain data about a deposit or withdrawal into an account.
 
 Each transaction contains the following data:
 * `Currency ID`: what currency was used
@@ -204,13 +199,13 @@ Each transaction contains the following data:
   * `MEDIUM`: transactions in the server store
   * `LOW`: payments from quests & jobs
 
-Treasury also allows for an account's [transaction history to be retrieved from the economy provider](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/account/Account.java#L377).
+Treasury also allows for an account's [transaction history to be retrieved from the economy provider](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/account/Account.html#retrieveTransactionHistory-int-java.time.temporal.Temporal-java.time.temporal.Temporal-me.lokka30.treasury.api.economy.response.EconomySubscriber-).
 
 ## **Economy API Version**
 
 To enhance compatibility between API changes, Treasury makes it very easy for economy consumers to see which Economy API Version an economy provider is using.
 
-The versions are stored in the [EconomyAPIVersion](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/misc/EconomyAPIVersion.java) enum, formatted as `v[MAJOR].[MINOR]` (notice the exclusion of `[PATCH]`, which is only used for Treasury's *plugin* version).
+The versions are stored in the [EconomyAPIVersion](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/misc/EconomyAPIVersion.html) enum, formatted as `v[MAJOR].[MINOR]` (notice the exclusion of `[PATCH]`, which is only used for Treasury's *plugin* version).
 
 ## **Optional Features**
 
@@ -222,10 +217,10 @@ Economy providers can choose whether they wish to store balances of accounts whi
 
 Treasury offers a selection of Events for the Bukkit platform that allow economy consumers to listen to them and intercept transactions if they wish to. This is a feature which is optional for economy providers to support. Treasury does not fire these events, the economy providers do.
 
-* **[AccountEvent](https://github.com/lokka30/Treasury/blob/master/platform/bukkit/api/src/main/java/me/lokka30/treasury/api/economy/event/AccountEvent.java)**: Not meant to be fired or listened to, simply a class for other account-based events to extend from. Implements `Cancellable`.
-* **[AccountTransactionEvent](https://github.com/lokka30/Treasury/blob/master/platform/bukkit/api/src/main/java/me/lokka30/treasury/api/economy/event/AccountTransactionEvent.java)**: Fired when any account attempts to make a transaction. Implements `Cancellable`.
-* **[NonPlayerAccountTransactionEvent](https://github.com/lokka30/Treasury/blob/master/platform/bukkit/api/src/main/java/me/lokka30/treasury/api/economy/event/NonPlayerAccountTransactionEvent.java)**: Fired when a non-player account attempts to make a transaction. Implements `Cancellable`.
-* **[PlayerAccountTransactionEvent](https://github.com/lokka30/Treasury/blob/master/platform/bukkit/api/src/main/java/me/lokka30/treasury/api/economy/event/PlayerAccountTransactionEvent.java)**: Fired when a player account attempts to make a transaction. Implements `Cancellable`.
+* **[AccountEvent](https://jd.mrivanplays.com/treasury/api-bukkit/me/lokka30/treasury/api/economy/event/AccountEvent.html)**: Not meant to be fired or listened to, simply a class for other account-based events to extend from. Implements `Cancellable`.
+* **[AccountTransactionEvent](https://jd.mrivanplays.com/treasury/api-bukkit/me/lokka30/treasury/api/economy/event/AccountTransactionEvent.html)**: Fired when any account attempts to make a transaction. Implements `Cancellable`.
+* **[NonPlayerAccountTransactionEvent](https://jd.mrivanplays.com/treasury/api-bukkit/me/lokka30/treasury/api/economy/event/NonPlayerAccountTransactionEvent.html)**: Fired when a non-player account attempts to make a transaction. Implements `Cancellable`.
+* **[PlayerAccountTransactionEvent](https://jd.mrivanplays.com/treasury/api-bukkit/me/lokka30/treasury/api/economy/event/PlayerAccountTransactionEvent.html)**: Fired when a player account attempts to make a transaction. Implements `Cancellable`.
 
 # **Plugin-Side Utilities**
 
@@ -240,4 +235,4 @@ More utility features may be added upon request. The current list is not final. 
 
 # **How to use Individual Methods**
 
-All of Treasury's internals are documented in the [javadocs](https://lokka30.github.io/Treasury/javadocs/).
+All of Treasury's API methods are documented in the [javadocs](https://lokka30.github.io/Treasury/javadocs/).
