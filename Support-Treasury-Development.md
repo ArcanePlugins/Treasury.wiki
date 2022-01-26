@@ -7,9 +7,9 @@
         <th>Notes</th>
     </tr>
     <tr>
-        <td>🟢 95%</td>
+        <td>🟢 100%</td>
         <td>v1.0.0</td>
-        <td>The link to Treasury's SpigotMC page is unavailable.</td>
+        <td>None</td>
     </tr>
 </table>
 
@@ -25,7 +25,7 @@ In return for our services, we would greatly appreciate if you supported the dev
 
 # How to support Treasury
 
-1. Add your review on [Treasury's SpigotMC page]().
+1. Add your review on [Treasury's SpigotMC page](https://www.spigotmc.org/resources/99531/).
     * Can be as short or long as you want. We're interested in your feedback. Leaving your feedback in the reviews section allows us, and the rest of the Spigot community, to see what you think.
     * Spigot added a '5 posts' requirement for users to leave a review, so not everyone will be able to do so, unfortunately.
 2. Send a [donation](https://github.com/lokka30/Treasury/wiki/Donate-to-the-Treasury-Team) to any of Treasury's maintainers and contributors.
