@@ -21,12 +21,12 @@
 
 # **Description**
 
-Treasury's main feature is its [Economy API](). The Economy API facilitates the interaction between consumer plugins to economy providers. Instead of a plugin needing to provide individual support for each economy provider out there, they can simply do it all through Treasury, which acts as a middleman between an economy provider plugin and whichever consumer plugin desires to utilize it.
+Treasury's main feature is its [Economy API](https://github.com/lokka30/Treasury/tree/master/api/src/main/java/me/lokka30/treasury/api/economy). The Economy API facilitates the interaction between consumer plugins to economy providers. Instead of a plugin needing to provide individual support for each economy provider out there, they can simply do it all through Treasury, which acts as a middleman between an economy provider plugin and whichever consumer plugin desires to utilize it.
 
 Many Minecraft servers have adopted virtual economies over the years, necessitating the use of three main types of plugins to achieve it:
-1. An economy provider, such as [TheNewEconomy](), [EssentialsX]() or [ElementalEconomy](). These store all of the player data for the economy (i.e. player's balances), and offers commands such as `/pay` and `/baltop` for simple balance management on an individual basis.
-2. An economy consumer plugin, such as [JobsReborn](), [Shopkeepers]() or [ChestShop](). These create transactions (i.e. withdrawals and deposits) for players.
-3. An economy API, such as [Treasury](), [Reserve]() or [Vault](). These sit in between the provider and consumer plugins to maintain very easy indirect integration between them.
+1. An economy provider, such as [TheNewEconomy](https://github.com/TheNewEconomy/TNE-Bukkit), [EssentialsX](https://github.com/EssentialsX/Essentials/) or [ElementalEconomy](https://github.com/lokka30/ElementalEconomy). These store all of the player data for the economy (i.e. player's balances), and offers commands such as `/pay` and `/baltop` for simple balance management on an individual basis.
+2. An economy consumer plugin, such as [JobsReborn](https://github.com/Zrips/Jobs), [Shopkeepers](https://github.com/Shopkeepers/Shopkeepers) or [ChestShop](https://www.spigotmc.org/resources/chestshop.51856/). These create transactions (i.e. withdrawals and deposits) for players.
+3. An economy API, such as [Treasury](https://github.com/lokka30/Treasury), [Reserve](https://github.com/TheNewEconomy/Reserve) or [Vault](https://github.com/MilkBowl/Vault/). These sit in between the provider and consumer plugins to maintain very easy indirect integration between them.
 
 The API is the result of multiple developers reflecting upon Vault's popular yet flawed API, then building a new API from scratch to solve all of the issues. Feel free to read more about the comparison with Vault's API [here](https://github.com/lokka30/Treasury/wiki/Comparison-to-other-APIs).
 
@@ -40,7 +40,7 @@ Treasury's Economy API is made up of several components which interlink to facil
 
 ## **Accounts**
 
-An [Account]() is an object which holds balances in any amount of currencies [(currencies are described below)]().
+An [Account](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/account/Account.java) is an object which holds balances in any amount of currencies [(currencies are described below)]().
 
 There are two types of accounts, and two sub-systems of the Accounts system.
 
