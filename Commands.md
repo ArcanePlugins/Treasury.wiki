@@ -8,7 +8,7 @@
     </tr>
     <tr>
         <td>🟢 100%</td>
-        <td>Pre-release</td>
+        <td>v1.0.0</td>
         <td>None</td>
     </tr>
 </table>
