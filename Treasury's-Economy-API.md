@@ -236,3 +236,11 @@ More utility features may be added upon request. The current list is not final. 
 # **How to use Individual Methods**
 
 All of Treasury's API methods are documented in the [javadocs](https://lokka30.github.io/Treasury/javadocs/).
+
+# Register your EconomyProvider
+
+If your plugin is meant to provide the economy service to the server, then you will need to use the Services manager so that other plugins know where to access your economy providing class.
+
+## Bukkit
+
+Use Bukkit's Service Manager at `Bukkit.getServicesManager()` to register your EconomyProvider implementation.
