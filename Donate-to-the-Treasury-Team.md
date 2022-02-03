@@ -27,7 +27,7 @@
   * [BuyMeACoffee.com](https://www.buymeacoffee.com/MrIvanPlays) - for one-time and/or monthly subscription donations
   * [PayPal](https://paypal.me/IvanMrIvanPlays) - for one-time donations if you prefer PayPal over BuyMeACoffee
 
-### **[@Jikoo](https://github.com/Jikoo)
+### **[@Jikoo](https://github.com/Jikoo)**
 * `(No links available.)`
 
 ## Contributors
