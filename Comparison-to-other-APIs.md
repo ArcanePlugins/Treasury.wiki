@@ -42,13 +42,13 @@
         <td>Time since release</td>
         <td>🔴</td>
         <td>🟢</td>
-        <td>Treasury: approx. early 2022. Vault: Oct 2011.</td>
+        <td>Treasury: Jan 2022. Vault: Oct 2011. This does not affect anything other than the resource's advantage in gaining adoption.</td>
     </tr>
     <tr>
         <td>Stability</td>
         <td>❓</td>
         <td>🟢</td>
-        <td>Treasury is currently in pre-release development, so we are unable to compare stability of the API. It will only be determined with time. We are striving to keep a stable API by trying to do things right the first time.</td>
+        <td>Treasury has only been recently released, so we are unable to compare stability of the API. It will only be determined with time. We are striving to keep a stable API by trying to do things right the first time.</td>
     </tr>
     <tr>
         <td>Multi-platform</td>
@@ -60,31 +60,31 @@
         <td>Quality support</td>
         <td>🟢</td>
         <td>🔴</td>
-        <td>Vault's has pretty much no support. You can e-mail the maintainer to ask basic things and expect a reply in a few year's time.</td>
+        <td>Vault's has pretty much no support. You can e-mail the maintainer to ask some very basic questions for an equally basic reply, a while after you sent the email to begin with. Treasury is supported on the Discord server and in other locations by active developers who are happy to help.</td>
     </tr>
     <tr>
         <td>Concurrency</td>
         <td>🟢</td>
         <td>🔴</td>
-        <td>Treasury uses a specialized EconomySubscriber class which can also be converted into a CompletableFuture. Vault has no concurrency support whatsoever. Concurrency support is important as an economy plugin may need to make a query to a database - when completed synchronously in Vault, it will freeze the server until the request is completed. Database queries are not instantaneous due to possible load at the time and connection speed if it is ran on a different server.</td>
+        <td>Treasury uses a specialized EconomySubscriber class which can also be converted into a CompletableFuture. Vault has no concurrency support whatsoever. Concurrency is important as an economy plugin may need to make a query to a database - when completed synchronously in Vault (the only way it can be done), it will freeze the server until the request is completed. Database queries are not instantaneous due to possible load at the time and connection speed if it is ran on a different server, especially if such is in a different location.</td>
     </tr>
     <tr>
         <td>Willingness for change</td>
         <td>🟢</td>
         <td>🔴</td>
-        <td>If your proposed change to Vault breaks a plugin that hasn't been updated for 7 years, then forget it. Treasury will always strive to maintain some degree of legacy support, but we will not let it drag the project behind.</td>
+        <td>If your proposed change to Vault breaks a plugin that hasn't been updated for 7 years, then forget it. Treasury will always strive to maintain a solid degree of legacy support, but we will not let it drag the project behind. The community must move forward.</td>
     </tr>
     <tr>
         <td>Non-Bloated APIs</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td>Treasury and Vault are strictly against having bloated APIs.</td>
+        <td>Treasury and Vault are strictly against having bloated APIs. It is noteworthy that Vault's plugin does have compatibility with plugins that haven't received updates in years. Treasury does not need any direct compatibility code, reducing bloat and making the code less finicky.</td>
     </tr>
     <tr>
         <td>Adoption of UUIDs</td>
         <td>🟢</td>
         <td>🟠</td>
-        <td>Vault still has deprecated APIs from years ago that people still decide to use which have player names instead of UUIDs. Vault uses UUIDs through OfflinePlayer objects, but this can cause unnecessary server freezes whilst it needs to request data of a player from Mojang's servers. This issue is significantly amplified with baltop operations, for example.</td>
+        <td>Vault still has deprecated APIs from years ago that developers still decide to use which have player names instead of UUIDs. Vault uses UUIDs through OfflinePlayer objects, but this can cause unnecessary server freezes whilst it needs to request data of a player from Mojang's servers. This issue is significantly amplified with baltop operations, for example.</td>
     </tr>
     <tr>
         <td>Non-player accounts</td>
@@ -101,7 +101,7 @@
     <tr>
         <td>Code quality</td>
         <td>🟢</td>
-        <td>🟡</td>
+        <td>🟠</td>
         <td>See for yourself.</td>
     </tr>
     <tr>
