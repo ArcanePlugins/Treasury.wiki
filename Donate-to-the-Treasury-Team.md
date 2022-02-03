@@ -13,22 +13,20 @@
     </tr>
 </table>
 
-# Donations
+# Donation Links
 
 ## Maintainers
 
 ### **[@lokka30](https://github.com/lokka30)**
-* Links:
   * [Ko-fi.com](https://ko-fi.com/lokka30) - for one-time (non-subscription) donations
   * [BuyMeACoffee.com](https://www.buymeacoffee.com/lokka30) - for one-time and/or monthly subscription donations
 
 ### **[@MrIvanPlays](https://github.com/MrIvanPlays)**
-* Links:
   * [BuyMeACoffee.com](https://www.buymeacoffee.com/MrIvanPlays) - for one-time and/or monthly subscription donations
   * [PayPal](https://paypal.me/IvanMrIvanPlays) - for one-time donations if you prefer PayPal over BuyMeACoffee
 
 ### **[@Jikoo](https://github.com/Jikoo)**
-* `(No links available.)`
+  * `(No links available.)`
 
 ## Contributors
 * `(No links available.)`
