@@ -8,7 +8,7 @@
     </tr>
     <tr>
         <td>🟢 100%</td>
-        <td>v1.0.0</td>
+        <td>v1.1</td>
         <td>None</td>
     </tr>
 </table>
@@ -239,8 +239,4 @@ All of Treasury's API methods are documented in the [javadocs](https://lokka30.g
 
 # Register your EconomyProvider
 
-If your plugin is meant to provide the economy service to the server, then you will need to use the Services manager so that other plugins know where to access your economy providing class.
-
-## Bukkit
-
-Use Bukkit's Service Manager at `Bukkit.getServicesManager()` to register your EconomyProvider implementation.
+If your plugin is meant to provide the economy service to the server, then you will need to use the [Treasury Services API](https://github.com/lokka30/Treasury/wiki/Treasury-Services-API) so that other plugins know where to access your economy providing class.
