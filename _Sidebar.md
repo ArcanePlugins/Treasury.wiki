@@ -31,6 +31,8 @@ Information about Treasury's code: documentation for developers.
 
 * **[➕ Using Treasury in your Project](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project)**
   * **[💰 Economy API](https://github.com/lokka30/Treasury/wiki/Treasury's-Economy-API)**
+  * **[Services API](https://github.com/lokka30/Treasury/wiki/Treasury-Services-API)
+  * **[Events API](https://github.com/lokka30/Treasury/wiki/Treasury-Events-API)
   * **[📖 View the Javadocs](https://lokka30.github.io/Treasury/javadocs/)**
 * **[✅ Compiling Treasury](https://github.com/lokka30/Treasury/wiki/Compiling-Treasury)**
 * **[🚀 Contributing to Treasury](https://github.com/lokka30/Treasury/wiki/Contributing-to-Treasury)**
