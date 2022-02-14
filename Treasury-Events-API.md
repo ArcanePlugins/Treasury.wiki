@@ -128,3 +128,40 @@ The [Cancellable](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/ap
  // then you register
  EventBus.INSTANCE.subscribe(new MyEventListener());
 ```
+
+## Calling events
+
+```java
+// create your event
+public class MyEvent {
+  // whatever you want
+}
+
+// calling the event
+EventBus eventBus = EventBus.INSTANCE;
+
+// if you want to ignore whenever the event got completed: 
+eventBus.fire(new MyEvent());
+
+// if you want to do stuff the moment event got called
+// this blocks the thread it is called onto
+eventBus.fire(new MyEvent()).whenCompleteBlocking((event, errors) -> {
+  if (!errors.isEmpty()) {
+    // do stuff with errors
+    return;
+  }
+  
+  // do stuff with the event
+});
+
+// if you want to do stuff the moment event got called
+// this is asynchronous and does not block the thread it is called onto
+eventBus.fire(new MyEvent()).whenCompleteAsync((event, errors) -> {
+  if (!errors.isEmpty()) {
+    // do stuff with errors
+    return;
+  }
+  
+  // do stuff with the event
+});
+```
