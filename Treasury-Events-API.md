@@ -113,22 +113,15 @@ The [Cancellable](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/ap
 
 ### Without the need of blocking event execution
 ```java
- public class MyEventListener extends EventSubscriber<MyEvent> {
+ public class MyEventListener extends SimpleEventSubscriber<MyEvent> {
 
    public MyEventListener() {
      super(MyEvent.class, EventPriority.NORMAL);
    }
 
    @Override
-   public Completion onEvent(MyEvent event) {
-     Completion completion = new Completion();
-     doAsync(() -> {
-       // do something
-       // then you run either completion.complete() or completion.completeWithException(error)
-       // if you don't call it the event won't proceed, potentially blocking the transaction so please don't forget to do this before doing a release or sth of your plugin
-       completion.complete();
-     });
-     return completion;
+   public void subscribe(MyEvent event) {
+     // do stuff
    }
  }
 
