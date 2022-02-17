@@ -13,6 +13,10 @@
     </tr>
 </table>
 
+# **Note**
+
+We will improve this page over time. If you're having trouble understanding anything, please create a Discussion or contact us via other methods outlined on the Wiki. We're happy to help! 😄 
+
 # **Description**
 
 Treasury's main feature is its [Economy API](https://jd.mrivanplays.com/treasury/api/overview-tree.html). The Economy API facilitates the interaction between consumer plugins to economy providers. Instead of a plugin needing to provide individual support for each economy provider out there, they can simply do it all through Treasury, which acts as a middleman between an economy provider plugin and whichever consumer plugin desires to utilize it.
