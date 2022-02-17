@@ -23,19 +23,19 @@ It needed to be created because we aim the whole Treasury API to be completely p
 Treasury's Service API has 2 components which are completely necessary for it to function.
 
 ## Services
-A [Service](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/common/services/Service.html) is where from you are going to retrieve instance of a registered class service. 
+A [Service](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/common/service/Service.html) is where from you are going to retrieve instance of a registered class service. 
 
 ## ServiceRegistry
 The [ServiceRegistry](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/common/service/ServiceRegistry.html) is the way you are going to register/retrieve services. 
 
 ### Sub system: ServicePriority
-The [ServicePriority](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/common/services/ServicePriority.html) is the way of binding a priority to a service. Higher priority means whenever there is a request of the registered service it will be more likely to be provided.
+The [ServicePriority](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/common/service/ServicePriority.html) is the way of binding a priority to a service. Higher priority means whenever there is a request of the registered service it will be more likely to be provided.
 
 ### Sub system: Service events
 Please see the [Events](https://github.com/lokka30/Treasury/wiki/Treasury-Events-API) wiki page to understand how Treasury's Events API works.
 
 #### ServiceRegisteredEvent
-The [ServiceRegisteredEvent](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/common/services/event/ServiceRegisteredEvent.html) is called whenever a [Service](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/common/services/Service.html) has been registered.
+The [ServiceRegisteredEvent](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/common/service/event/ServiceRegisteredEvent.html) is called whenever a [Service](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/common/service/Service.html) has been registered.
 
 #### ServiceUnregisteredEvent
-The [ServiceUnregisteredEvent](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/common/services/event/ServiceUnregisteredEvent.html) is called whenever a [Service](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/common/services/Service.html) has been unregistered.
+The [ServiceUnregisteredEvent](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/common/service/event/ServiceUnregisteredEvent.html) is called whenever a [Service](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/common/service/Service.html) has been unregistered.
