@@ -48,7 +48,7 @@
         <td>Stability</td>
         <td>❓</td>
         <td>🟢</td>
-        <td>Treasury has only been recently released, so we are unable to compare stability of the API. It will only be determined with time. We are striving to keep a stable API by trying to do things right the first time.</td>
+        <td>Treasury has only been recently released, so we are unable to compare stability of the API. It will only be determined with time. We are striving to keep a stable API by trying to do things right the first time. Vault is very stable, but to an extreme where nothing improves either.</td>
     </tr>
     <tr>
         <td>Multi-platform</td>
