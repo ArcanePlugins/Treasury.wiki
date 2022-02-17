@@ -25,8 +25,8 @@ Treasury's Service API has 2 components which are completely necessary for it to
 ## Services
 A [Service](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/common/services/Service.html) is where from you are going to retrieve instance of a registered class service. 
 
-## ServiceProvider
-The [ServiceProvider](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/common/services/ServiceProvider.html) is the way you are going to register/retrieve services. 
+## ServiceRegistry
+The [ServiceRegistry](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/common/services/ServiceRegistry.html) is the way you are going to register/retrieve services. 
 
 ### Sub system: ServicePriority
 The [ServicePriority](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/common/services/ServicePriority.html) is the way of binding a priority to a service. Higher priority means whenever there is a request of the registered service it will be more likely to be provided.
