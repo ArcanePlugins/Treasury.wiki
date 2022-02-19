@@ -172,6 +172,8 @@ dependencies {
 
 ## [JitPack](https://jitpack.io)
 
+> # ⚠️ JitPack is not serving the latest commit for v1.1.0 for some reason, even after commanding it to delete the build a few times. Use the MrIvanPlays or CodeMC repository instead (make sure to also edit the dependency).
+
 > [Treasury on JitPack](https://jitpack.io/#lokka30/Treasury)
 
 For those who just want a third option - we've got you covered. JitPack can build specific commits, releases, branches, etc for you, upon request.
