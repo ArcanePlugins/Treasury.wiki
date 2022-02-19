@@ -146,4 +146,10 @@
         <td>🟡</td>
         <td>Treasury is licensed under the more permissive MIT license, whilst Vault is licensed under LGPL.</td>
     </tr>
+    <tr>
+        <td>Data Type</td>
+        <td>🌕</td>
+        <td>🟢</td>
+        <td>Vault uses Doubles, whilst Treasury uses BigDecimals which are more precise.</td>
+    </tr>
 </table>
