@@ -39,6 +39,12 @@
         <td>Treasury will have a far greater degree of documentation than Vault, so server owners and developers can understand how to use it. Vault's documentation is.. okay, there is a good amount of room for improvement.</td>
     </tr>
     <tr>
+        <td>Ease of Use</td>
+        <td>🌕</td>
+        <td>🟢</td>
+        <td>Treasury is more difficult to use, as it has been designed for concurrency support. However, we are consistently improving our documentation so that you won't have trouble with it. Treasury also offers the choice of using a Subscriber or CompletableFuture, so you can use what you prefer.</td>
+    </tr>
+    <tr>
         <td>Time since release</td>
         <td>🔴</td>
         <td>🟢</td>
@@ -148,8 +154,8 @@
     </tr>
     <tr>
         <td>Data Type</td>
-        <td>🌕</td>
         <td>🟢</td>
+        <td>🌕</td>
         <td>Vault uses Doubles, whilst Treasury uses BigDecimals which are more precise.</td>
     </tr>
 </table>
