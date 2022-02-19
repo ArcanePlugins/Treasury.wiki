@@ -31,8 +31,7 @@
     * [Maven Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#maven-2)
     * [Gradle Setup](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#gradle-2)
 
-## [Available APIs](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#economy-api)
-* [Economy API](https://github.com/lokka30/Treasury/wiki/Treasury's-Economy-API)
+## [Available APIs](https://github.com/lokka30/Treasury/wiki/Using-Treasury-in-your-Project#available-apis-1)
 
 # Dependency Guide
 
@@ -232,8 +231,4 @@ dependencies {
 
 # Available APIs
 
-## [Economy API](https://github.com/lokka30/Treasury/wiki/Treasury's-Economy-API)
-
-Treasury's Economy API is designed to be a direct upgrade to Vault's, unlocking far more potential with any plugin that interfaces with the server's economy.
-
-> ### ...more APIs are on their way! :smiley:...
+Please see the Wiki navigation sidebar for the list of APIs we have to offer. More will be on their way in the future! :)
