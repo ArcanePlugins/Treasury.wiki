@@ -8,7 +8,7 @@
     </tr>
     <tr>
         <td>🟢 100%</td>
-        <td>v1.0.0</td>
+        <td>v1.1.2</td>
         <td>None</td>
     </tr>
 </table>
@@ -156,7 +156,19 @@
         <td>Treasury works perfectly fine on CraftBukkit (except for no RGB-colored message support). However, you should really switch to better software such as SpigotMC (its successor for years now) or PaperMC.</td>
     </tr>
     <tr>
-        <td>Sponge, BungeeCord / Waterfall & Velocity</td>
+        <td>BungeeCord/Waterfall/IvanCord</td>
+        <td>🟢</td>
+        <td>🟢</td>
+        <td>Perfect.</td>
+    </tr>
+    <tr>
+        <td>Velocity</td>
+        <td>🟢</td>
+        <td>🟢</td>
+        <td>Perfect.</td>
+    </tr>
+    <tr>
+        <td>Sponge</td>
         <td>🔴</td>
         <td>🔴</td>
         <td>We're looking to add implementations for these platforms in the future.</td>
