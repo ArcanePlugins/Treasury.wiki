@@ -8,7 +8,7 @@
     </tr>
     <tr>
         <td>🟢 100%</td>
-        <td>v1.0.0</td>
+        <td>v1.1.2</td>
         <td>None</td>
     </tr>
 </table>
@@ -20,7 +20,8 @@
 Follow these steps in order:
 
 * Download the latest version of the **Treasury** plugin:
-  * Bukkit/Spigot/Paper/etc Servers: ~~[Download from SpigotMC.org](https://www.spigotmc.org/resources/99531/)~~.
+  * Bukkit/Spigot/Paper/etc Servers: [Download from SpigotMC.org](https://www.spigotmc.org/resources/99531/).
+  * BungeeCord/Waterfall/IvanCord/Velocity proxies: [Download from ci.mrivanplays.com](https://ci.mrivanplays.com/job/Treasury/)/[Download from CodeMC](https://ci.codemc.io/job/lokka30/job/Treasury/).
 * Move the downloaded file into your server's `/plugins/` directory.
 * Ensure you have a suitable economy provider plugin installed. If you are unsure, feel free to [contact our support](https://github.com/lokka30/Treasury/wiki/Contact-Treasury's-Support-Team) and we can recommend you some.
 * Re-start / start your server.
@@ -29,6 +30,8 @@ Follow these steps in order:
 # Updating Treasury
 
 Follow the exact same steps as the installation process, **except**, before you start, simply delete the previous Treasury `.jar` file in the `/plugins/` directory. If there are any changes to the configuration, it is highly likely that Treasury will automatically update your files, although if not, it will be clearly stated in the update log.
+
+> You can also use the `/treasury downloadLatest` command, but this will install the latest **development** version of Treasury. If you want to go stable, manual installation is highly recommended. 
 
 # Uninstalling Treasury
 
