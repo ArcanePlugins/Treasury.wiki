@@ -16,8 +16,8 @@
 # Q/A
 
 
-<details id="1">
-  <summary>#1: Is Treasury a drop-in replacement for Vault?</summary>
+<details>
+  <summary>Is Treasury a drop-in replacement for Vault?</summary>
 
   > No. Treasury does not use any of Vault's code, and vice-versa.
   > 
@@ -25,8 +25,8 @@
 
 </details>
 
-<details id="2">
-  <summary>#2: How does Treasury compare against Vault (or competing APIs)?</summary>
+<details>
+  <summary>How does Treasury compare against Vault (or competing APIs)?</summary>
 
   > Please see [this](https://github.com/lokka30/Treasury/wiki/Comparison-to-other-APIs) page.
 </details>
