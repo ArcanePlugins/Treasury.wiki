@@ -25,6 +25,7 @@ You can use the [PlaceholderAPI](https://www.spigotmc.org/resources/placeholdera
 
 In order to enable the baltop placeholders, please see below:
 > Treasury's PlaceholderAPI hook settings are in PlaceholderAPI's config.yml - enable baltop placeholders as shown below:
+>
 > ![PAPI config showcase](https://i.ibb.co/WnXpBqY/treasury.png)
 
 These placeholders do not need a player object to function.
