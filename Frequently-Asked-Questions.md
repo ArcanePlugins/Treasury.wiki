@@ -15,6 +15,16 @@
 
 # Q/A
 
+
+<details>
+  <summary>Is Treasury a drop-in replacement for Vault?</summary>
+
+  > No. Treasury does not use any of Vault's code, and vice-versa.
+  > 
+  > If you have plugins which require Vault installed, replacing Vault with Treasury will break those plugins. Consider requesting the developer to add Treasury support.
+
+</details>
+
 <details>
   <summary>How does Treasury compare against Vault (or competing APIs)?</summary>
 
