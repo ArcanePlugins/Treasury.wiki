@@ -56,7 +56,7 @@
         <td>Should run perfectly, although, untested.</td>
     </tr>
     <tr>
-        <td>1.16.x - 1.18.x</td>
+        <td>1.16.x - 1.19.x</td>
         <td>🟢</td>
         <td>🟢</td>
         <td>Perfect. Thank you for running newer versions of Minecraft, making development easier. :)</td>
@@ -71,7 +71,7 @@
         <td>1.6.x and older</td>
         <td>❓</td>
         <td>🔴</td>
-        <td>Prehistoric versions of Minecraft. Obviously we can't feasibly support these Minecraft versions. Compatibility is untested and mostly insignificant.</td>
+        <td>Prehistoric versions of Minecraft. We can't feasibly support these Minecraft versions. Compatibility is untested and mostly insignificant.</td>
     </tr>
 </table>
 
