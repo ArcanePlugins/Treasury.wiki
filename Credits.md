@@ -36,6 +36,7 @@ Through PRs, suggestions and/or code review, these individuals made possible wha
 * [creatorfromhell](https://github.com/creatorfromhell)
 * [portlek](https://github.com/portlek)
 * [yannicklamprecht](https://github.com/yannicklamprecht)
+* [Sliman4](https://github.com/Sliman4)
 * Treasury's maintainers, listed above.
 
 ## 🤝 Supporters
