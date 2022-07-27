@@ -29,7 +29,6 @@
 * [yannicklamprecht](https://github.com/yannicklamprecht)
 * [sgdc3](https://github.com/sgdc3) (CodeMC)
 * [Sliman4](https://github.com/Sliman4)
-* Treasury's maintainers, listed above.
 
 ## 🤝 Supporters
 
