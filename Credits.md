@@ -15,19 +15,10 @@
 
 # Who made Treasury possible?
 
-## 💻 Maintainers:
-
-* [lokka30](https://github.com/lokka30)
-* [Jikoo](https://www.spigotmc.org/members/jikoo.514/)
-* [MrIvanPlays](https://github.com/MrIvanPlays)
-
-## 🙋‍♂️ Contributors:
-
-Through PRs, suggestions and/or code review, these individuals made possible what Treasury is today!
-
-(Each new contributor is added to this list)
-
-* [Hugo5551#4042](https://www.discord.io/arcaneplugins)
+* [lokka30](https://github.com/lokka30) (Maintainer)
+* [Jikoo](https://www.spigotmc.org/members/jikoo.514/) (Maintainer)
+* [MrIvanPlays](https://github.com/MrIvanPlays) (Maintainer)
+* [Hugo5551](https://www.discord.io/arcaneplugins)
 * [Articdive](https://github.com/Articdive)
 * [kumpelblase2](https://www.spigotmc.org/members/kumpelblase2.14245/)
 * [Geolykt](https://github.com/Geolykt)
@@ -36,6 +27,7 @@ Through PRs, suggestions and/or code review, these individuals made possible wha
 * [creatorfromhell](https://github.com/creatorfromhell)
 * [portlek](https://github.com/portlek)
 * [yannicklamprecht](https://github.com/yannicklamprecht)
+* [sgdc3](https://github.com/sgdc3) (CodeMC)
 * [Sliman4](https://github.com/Sliman4)
 * Treasury's maintainers, listed above.
 
