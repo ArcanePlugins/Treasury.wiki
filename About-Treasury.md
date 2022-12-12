@@ -31,7 +31,7 @@ Treasury receives frequent development and review by its maintainers and various
 If you wish to see our own comparison of Vault against Treasury, please [click here](https://github.com/lokka30/Treasury/wiki/Comparison-to-other-APIs).
 
 # Who made Treasury possible?
-Please view the [Credits](https://github.com/lokka30/Treasury/wiki/Credits) page to see the list of individuals that made Treasury what it is today. They have contributed an enormous role in bringing Treasury to what it is today.
+Please view the [Credits](https://github.com/lokka30/Treasury/wiki/Credits) page to see the list of awesome individuals that made Treasury what it is today.
 
 # Major Features
 
