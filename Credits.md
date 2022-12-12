@@ -15,20 +15,21 @@
 
 # Who made Treasury possible?
 
-* [lokka30](https://github.com/lokka30) (Maintainer)
-* [Jikoo](https://www.spigotmc.org/members/jikoo.514/) (Maintainer)
-* [MrIvanPlays](https://github.com/MrIvanPlays) (Maintainer)
-* [Hugo5551](https://www.discord.io/arcaneplugins)
-* [Articdive](https://github.com/Articdive)
-* [kumpelblase2](https://www.spigotmc.org/members/kumpelblase2.14245/)
-* [Geolykt](https://github.com/Geolykt)
-* [MrNemo64](https://github.com/MrNemo64)
-* [NoahvdAa](https://github.com/NoahvdAa)
-* [creatorfromhell](https://github.com/creatorfromhell)
-* [portlek](https://github.com/portlek)
-* [yannicklamprecht](https://github.com/yannicklamprecht)
-* [sgdc3](https://github.com/sgdc3) (CodeMC)
-* [Sliman4](https://github.com/Sliman4)
+* [@lokka30](https://github.com/lokka30) (Maintainer)
+* [@Jikoo](https://www.spigotmc.org/members/jikoo.514/) (Maintainer)
+* [@MrIvanPlays](https://github.com/MrIvanPlays) (Maintainer)
+* [@Hugo5551](https://www.discord.io/arcaneplugins)
+* [@Articdive](https://github.com/Articdive)
+* [@kumpelblase2](https://www.spigotmc.org/members/kumpelblase2.14245/)
+* [@Geolykt](https://github.com/Geolykt)
+* [@MrNemo64](https://github.com/MrNemo64)
+* [@NoahvdAa](https://github.com/NoahvdAa)
+* [@creatorfromhell](https://github.com/creatorfromhell)
+* [@portlek](https://github.com/portlek)
+* [@yannicklamprecht](https://github.com/yannicklamprecht)
+* [@sgdc3](https://github.com/sgdc3) (CodeMC)
+* [@Sliman4](https://github.com/Sliman4)
+* [@montlikadani](https://github.com/montlikadani)
 
 ## 🤝 Supporters
 
