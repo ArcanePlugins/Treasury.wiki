@@ -17,18 +17,9 @@
 
 ## Project Contributors
 
-### Types
+> **Labels:** `🔴 maintainer` `🔵 code` `🟢 support` `🟡 docs` `🟣 concepts` `⚪️ other`
 
-- `🔴 maintainer`
-- `🔵 code`
-- `🟢 support`
-- `🟡 docs`
-- `🟣 concepts`
-- `⚪️ other`
-
-### List
-
-> Ordered by date of contribution.
+> **Ordering:** Date of Contribution
 
 * [@lokka30](https://github.com/lokka30) `🔴 maintainer` `🔵 code` `🟢 support` `🟡 docs` `🟣 concepts`
 * [@Jikoo](https://www.spigotmc.org/members/jikoo.514/) `🔴 maintainer` `🔵 code` `🟣 concepts`
