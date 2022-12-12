@@ -13,20 +13,17 @@
     </tr>
 </table>
 
-# Q/A
 
+<details><summary><h2>Is Treasury a drop-in replacement for Vault?</h2></summary>
 
-<details>
-  <summary>Is Treasury a drop-in replacement for Vault?</summary>
+No. Treasury does not use any of Vault's code, and vice-versa.
 
-  > No. Treasury does not use any of Vault's code, and vice-versa.
-  > 
-  > If you have plugins which require Vault installed, replacing Vault with Treasury will break those plugins. Consider requesting the developer to add Treasury support.
+If you have plugins which require Vault installed, replacing Vault with Treasury will break those plugins. Consider requesting the developer to add Treasury support.
 
 </details>
 
-<details>
-  <summary>How does Treasury compare against Vault (or competing APIs)?</summary>
+<details><summary><h2>How does Treasury compare against Vault (or competing APIs)?</h2></summary>
 
-  > Please see [this](https://github.com/lokka30/Treasury/wiki/Comparison-to-other-APIs) page.
+[Please reference this Wiki page.](https://github.com/lokka30/Treasury/wiki/Comparison-to-other-APIs)
+
 </details>
