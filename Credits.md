@@ -24,7 +24,7 @@
 * [[https://github.com/lokka30.png|width=15px]] [@lokka30](https://github.com/lokka30) `🔴 maintainer` `🟢 support` `🔵 code` `🟡 docs` `🟣 concepts`
 * [[https://github.com/Jikoo.png|width=15px]] [@Jikoo](https://www.spigotmc.org/members/jikoo.514/) `🔴 maintainer` `🔵 code` `🟣 concepts`
 * [[https://github.com/MrIvanPlays.png|width=15px]] [@MrIvanPlays](https://github.com/MrIvanPlays) `🔴 maintainer` `⚪️ hosting` `🟢 support` `🔵 code` `🟡 docs` `🟣 concepts`
-* [[https://github.com/Hugo5000.png|width=15px]] [@Hugo5000](https://github.com/Hugo5000) aka Hugo5551 `🔵 code`
+* [[https://github.com/Hugo5000.png|width=15px]] [@Hugo5000](https://github.com/Hugo5000) `🔵 code`
 * [[https://github.com/Articdive.png|width=15px]] [@Articdive](https://github.com/Articdive) `🔵 code` `🟣 concepts`
 * [[https://github.com/kumpelblase2.png|width=15px]] [@kumpelblase2](https://github.com/kumpelblase2) `🟣 concepts`
 * [[https://github.com/Geolykt.png|width=15px]] [@Geolykt](https://github.com/Geolykt) `🔵 code` `🟣 concepts`
