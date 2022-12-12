@@ -18,11 +18,11 @@
 
 No. Treasury does not use any of Vault's code, and vice-versa.
 
-If you have plugins which require Vault installed, replacing Vault with Treasury will break those plugins. Consider requesting the developer to add Treasury support.
+If you have plugins which provide Vault but not Treasury integrations, then kindly submit a feature request to the maintainers of such plugins.
 
 </details>
 
-<details><summary><h2>How does Treasury compare against Vault (or competing APIs)?</h2></summary>
+<details><summary><h2>How does Treasury compare against Vault?</h2></summary>
 
 [Please reference this Wiki page.](https://github.com/lokka30/Treasury/wiki/Comparison-to-other-APIs)
 
