@@ -1,4 +1,4 @@
-# 📜 Wiki Navigation
+# 🧭 Wiki Navigation
 
 ***
 
