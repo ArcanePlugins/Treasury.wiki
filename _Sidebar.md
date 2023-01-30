@@ -9,7 +9,7 @@
 
 * **[📜 About Treasury](https://github.com/lokka30/Treasury/wiki/About-Treasury)**
 * **[⭐️ Credits](https://github.com/lokka30/Treasury/wiki/Credits)**
-* **[🧐 API Comparison](https://github.com/lokka30/Treasury/wiki/Comparison-to-other-APIs)**
+* **[⚖️ API Comparison](https://github.com/lokka30/Treasury/wiki/Comparison-to-other-APIs)**
 * **[📈 Ways to Contribute](https://github.com/lokka30/Treasury/wiki/Support-Treasury-Development)**
 
 # Server Admins
