@@ -34,27 +34,27 @@
     </tr>
     <tr>
         <td>Documentation (Wiki & javadocs)</td>
-        <td>🟢</td>
-        <td>🟡</td>
-        <td>Treasury will have a far greater degree of documentation than Vault, so server owners and developers can understand how to use it. Vault's documentation is.. okay, there is a good amount of room for improvement.</td>
+        <td>🟢*</td>
+        <td>🔴</td>
+        <td><i>*Treasury's documentation is currently work in progress.</i> Treasury will have a far greater degree of documentation than Vault, so server owners and developers can understand how to use it. Vault's documentation is very limited.</td>
     </tr>
     <tr>
         <td>Ease of Use</td>
-        <td>🌕</td>
+        <td>🟠</td>
         <td>🟢</td>
-        <td>Treasury is more difficult to use, as it has been designed for concurrency support. However, we are consistently improving our documentation so that you won't have trouble with it. Treasury also offers the choice of using a Subscriber or CompletableFuture, so you can use what you prefer.</td>
+        <td>Treasury is more difficult to use as it strongly encourages developers to write concurrent code. We are consistently improving our documentation to reduce the friction caused by this feature.</td>
     </tr>
     <tr>
         <td>Time since release</td>
         <td>🔴</td>
         <td>🟢</td>
-        <td>Treasury: Jan 2022. Vault: Oct 2011. This does not affect anything other than the resource's advantage in gaining adoption.</td>
+        <td>Treasury: Jan 2022; Vault: Oct 2011. This does not affect anything other than the resource's advantage in gaining adoption.</td>
     </tr>
     <tr>
         <td>Stability</td>
         <td>❓</td>
         <td>🟢</td>
-        <td>Treasury has only been recently released, so we are unable to compare stability of the API. It will only be determined with time. We are striving to keep a stable API by trying to do things right the first time. Vault is very stable, but to an extreme where nothing improves either.</td>
+        <td>Treasury has only been recently released, so we are unable to compare stability of the API. It will only be determined with time. We are striving to keep a stable API by making great efforts to future-proof it, and we collect breaking changes (which are only made when strictly necessary) into major revision updates. Vault is very stable, due to its conservatism which in turn prevents improvements from being made to the platform.</td>
     </tr>
     <tr>
         <td>Multi-platform</td>
@@ -66,31 +66,31 @@
         <td>Quality support</td>
         <td>🟢</td>
         <td>🔴</td>
-        <td>Vault's has pretty much no support. You can e-mail the maintainer to ask some very basic questions for an equally basic reply, a while after you sent the email to begin with. Treasury is supported on the Discord server and in other locations by active developers who are happy to help.</td>
+        <td>Vault has virtually no support. Treasury is supported on the Discord server and in other locations by active developers who are happy to help. </td>
     </tr>
     <tr>
         <td>Concurrency</td>
         <td>🟢</td>
         <td>🔴</td>
-        <td>Treasury uses a specialized EconomySubscriber class which can also be converted into a CompletableFuture. Vault has no concurrency support whatsoever. Concurrency is important as an economy plugin may need to make a query to a database - when completed synchronously in Vault (the only way it can be done), it will freeze the server until the request is completed. Database queries are not instantaneous due to possible load at the time and connection speed if it is ran on a different server, especially if such is in a different location.</td>
+        <td>Treasury uses the popular CompletableFuture system from the Java standard library. Vault has no concurrency support whatsoever. Concurrency is important, as economy plugins frequently make database queries which can be sometimes quick, other times slow. When these queries are completed through Vault (synchronously - the only method it provides), it will freeze the server until the request is completed. Database queries are not instantaneous due to possible load at the time and connection speed if it is ran on a different server, especially if such is in a different location.</td>
     </tr>
     <tr>
         <td>Willingness for change</td>
         <td>🟢</td>
         <td>🔴</td>
-        <td>If your proposed change to Vault breaks a plugin that hasn't been updated for 7 years, then forget it. Treasury will always strive to maintain a solid degree of legacy support, but we will not let it drag the project behind. The community must move forward.</td>
+        <td>If your proposed change to Vault breaks a plugin that hasn't been updated for 8 years, then forget it. Treasury will always strive to maintain a solid degree of legacy support, but we will not let it drag the project behind. The community must move forward.</td>
     </tr>
     <tr>
-        <td>Non-Bloated APIs</td>
+        <td>Lack of Bloat</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td>Treasury and Vault are strictly against having bloated APIs. It is noteworthy that Vault's plugin does have compatibility with plugins that haven't received updates in years. Treasury does not need any direct compatibility code, reducing bloat and making the code less finicky.</td>
+        <td>Treasury and Vault are strictly against having bloated APIs. However, Vault's plugin has compatibility code for plugins that haven't received updates in years. Treasury does not need any direct compatibility code, reducing bloat and improving the code quality.</td>
     </tr>
     <tr>
         <td>Adoption of UUIDs</td>
         <td>🟢</td>
         <td>🟠</td>
-        <td>Vault still has deprecated APIs from years ago that developers still decide to use which have player names instead of UUIDs. Vault uses UUIDs through OfflinePlayer objects, but this can cause unnecessary server freezes whilst it needs to request data of a player from Mojang's servers. This issue is significantly amplified with baltop operations, for example.</td>
+        <td>Vault still has deprecated APIs from years ago that developers still decide to use which have player names instead of UUIDs. Vault uses UUIDs through OfflinePlayer objects, but this can cause unnecessary server freezes whilst it needs to request data of a player from Mojang's servers. This issue is significantly amplified with 'baltop' operations, for example. Treasury uses pure UUIDs.</td>
     </tr>
     <tr>
         <td>Non-player accounts</td>
@@ -112,9 +112,9 @@
     </tr>
     <tr>
         <td>Multi-world</td>
+        <td>🟠</td>
         <td>🟡</td>
-        <td>🟡</td>
-        <td>Vault makes it optional to use their multi-world methods, which in essence, is self-defeating for the feature. Although Treasury does not have direct multi-world methods, it does make it easy for individual currencies to operate in a per-world manner, effectively achieving multi-world support without the burden of bloating the rest of the API with it. Currencies can be specified to operate primarily in certain worlds, which provides a multi-world functionality. Such economies are only used by a handful of servers relatively speaking as they are difficult to manage in the first place.</td>
+        <td>Vault makes it optional to use their multi-world methods, which is essentially self-defeating its existence. Although Treasury does not have direct multi-world methods, it does make it easy for individual currencies to operate in a per-world manner, effectively achieving multi-world support without the burden of bloating the rest of the API with it. Currencies can be specified to operate primarily in certain worlds, which provides a multi-world functionality. Such economies are only used by a handful of servers relatively speaking as they are difficult to manage in the first place.</td>
     </tr>
     <tr>
         <td>Well-designed EconomyResponse</td>
@@ -144,13 +144,13 @@
         <td>Economy migration</td>
         <td>🟢</td>
         <td>🟡</td>
-        <td>We believe our migration system is more refined.</td>
+        <td>We believe our migration system is more refined. For instance, it runs asynchronously. All Treasury data is transferred between providers.</td>
     </tr>
     <tr>
         <td>Licensing</td>
         <td>🟢</td>
-        <td>🟡</td>
-        <td>Treasury is licensed under the more permissive MIT license, whilst Vault is licensed under LGPL.</td>
+        <td>🟢</td>
+        <td>Treasury and Vault are both libre software with licenses that even permit API usage in proprietary software.</td>
     </tr>
     <tr>
         <td>Data Type</td>
