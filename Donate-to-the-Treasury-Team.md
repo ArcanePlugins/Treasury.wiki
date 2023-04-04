@@ -22,8 +22,7 @@
   * [BuyMeACoffee.com](https://www.buymeacoffee.com/lokka30) - for one-time and/or monthly subscription donations
 
 ### **[@MrIvanPlays](https://github.com/MrIvanPlays)**
-  * [BuyMeACoffee.com](https://www.buymeacoffee.com/MrIvanPlays) - for one-time and/or monthly subscription donations
-  * [PayPal](https://paypal.me/IvanMrIvanPlays) - for one-time donations if you prefer PayPal over BuyMeACoffee
+  * [PayPal](https://paypal.me/IvanMrIvanPlays) - for all kinds of donations
 
 ### **[@Jikoo](https://github.com/Jikoo)**
   * `(No links available.)`
