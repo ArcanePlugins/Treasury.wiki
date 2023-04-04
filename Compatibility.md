@@ -8,7 +8,7 @@
     </tr>
     <tr>
         <td>🟢 100%</td>
-        <td>v1.1.2</td>
+        <td>v2.0.0</td>
         <td>None</td>
     </tr>
 </table>
@@ -169,9 +169,15 @@
     </tr>
     <tr>
         <td>Sponge</td>
-        <td>🔴</td>
-        <td>🔴</td>
-        <td>We're looking to add implementations for these platforms in the future.</td>
+        <td>🟢</td>
+        <td>🟢</td>
+        <td>Perfect</td>
+    </tr>
+    <tr>
+        <td>Minestom</td>
+        <td>🟢</td>
+        <td>🟢</td>
+        <td>Perfect</td>
     </tr>
     <tr>
         <td>Unlisted Non-Bukkit-Based Software</td>
