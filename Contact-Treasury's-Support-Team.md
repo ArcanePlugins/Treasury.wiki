@@ -36,16 +36,4 @@ Support is available via these methods; this list ordered in our preference:
 
 # Reviews Section
 
-Some members on SpigotMC mistake the reviews section as a support section:
-
-Absolutely no support will be provided in Treasury's reviews section on SpigotMC.org - this includes bug reports, feature requests, questions, and so on. You must instead use a contact method outlined above.
-
-Here's why:
-* The reviews section was never designed to facilitate support.
-* It only allows one-way replies, preventing the user from updating their situation or explaining their issues further.
-* Only Treasury's author can reply to you, resulting in significantly slower response times.
-* Message formatting is used very frequently in software support - the reviews section has no message formatting available. Can't upload pictures, files, etc.
-
-Those who abuse the reviews section will receive none of our support thereon as a cost of being ignorant. Under certain circumstances we can pardon this for individuals.
-
-Simply contact us via the handful of methods we have made available.
+**__The SpigotMC reviews section is *not* a support, bug report, or feature request section, for any resource, including Treasury.__**
