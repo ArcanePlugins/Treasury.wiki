@@ -25,13 +25,9 @@ Support is available via these methods; this list ordered in our preference:
 
 * [🟢 ArcanePlugins Discord Server](https://discord.gg/arcaneplugins-752310043214479462), ask in the Treasury channel.
   * Best choice for most users.
-* [🟠 GitHub Discussions](https://github.com/lokka30/Treasury/discussions).
-  * Limited support only.
 * [🟢 Issue Tracker](https://github.com/lokka30/Treasury/issues).
   * Best choice for experienced users.
-* ~~[🟠 Spigot Discussions]()~~ (N/A)
-  * Limited support only.
-* [🟠 PM @lokka30 on SpigotMC.org](https://www.spigotmc.org/conversations/add?to=lokka30).
+* [🟠 GitHub Discussions](https://github.com/lokka30/Treasury/discussions).
   * Limited support only.
 
 # Reviews Section
