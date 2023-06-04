@@ -71,8 +71,6 @@ Treasury offers Transaction Events which can be optionally made available by the
 # 'Why do we need a Vault competitor?'
 The ever-popular question: to that, we have answers! To avoid bloating this post with the answer, please view the [Comparison Wiki page](https://github.com/lokka30/Treasury/wiki/Comparison-to-other-APIs) where I (@lokka30) explain my own comparison of Treasury against Vault. :smiley:
 
-# What plugins can I use with Treasury?
-I am speaking with some developers about the possibility of their plugin having Treasury support. A list is maintained near the bottom of [the Spigot showcase thread's original post](https://www.spigotmc.org/threads/new-economy-api-looking-for-feedback-from-developers-server-owners.527805/).
 
 # License
 The [MIT License](https://github.com/lokka30/Treasury/blob/master/LICENSE.md), which is a very popular choice for open source software like Treasury, bringing many freedoms to those who wish to utilize the resource.
