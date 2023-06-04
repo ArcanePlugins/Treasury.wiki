@@ -23,7 +23,7 @@ Please consider picking one of the [ways you can support the development of Trea
 
 Support is available via these methods; this list ordered in our preference:
 
-* [🟢 ArcanePlugins Discord Server](https://www.discord.io/arcaneplugins), ask in the `#help-chat` or go to `#create-a-ticket`.
+* [🟢 ArcanePlugins Discord Server](https://discord.gg/arcaneplugins-752310043214479462), ask in the Treasury channel.
   * Best choice for most users.
 * [🟠 GitHub Discussions](https://github.com/lokka30/Treasury/discussions).
   * Limited support only.
