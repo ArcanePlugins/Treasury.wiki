@@ -18,8 +18,7 @@
 ## Maintainers
 
 ### **[@lokka30](https://github.com/lokka30)**
-  * [Ko-fi.com](https://ko-fi.com/lokka30) - for one-time (non-subscription) donations
-  * [BuyMeACoffee.com](https://www.buymeacoffee.com/lokka30) - for one-time and/or monthly subscription donations
+  * [Ko-fi.com](https://ko-fi.com/lokka30)
 
 ### **[@MrIvanPlays](https://github.com/MrIvanPlays)**
   * [PayPal](https://paypal.me/IvanMrIvanPlays) - for all kinds of donations
