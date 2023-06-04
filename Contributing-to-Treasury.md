@@ -8,7 +8,7 @@
     </tr>
     <tr>
         <td>🟢 100%</td>
-        <td>v1.0.0</td>
+        <td>v2.0.0</td>
         <td>More guidelines will be added over time.</td>
     </tr>
 </table>
