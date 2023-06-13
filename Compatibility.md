@@ -1,17 +1,4 @@
-# Page Information
-
-<table>
-    <tr>
-        <th>Page Completion</th>
-        <th>Valid as of</th>
-        <th>Notes</th>
-    </tr>
-    <tr>
-        <td>🟢 100%</td>
-        <td>v2.0.0</td>
-        <td>None</td>
-    </tr>
-</table>
+`This page is complete and is valid as of Treasury v2.0.0.`
 
 # Notes
 
@@ -53,25 +40,31 @@
         <td>Newer, unlisted versions</td>
         <td>❓</td>
         <td>🟢</td>
-        <td>Should run perfectly, although, untested.</td>
+        <td>Should run perfectly, although, they are untested.</td>
+    </tr>
+    <tr>
+        <td>1.20.x</td>
+        <td>🟢</td>
+        <td>🟢</td>
+        <td>Works perfectly. Thank you for running newer versions of Minecraft, making development easier! :)</td>
     </tr>
     <tr>
         <td>1.16.x - 1.19.x</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td>Perfect. Thank you for running newer versions of Minecraft, making development easier. :)</td>
+        <td>Works perfectly. Please consider updating your server.</td>
     </tr>
     <tr>
         <td>1.7.x - 1.15.x</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td>Perfect, except no RGB colored messages are available as this was added in 1.16. Please consider updating your server.</td>
+        <td>Works perfectly, <i>except</i>, no RGB colored messages are available (as this was added by MC in 1.16). Please consider updating your server.</td>
     </tr>
     <tr>
         <td>1.6.x and older</td>
         <td>❓</td>
         <td>🔴</td>
-        <td>Prehistoric versions of Minecraft. We can't feasibly support these Minecraft versions. Compatibility is untested and mostly insignificant.</td>
+        <td>No. Please consider updating your server.</td>
     </tr>
 </table>
 
@@ -103,7 +96,7 @@
         <td>Untested. Highly likely to work perfectly.</td>
     </tr>
     <tr>
-        <td>J17</td>
+        <td>J17 and newer</td>
         <td>🟢</td>
         <td>🟢</td>
         <td>Thank you for making development easier for us all. :)</td>
@@ -112,7 +105,7 @@
         <td>J8 - J16</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td>We <i>highly</i> recommend all users switch to Java 17. Java 8 is old: it is a burden for many developers to support outdated software. We may target Java 17 in the future if a large majority of server owners running Treasury decide to update their Java. Please note that Treasury is still fully compatible with Java 8+ - we just wish for users to update.</td>
+        <td>We <i>highly</i> recommend all users switch to Java 17. Java 8 is old: it is a burden for many developers to support outdated software. We may target Java 17 in the future if a large majority of server owners running Treasury decide to update their Java. Please note that Treasury is still fully compatible with Java 8+, we just wish for users to update.</td>
     </tr>
     <tr>
         <td>J7 and older</td>
@@ -156,7 +149,7 @@
         <td>Treasury works perfectly fine on CraftBukkit (except for no RGB-colored message support). However, you should really switch to better software such as SpigotMC (its successor for years now) or PaperMC.</td>
     </tr>
     <tr>
-        <td>BungeeCord/Waterfall/IvanCord</td>
+        <td>BungeeCord, Waterfall & IvanCord</td>
         <td>🟢</td>
         <td>🟢</td>
         <td>Perfect.</td>
@@ -183,7 +176,7 @@
         <td>Unlisted Non-Bukkit-Based Software</td>
         <td>🔴</td>
         <td>🔴</td>
-        <td>Please let us know if you would like us to add implementations for certain platforms.</td>
+        <td>No. Please let us know if you would like us to add implementations for certain platforms.</td>
     </tr>
     <tr>
         <td>Unlisted Bukkit-Based Software</td>
@@ -239,7 +232,7 @@ Since Treasury is a library plugin, it is unlikely for any of your plugins to be
     <tr>
         <td>PlugMan</td>
         <td>❓</td>
-        <td></td>
+        <td>🟠</td>
         <td>We recommend that you don't use <code>/reload</code> or PlugMan, it causes problems with your server software and many plugins, possibly Treasury as well (although unlikely).</td>
     </tr>
 </table>
