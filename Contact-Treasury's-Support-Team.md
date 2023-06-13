@@ -4,20 +4,18 @@
     <tr>
         <th>Page Completion</th>
         <th>Valid as of</th>
-        <th>Notes</th>
     </tr>
     <tr>
         <td>🟢 100%</td>
         <td>v2.0.0</td>
-        <td>None</td>
     </tr>
 </table>
 
-# Note
-
-Treasury's quality support is provided at no cost to you, out of the Treasury team's free time.
-
-Please consider picking one of the [ways you can support the development of Treasury](https://github.com/lokka30/Treasury/wiki/Support-Treasury-Development) in return for our service. :smiley:
+> # Utilising our support team?
+>
+> Treasury's quality support is provided voluntarily, at no cost to you, out of the team's free time.
+>
+> Please consider picking one of the [ways you can support the development of Treasury](https://github.com/lokka30/Treasury/wiki/Support-Treasury-Development) in return for our service. :smiley:
 
 # How to Contact Support
 
