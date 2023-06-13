@@ -1,17 +1,4 @@
-# Page Information
-
-<table>
-    <tr>
-        <th>Page Completion</th>
-        <th>Valid as of</th>
-        <th>Notes</th>
-    </tr>
-    <tr>
-        <td>🟢 100%</td>
-        <td>v2.0.0</td>
-        <td>None</td>
-    </tr>
-</table>
+`This page is complete and is valid as of Treasury v2.0.0.`
 
 > ⚠️ Do not use `/reload` or `/plugman`. These break **many** plugins (possibly even your server software), it is suggested that you do not risk damaging the data and operation of your server's plugins by using these. No support will be given to users who experience issues after running these commands.
 
@@ -19,7 +6,7 @@
 
 Follow these steps in order:
 
-* Download Treasury from [Hangar](https://hangar.papermc.io/ArcanePlugins/Treasury).
+* Download Treasury from [Hangar](https://hangar.papermc.io/ArcanePlugins/Treasury), make sure to get the right file for your server software.
 * Move the downloaded file into your server's `/plugins/` directory (unless your server software does it differently e.g. Minestom).
 * Ensure you have a suitable economy provider plugin installed. If you are unsure, feel free to [contact our support](https://github.com/lokka30/Treasury/wiki/Contact-Treasury's-Support-Team) and we can recommend you some.
 * Re-start / start your server.
