@@ -1,17 +1,4 @@
-# Page Information
-
-<table>
-    <tr>
-        <th>Page Completion</th>
-        <th>Valid as of</th>
-        <th>Notes</th>
-    </tr>
-    <tr>
-        <td>🟢 100%</td>
-        <td>v1.1</td>
-        <td>None</td>
-    </tr>
-</table>
+`This page is *incomplete* and is *invalid* as of Treasury v2.0.0.`
 
 # **Description**
 The way of calling and listening to Treasury's Events (at the time of writing, Treasury Economy API's events and Treasury Service API's events) is Treasury's Events API. It needed to be created because we aim the whole Treasury API to be completely platform independent. It is inspired by Velocity's Events API but it has been radically changed in order to simplify the implementation and the usage.
