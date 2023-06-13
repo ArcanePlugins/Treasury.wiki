@@ -1,17 +1,4 @@
-# Page Information
-
-<table>
-    <tr>
-        <th>Page Completion</th>
-        <th>Valid as of</th>
-        <th>Notes</th>
-    </tr>
-    <tr>
-        <td>🟢 100%</td>
-        <td>v1.0.0</td>
-        <td>None</td>
-    </tr>
-</table>
+`This page is *incomplete* and is *invalid* as of Treasury v2.0.0.`
 
 # Default `messages.yml` file
 
