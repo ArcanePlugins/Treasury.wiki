@@ -8,22 +8,31 @@
     </tr>
     <tr>
         <td>🟢 100%</td>
-        <td>v1.0.0</td>
+        <td>v2.0.0</td>
         <td></td>
     </tr>
 </table>
 
+<details><summary><h2>
+Is Treasury a drop-in replacement for Vault?
+</h2></summary>
 
-<details><summary><h2>Is Treasury a drop-in replacement for Vault?</h2></summary>
-
-No. Treasury does not use any of Vault's code, and vice-versa.
-
-If you have plugins which provide Vault but not Treasury integrations, then kindly submit a feature request to the maintainers of such plugins.
+**Treasury is not a drop-in replacement of Vault.** It has an entirely different API (way of communicating) with other plugins. **However, you can run Treasury and Vault side-by-side with no problem at all.**
 
 </details>
 
-<details><summary><h2>How does Treasury compare against Vault?</h2></summary>
+<details><summary><h2>
+How does Treasury compare against Vault?
+</h2></summary>
 
-[Please reference this Wiki page.](https://github.com/lokka30/Treasury/wiki/Comparison-to-other-APIs)
+[Please reference this Wiki page.](https://github.com/ArcanePlugins/Treasury/wiki/Comparison-to-other-APIs)
+
+</details>
+
+<details><summary><h2>
+How do I integrate Treasury into my plugin?
+</h2></summary>
+
+[Please reference this Wiki page.](https://github.com/ArcanePlugins/Treasury/wiki/Using-Treasury-in-your-Project)
 
 </details>
