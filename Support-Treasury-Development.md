@@ -1,19 +1,4 @@
-# Page Information
-
-<table>
-    <tr>
-        <th>Page Completion</th>
-        <th>Last Modified</th>
-        <th>Notes</th>
-    </tr>
-    <tr>
-        <td>🟢 100%</td>
-        <td>v2.0.0</td>
-        <td>None</td>
-    </tr>
-</table>
-
-***
+`This page is complete and is valid as of Treasury v2.0.0.`
 
 # Why support Treasury?
 
@@ -27,9 +12,8 @@ In return for our services, we would greatly appreciate if you supported the dev
 
 1. Add your review on [Treasury's SpigotMC page](https://www.spigotmc.org/resources/99531/).
     * Can be as short or long as you want. We're interested in your feedback. Leaving your feedback in the reviews section allows us, and the rest of the Spigot community, to see what you think.
-    * Spigot added a '5 posts' requirement for users to leave a review, so not everyone will be able to do so, unfortunately.
 2. Send a [donation](https://github.com/lokka30/Treasury/wiki/Donate-to-the-Treasury-Team) to any of Treasury's maintainers and contributors.
-    * Donations over $3 qualify users to opt-in to receive a donator role on the [ArcanePlugins Discord Server](). You can also be publicly thanked for your donation (also opt-in). Please ask `@lokka30` on the Discord server if you are interested (use `#general`).
+    * Opt-in to receive a donator role on the [ArcanePlugins Discord Server](). You can also be publicly thanked for your donation (also opt-in). Please ask `@lokka30` on the Discord server if you are interested (use `#general`).
 3. Star the [Treasury Repository](https://github.com/lokka30/Treasury/stargazers).
     * If you're logged into GitHub, simply click on the `Star` button.
 
