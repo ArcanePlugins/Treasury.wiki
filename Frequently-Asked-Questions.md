@@ -2,12 +2,10 @@
     <tr>
         <th>Page Completion</th>
         <th>Valid as of</th>
-        <th>Notes</th>
     </tr>
     <tr>
         <td>🟢 100%</td>
         <td>v2.0.0</td>
-        <td></td>
     </tr>
 </table>
 
