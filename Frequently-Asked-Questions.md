@@ -1,5 +1,3 @@
-# Page Information
-
 <table>
     <tr>
         <th>Page Completion</th>
@@ -12,6 +10,8 @@
         <td></td>
     </tr>
 </table>
+
+Here are the questions we are asked most frequently. It's possible the answer to a question you have in mind is listed below. 😃 
 
 <details><summary><h4>
 ❓ Is Treasury a drop-in replacement for Vault?
