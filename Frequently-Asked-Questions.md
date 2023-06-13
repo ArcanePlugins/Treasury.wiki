@@ -1,13 +1,4 @@
-<table>
-    <tr>
-        <th>Page Completion</th>
-        <th>Valid as of</th>
-    </tr>
-    <tr>
-        <td>🟢 100%</td>
-        <td>v2.0.0</td>
-    </tr>
-</table>
+`This page is complete and is valid as of Treasury v2.0.0.`
 
 Here are the questions we are asked most frequently. It's possible the answer to a question you have in mind is listed below. 😃 
 
