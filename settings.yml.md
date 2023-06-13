@@ -1,18 +1,5 @@
 `This page is *incomplete* and is *invalid* as of Treasury v2.0.0.`
 
-<table>
-    <tr>
-        <th>Page Completion</th>
-        <th>Valid as of</th>
-        <th>Notes</th>
-    </tr>
-    <tr>
-        <td>🟢 100%</td>
-        <td>v1.0.0</td>
-        <td>None</td>
-    </tr>
-</table>
-
 # Default `settings.yml` file
 
 (This information is accurate as of version specified at the top of this page.)
