@@ -11,11 +11,13 @@
     </tr>
 </table>
 
-> # Utilising our support team?
+***
+> **Utilising our support team?**
 >
 > Treasury's quality support is provided voluntarily, at no cost to you, out of the team's free time.
 >
 > Please consider picking one of the [ways you can support the development of Treasury](https://github.com/lokka30/Treasury/wiki/Support-Treasury-Development) in return for our service. :smiley:
+***
 
 # How to Contact Support
 
