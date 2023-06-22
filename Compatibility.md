@@ -43,28 +43,22 @@
         <td>Should run perfectly, although, they are untested.</td>
     </tr>
     <tr>
-        <td>1.20.x</td>
+        <td>1.16.x - 1.20.x</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td>Works perfectly. Thank you for running newer versions of Minecraft, making development easier! :)</td>
-    </tr>
-    <tr>
-        <td>1.16.x - 1.19.x</td>
-        <td>🟢</td>
-        <td>🟢</td>
-        <td>Works perfectly. Please consider updating your server.</td>
+        <td>Fully operational</td>
     </tr>
     <tr>
         <td>1.7.x - 1.15.x</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td>Works perfectly, <i>except</i>, no RGB colored messages are available (as this was added by MC in 1.16). Please consider updating your server.</td>
+        <td>RGB colors not available (feature was added in MC 1.16)</td>
     </tr>
     <tr>
         <td>1.6.x and older</td>
         <td>❓</td>
         <td>🔴</td>
-        <td>No. Please consider updating your server.</td>
+        <td>Not supported - prehistoric versions, update your server</td>
     </tr>
 </table>
 
@@ -90,28 +84,16 @@
         <th>Comment</th>
     </tr>
     <tr>
-        <td>Newer, unlisted versions</td>
-        <td>❓</td>
+        <td>Java 8 and newer</td>
         <td>🟢</td>
-        <td>Untested. Highly likely to work perfectly.</td>
+        <td>🟢</td>
+        <td>Fully operational</td>
     </tr>
     <tr>
-        <td>J17 and newer</td>
-        <td>🟢</td>
-        <td>🟢</td>
-        <td>Thank you for making development easier for us all. :)</td>
-    </tr>
-    <tr>
-        <td>J8 - J16</td>
-        <td>🟢</td>
-        <td>🟢</td>
-        <td>We <i>highly</i> recommend all users switch to Java 17. Java 8 is old: it is a burden for many developers to support outdated software. We may target Java 17 in the future if a large majority of server owners running Treasury decide to update their Java. Please note that Treasury is still fully compatible with Java 8+, we just wish for users to update.</td>
-    </tr>
-    <tr>
-        <td>J7 and older</td>
+        <td>Java 7 and older</td>
         <td>🔴</td>
         <td>🔴</td>
-        <td>Ouch... you really need to upgrade. Badly. Treasury (and many, many other plugins) are built on Java 8 and thus require it.</td>
+        <td>Nobody runs Java 7 anymore, get updated :)</td>
     </tr>
 </table>
 
@@ -137,40 +119,52 @@
         <th>Comment</th>
     </tr>
     <tr>
-        <td>SpigotMC, PaperMC, Tuinity, Airplane & PurpurMC</td>
+        <td>SpigotMC, PaperMC, PurpurMC</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td>Perfect.</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Tuinity, Airplane, and other forks of SpigotMC</td>
+        <td>🟢</td>
+        <td>🔴</td>
+        <td>Should work perfectly fine, but we can't provide support for these</td>
     </tr>
     <tr>
         <td>CraftBukkit</td>
-        <td>🟢</td>
         <td>🟡</td>
-        <td>Treasury works perfectly fine on CraftBukkit (except for no RGB-colored message support). However, you should really switch to better software such as SpigotMC (its successor for years now) or PaperMC.</td>
+        <td>🔴</td>
+        <td>Works (except for RGB colors) but is not supported, switch to PaperMC</td>
     </tr>
     <tr>
-        <td>BungeeCord, Waterfall & IvanCord</td>
+        <td>BungeeCord, Waterfall, Ivancord</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td>Perfect.</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>BungeeCord Forks and Waterfall Forks</td>
+        <td>🟢</td>
+        <td>🔴</td>
+        <td>Should work perfectly fine, but we can't provide support for these</td>
     </tr>
     <tr>
         <td>Velocity</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td>Perfect.</td>
+        <td></td>
     </tr>
     <tr>
         <td>Sponge</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td>Perfect</td>
+        <td></td>
     </tr>
     <tr>
         <td>Minestom</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td>Perfect</td>
+        <td></td>
     </tr>
     <tr>
         <td>Unlisted Non-Bukkit-Based Software</td>
@@ -179,16 +173,10 @@
         <td>No. Please let us know if you would like us to add implementations for certain platforms.</td>
     </tr>
     <tr>
-        <td>Unlisted Bukkit-Based Software</td>
-        <td>❓</td>
-        <td>🟡</td>
-        <td>It is highly likely that Treasury works on server software based on the Bukkit API (this includes Spigot forks, Paper forks, etc). We have not tested the compatibility of these, nor can we recommend any of these. Therefore, only partial support is provided.</td>
-    </tr>
-    <tr>
-        <td>'Bukkit on Forge' Software</td>
+        <td>'Plugins + Mods' Server Software (Cauldron, Mohist, Magma, etc)</td>
         <td>❓</td>
         <td>🔴</td>
-        <td>Zero support will be provided to users who use software which tries to add Bukkit plugin support on Forge servers, such as Cauldron and Mohist. They are renown for breaking plugins in unusual ways. So long they have properly implemented the content we use from the Bukkit API, Treasury should work perfectly.</td>
+        <td>Zero support will be provided to users who use software which tries to add Bukkit plugin support on Forge servers, such as Magma, Cauldron, and Mohist. They are renown for breaking plugins in unusual ways. So long they have properly implemented the content we use from the Bukkit API, Treasury should work perfectly.</td>
     </tr>
 </table>
 
@@ -232,7 +220,7 @@ Since Treasury is a library plugin, it is unlikely for any of your plugins to be
     <tr>
         <td>PlugMan</td>
         <td>❓</td>
-        <td>🟠</td>
+        <td>🟡</td>
         <td>We recommend that you don't use <code>/reload</code> or PlugMan, it causes problems with your server software and many plugins, possibly Treasury as well (although unlikely).</td>
     </tr>
 </table>
