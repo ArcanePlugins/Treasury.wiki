@@ -54,8 +54,6 @@ Add the dependency:
 
 > ⚠️ **Make sure you change the version!** The latest API verison is listed on Treasury's resource page on SpigotMC.
 
-> 🪣 If you want to use platform-specific API features, change the Artifact ID as well.
-
 ```xml
 <dependencies>
     <dependency>
@@ -90,8 +88,6 @@ Add the dependency:
 
 > ⚠️ **Make sure you change the version!** The latest API verison is listed on Treasury's resource page on SpigotMC.
 
-> 🪣 If you want to use platform-specific API features, change the Artifact ID as well.
-
 ```gradle
 dependencies {
     compileOnly "me.lokka30:treasury-api:PUT-THE-LATEST-API-VERSION-HERE"
@@ -121,8 +117,6 @@ Add the dependency:
 
 > ⚠️ **Make sure you change the version!** The latest API verison is listed on Treasury's resource page on SpigotMC.
 
-> 🪣 If you want to use platform-specific API features, change the Artifact ID as well.
-
 ```xml
 <dependencies>
     <dependency>
@@ -147,8 +141,6 @@ repositories {
 Add the dependency:
 
 > ⚠️ **Make sure you change the version!** The latest API verison is listed on Treasury's resource page on SpigotMC.
-
-> 🪣 If you want to use platform-specific API features, change the Artifact ID as well.
 
 ```gradle
 dependencies {
@@ -181,8 +173,6 @@ Add the dependency:
 
 > ⚠️ **Make sure you change the version!** The latest API verison is listed on Treasury's resource page on SpigotMC.
 
-> 🪣 If you want to use platform-specific API features, change the Artifact ID as well.
-
 ```xml
 <dependencies>
     <dependency>
@@ -207,8 +197,6 @@ repositories {
 Add the dependency:
 
 > ⚠️ **Make sure you change the version!** The latest API verison is listed on Treasury's resource page on SpigotMC.
-
-> 🪣 If you want to use platform-specific API features, change the Artifact ID as well.
 
 ```gradle
 dependencies {
