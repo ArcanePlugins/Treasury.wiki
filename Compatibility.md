@@ -116,7 +116,7 @@
         <td>SpigotMC, PaperMC, PurpurMC</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td>Other forks of these are not supported</td>
+        <td></td>
     </tr>
     <tr>
         <td>CraftBukkit</td>
@@ -128,19 +128,19 @@
         <td>BungeeCord, Waterfall, Ivancord</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td>Other forks of these are not supported</td>
+        <td></td>
     </tr>
     <tr>
         <td>Velocity</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td>Other forks of these are not supported</td>
+        <td></td>
     </tr>
     <tr>
         <td>Sponge</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td>Other forks of these are not supported</td>
+        <td></td>
     </tr>
     <tr>
         <td>Minestom</td>
