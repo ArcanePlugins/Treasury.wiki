@@ -1,6 +1,6 @@
 `This page is complete and is valid as of Treasury v2.0.0.`
 
-> ⚠️ Do not use `/reload` or `/plugman`. These break **many** plugins (possibly even your server software), it is suggested that you do not risk damaging the data and operation of your server's plugins by using these. No support will be given to users who experience issues after running these commands.
+> ⚠️ Do not use `/reload` or plugin managers such as PlugMan. These break **many** plugins (possibly even your server software), it is suggested that you do not risk damaging the data and operation of your server's plugins by using these.
 
 # Installing Treasury
 
