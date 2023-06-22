@@ -37,16 +37,10 @@
         <th>Comment</th>
     </tr>
     <tr>
-        <td>Newer, unlisted versions</td>
-        <td>❓</td>
-        <td>🟢</td>
-        <td>Should run perfectly, although, they are untested.</td>
-    </tr>
-    <tr>
         <td>1.16.x - 1.20.x</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td>Fully operational</td>
+        <td></td>
     </tr>
     <tr>
         <td>1.7.x - 1.15.x</td>
@@ -87,7 +81,7 @@
         <td>Java 8 and newer</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td>Fully operational</td>
+        <td></td>
     </tr>
     <tr>
         <td>Java 7 and older</td>
@@ -122,13 +116,7 @@
         <td>SpigotMC, PaperMC, PurpurMC</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Tuinity, Airplane, and other forks of SpigotMC</td>
-        <td>🟢</td>
-        <td>🔴</td>
-        <td>Should work perfectly fine, but we can't provide support for these</td>
+        <td>Other forks of these are not supported</td>
     </tr>
     <tr>
         <td>CraftBukkit</td>
@@ -140,37 +128,25 @@
         <td>BungeeCord, Waterfall, Ivancord</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>BungeeCord Forks and Waterfall Forks</td>
-        <td>🟢</td>
-        <td>🔴</td>
-        <td>Should work perfectly fine, but we can't provide support for these</td>
+        <td>Other forks of these are not supported</td>
     </tr>
     <tr>
         <td>Velocity</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td></td>
+        <td>Other forks of these are not supported</td>
     </tr>
     <tr>
         <td>Sponge</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td></td>
+        <td>Other forks of these are not supported</td>
     </tr>
     <tr>
         <td>Minestom</td>
         <td>🟢</td>
         <td>🟢</td>
         <td></td>
-    </tr>
-    <tr>
-        <td>Unlisted Non-Bukkit-Based Software</td>
-        <td>🔴</td>
-        <td>🔴</td>
-        <td>No. Please let us know if you would like us to add implementations for certain platforms.</td>
     </tr>
     <tr>
         <td>'Plugins + Mods' Server Software (Cauldron, Mohist, Magma, etc)</td>
