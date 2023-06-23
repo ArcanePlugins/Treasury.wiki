@@ -2,7 +2,7 @@
 
 ## First Step
 
-First of all, you'll need to import Treasury's API module into your project. [See instructions here if you're using Maven or Gradle](https://github.com/ArcanePlugins/Treasury/wiki/Using-Treasury-in-your-Project#maven-1).
+First of all, you'll need to import Treasury's API module into your project. [See instructions here if you're using Maven or Gradle](https://github.com/ArcanePlugins/Treasury/wiki/API-Dependency-Guide#maven-1).
 
 Once that's all done, you can learn how to implement what you're after below.
 
