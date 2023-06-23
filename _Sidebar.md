@@ -26,10 +26,11 @@
 # 📚 Developers
 
 * **[⏰ Quickstart Guides for Treasury](https://github.com/ArcanePlugins/Treasury/wiki/Quickstart)**
-* **[➕ Using Treasury in your Project](https://github.com/ArcanePlugins/Treasury/wiki/Using-Treasury-in-your-Project)**
+* **[➕ API Dependency Guide](https://github.com/ArcanePlugins/Treasury/wiki/API-Dependency-Guide)**
+* **API-Specific Guides**
   * **[💰 Economy API](https://github.com/ArcanePlugins/Treasury/wiki/Treasury's-Economy-API)**
   * **[⚙️ Services API](https://github.com/ArcanePlugins/Treasury/wiki/Treasury-Services-API)**
   * **[📌 Events API](https://github.com/ArcanePlugins/Treasury/wiki/Treasury-Events-API)**
-  * **[📖 View the Javadocs](https://arcaneplugins.github.io/Treasury/javadocs/)**
-* **[🧱 Compiling Treasury](https://github.com/ArcanePlugins/Treasury/wiki/Compiling-Treasury)**
-* **[🚀 Contribution Guide](https://github.com/ArcanePlugins/Treasury/wiki/Contributing-to-Treasury)**
+* **[📖 Project Javadocs](https://arcaneplugins.github.io/Treasury/javadocs/)**
+* **[🧱 Project Compilation](https://github.com/ArcanePlugins/Treasury/wiki/Compiling-Treasury)**
+* **[🚀 Project Contributions](https://github.com/ArcanePlugins/Treasury/wiki/Contributing-to-Treasury)**
