@@ -25,7 +25,7 @@
 
 # 📚 Developers
 
-* **[⏰ Quickstart Guides for Treasury](https://github.com/ArcanePlugins/Treasury/wiki/Quickstart)
+* **[⏰ Quickstart Guides for Treasury](https://github.com/ArcanePlugins/Treasury/wiki/Quickstart)**
 * **[➕ Using Treasury in your Project](https://github.com/ArcanePlugins/Treasury/wiki/Using-Treasury-in-your-Project)**
   * **[💰 Economy API](https://github.com/ArcanePlugins/Treasury/wiki/Treasury's-Economy-API)**
   * **[⚙️ Services API](https://github.com/ArcanePlugins/Treasury/wiki/Treasury-Services-API)**
