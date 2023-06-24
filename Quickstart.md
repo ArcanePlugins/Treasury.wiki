@@ -20,7 +20,7 @@ Once that's all done, you can learn how to implement what you're after below.
     <td><i>My plugin integrates with the existing virtual economy of a server (e.g., ChestShop, JobsReborn, DailyReward, etc.)</i></td>
 </tr>
 <tr>
-    <td><a href="#"><b>Click to view guide</b></a></td>
+    <td><a href="https://github.com/ArcanePlugins/Treasury/wiki/Quickstart:-Economy-Consumer"><b>Click to view guide</b></a></td>
 </tr>
 </table>
 
@@ -32,7 +32,7 @@ Once that's all done, you can learn how to implement what you're after below.
     <td><i>My plugin forms the core of a server's virtual economy (e.g., Polyconomy, TheNewEconomy, iConomy, etc.)</i></td>
 </tr>
 <tr>
-    <td><a href="#"><b>Click to view guide</b></a></td>
+    <td><a href="https://github.com/ArcanePlugins/Treasury/wiki/Quickstart:-Economy-Provider"><b>Click to view guide</b></a></td>
 </tr>
 </table>
 
@@ -44,7 +44,7 @@ Once that's all done, you can learn how to implement what you're after below.
     <td><i>I want access to a powerful platform-independent events system</i></td>
 </tr>
 <tr>
-    <td><a href="#"><b>Click to view guide</b></a></td>
+    <td><a href="https://github.com/ArcanePlugins/Treasury/wiki/Quickstart:-Treasury-Events"><b>Click to view guide</b></a></td>
 </tr>
 </table>
 
@@ -56,7 +56,7 @@ Once that's all done, you can learn how to implement what you're after below.
     <td><i>I want access to a powerful platform-independent service registry system</i></td>
 </tr>
 <tr>
-    <td><a href="#"><b>Click to view guide</b></a></td>
+    <td><a href="https://github.com/ArcanePlugins/Treasury/wiki/Quickstart:-Treasury-Services"><b>Click to view guide</b></a></td>
 </tr>
 </table>
 
