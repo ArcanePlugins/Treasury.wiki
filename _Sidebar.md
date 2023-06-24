@@ -6,7 +6,6 @@
 
 * **[❓ Frequently Asked Questions](https://github.com/ArcanePlugins/Treasury/wiki/Frequently-Asked-Questions)**
 * **[🙋 Contact Treasury Maintainers](https://github.com/ArcanePlugins/Treasury/wiki/Contact-Treasury's-Support-Team)**
-
 * **[📜 About Treasury](https://github.com/ArcanePlugins/Treasury/wiki/About-Treasury)**
 * **[⭐️ Credits](https://github.com/ArcanePlugins/Treasury/wiki/Credits)**
 * **[⚖️ API Comparison](https://github.com/ArcanePlugins/Treasury/wiki/Comparison-to-other-APIs)**
