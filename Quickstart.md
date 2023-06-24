@@ -1,3 +1,5 @@
+This page is complete and valid as of Treasury v2.0.0.
+
 > So, you're a developer who's looking to integrate your plugin with Treasury? Fantastic - here's a quick-start guide to get you going!
 
 ## First Step
@@ -9,8 +11,6 @@ Once that's all done, you can learn how to implement what you're after below.
 ## Quickstart Guides
 
 <div align="center">
-
-This page is *incomplete* but *valid* as of Treasury v2.0.0.
 
 <table>
 <tr>
