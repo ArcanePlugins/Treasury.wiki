@@ -4,7 +4,7 @@ This page is complete and valid as of Treasury v2.0.0.
 
 ## First Step
 
-First of all, you'll need to import Treasury's API module into your project. [See instructions here if you're using Maven or Gradle](https://github.com/ArcanePlugins/Treasury/wiki/API-Dependency-Guide#maven-1).
+First of all, you'll need to import Treasury's API module into your project. [See instructions here if you're using Maven or Gradle](https://github.com/ArcanePlugins/Treasury/wiki/API-Dependency-Guide#maven-1). Note that Treasury's API shouldn't be shaded into your plugin, it should assume that it has been provided already (`<scope>provided</scope>`). If your server software (e.g. Bukkit/Spigot/Paper) requires you to declare dependencies and soft-dependencies (e.g. in `plugin.yml`), make sure to declare those.
 
 Once that's all done, you can learn how to implement what you're after below.
 
