@@ -4,9 +4,12 @@ This page is incomplete and valid as of Treasury v2.0.0.
 
 *Just to make sure you're at the right guide...*
 
-### Integrating your *economy consumer* plugin with Treasury?
+#### Integrating your *economy consumer* plugin with Treasury?
 
 An economy *provider* is a plugin which facilitates the virtual economy of a server. All other plugins interacting with the existing virtual economy set up by the *provider* plugin(s) installed are considered *economy consumers* instead.
+
+<details>
+<summary><i>I'm still not sure... help!</i></summary>
 
 > For instance, plugins like *Polyconomy*, *TheNewEconomy*, and *iConomy* would ***not*** be considered *consumers*, rather, *providers*, as they facilitate the virtual economy of a server. They store each player's balances in their own database and control the whole virtual economy. Some economy providers choose to also contain features like *economy consumer* plugins; it's possible to be both at the same time.
 >
@@ -14,11 +17,13 @@ An economy *provider* is a plugin which facilitates the virtual economy of a ser
 >
 > If you're still confused, [contact us](https://github.com/ArcanePlugins/Treasury/wiki/Contact-Treasury's-Support-Team) and we'll let you know. :)
 
-#### [This isn't what you were after? Click here to go back.](https://github.com/ArcanePlugins/Treasury/wiki/Quickstart)
+</details>
+
+#### [Is this page not what you were after? Click here to go back.](https://github.com/ArcanePlugins/Treasury/wiki/Quickstart)
 
 ***
 
-Your plugin is an *economy consumer* plugin, which will need to access the existing economy provider and issue it with requests to view and manage the account data it maintains. For instance, if you've got a Shop plugin, you'll almost certainly need to deposit and withdraw money from players' balances.
+If you've kept reading, looks like your plugin is an *economy consumer* plugin, which will need to access the existing economy provider and issue it with requests to view and manage the account data it maintains. For instance, if you've got a Shop plugin, you'll almost certainly need to deposit and withdraw money from players' balances.
 
 Before we continue, make sure you've already imported the Treasury API into your project, explained at the top of the [Quickstart main page](https://github.com/ArcanePlugins/Treasury/wiki/Quickstart).
 
