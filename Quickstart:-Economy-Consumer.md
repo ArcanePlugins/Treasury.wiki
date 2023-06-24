@@ -85,11 +85,6 @@ public void onJoin(final PlayerJoinEvent event) {
 // only meant to be applied to players who haven't joined the server previous to their current session.
 // *** deposit is handled asynchronously ***
 private void awardNewbieBonus(final Player player) {
-    // before we can give the player $100, we need to figure out a few things:
-    //  - if Treasury is installed on the server so we can update their balance in the first place
-    //  - the instance of the primary economy provider on the server
-    //  - the player's associated PlayerAccount
-    //  - the economy provider's primary balance
 
     // let's make sure Treasury is installed
     if(!useTreasury) {
