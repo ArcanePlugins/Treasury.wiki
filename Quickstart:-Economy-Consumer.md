@@ -27,4 +27,46 @@ If you've kept reading, looks like your plugin is an *economy consumer* plugin, 
 
 Before we continue, make sure you've already imported the Treasury API into your project, explained at the top of the [Quickstart main page](https://github.com/ArcanePlugins/Treasury/wiki/Quickstart).
 
-###### ... TBD ...
+The remainder of this guide assumes you're developing for the Bukkit platform; instructions are similar for other platforms too.
+
+There are a few things you may want to add in your code:
+
+1. Check if Treasury is enabled on the server prior to accessing its APIs:
+
+```java
+// global variable you can use throughout your project so that all code using the Treasury APIs can check this first.
+// (recommendation: make it private and use getter and setter methods)
+boolean useTreasury = false;
+
+// in your onEnable method, you can add something like this:
+if(Bukkit.getPluginManager().isPluginEnabled("Treasury")) {
+    useTreasury = true;
+} else {
+    getLogger().warning("Treasury is not installed; disabling its integration.");
+}
+```
+
+2. Create a method which accesses the primary economy provider loaded on the server:
+
+```java
+// Retrieves the primary economy provider registered through Treasury.
+// If no registration is found, a runtime exception is thrown.
+@NotNull
+public EconomyProvider getPrimaryEcoProvider() {
+
+    // Try to find an economy provider service registration.
+    final Optional<Service<EconomyProvider>> serviceOpt = ServiceRegistry.INSTANCE.serviceFor(EconomyProvider.class);
+
+    // Require an economy provider to be registered as a service before continuing.
+    if(serviceOpt.isEmpty()) {
+        throw RuntimeException("Expected an Economy Provider to be registered through Treasury; found none");
+    }
+
+    // Get the service instance from the optional, then get the economy provider from the service object.
+    return serviceOpt.get().get();
+}
+```
+
+3. Let's learn how to access a player account and manipulate their balance.
+
+### ... Work in Progress ...
