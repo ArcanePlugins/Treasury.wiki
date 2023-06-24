@@ -75,6 +75,7 @@ public void onJoin(final PlayerJoinEvent event) {
   
     // if the player has joined for the first time, award their newbie bonus.
     if(!player.hasPlayedBefore()) {
+        // *** newbie bonus deposit is handled asynchronously by method below ***
         awardNewbieBonus(player);
     }
 }
@@ -82,6 +83,7 @@ public void onJoin(final PlayerJoinEvent event) {
 // awards newbie bonuses to players.
 // specifically, this bonus is $100 in whichever the primary currency the economy provider has set.
 // only meant to be applied to players who haven't joined the server previous to their current session.
+// *** deposit is handled asynchronously ***
 private void awardNewbieBonus(final Player player) {
     // before we can give the player $100, we need to figure out a few things:
     //  - if Treasury is installed on the server so we can update their balance in the first place
@@ -98,13 +100,36 @@ private void awardNewbieBonus(final Player player) {
     // let's get the economy provider instance. conveniently we have the method from earlier...
     final EconomyProvider ecoProvider = getPrimaryEcoProvider();
 
-    // fantastic, let's now get the player's economy PlayerAccount...
-    ---- TO BE CONTINUED ---
+    // establish some other data for later
+    final BigDecimal amount = new BigDecimal(100); // the amount of the deposit.
+    final Cause cause = Cause.plugin(new NamespacedKey("YourPluginNameHere", "NewbieBonus")); // Treasury wants to log the cause of the transaction we're going to make.
+    final Currency currency = ecoProvider.getPrimaryCurrency(); // retrieve the primary currency set by the provider. if you want to allow a custom currency then you can also find a currency by name.
 
-    // and now let's deposit $100...
-    ---- TO BE CONTINUED ---
+    // time to deal with economy player account data!
+    // this is the hardest part due to the use of concurrent programming.
+    ecoProvider
+        .accountAccessor() // grab the account accessor instance so we can get the player's account.
+        .player() // we're looking to access a player account, so go for a PlayerAccountAccessor.
+        .withUniqueId(player.getUniqueId()) // specify which player account we're looking for - it'll be under the player's UUID.
+        .get() // ask the economy provider for the player account; it'll create the account if it doesn't exist yet. this returns a CompletableFuture, not the account just yet.
+
+        // once we've got the account, deposit the balance and merge that resulting CompletableFuture back into this one using thenCompose.
+        .thenCompose(account -> account.depositBalance(amount, cause, currency))
+        
+        // once the balance has been deposited, let's send them a message so they know their account has been updated
+        .thenRun(() -> player.sendMessage(ChatColor.AQUA + "Welcome to the server! You have been awarded $" + amount + " for your first join."))
+
+        // let's handle any exceptions that come up.
+        .exceptionally(ex -> {
+            player.sendMessage(ChatColor.RED + "Unable to deposit your welcome gift, please inform an admin.");
+            getLogger().severe("Unable to award " + player.getName() + " with their newbie gift; see stack trace below");
+            ex.printStackTrace();
+        })
+
+        // cool! let's let another thread handle this.
+        .runAsync();
     
-    // let's send them a message so they know their account has been updated
-    player.sendMessage(ChatColor.AQUA + "Welcome to the server! You have been awarded $100 for your first join.");
 }
 ```
+
+That looks like a lot, right? Treasury is verbose by nature since it requires you to utilise it in a concurrent manner, but this is far better for users' servers to run.
