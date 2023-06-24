@@ -29,9 +29,7 @@ Before we continue, make sure you've already imported the Treasury API into your
 
 The remainder of this guide assumes you're developing for the Bukkit platform; instructions are similar for other platforms too.
 
-There are a few things you may want to add in your code:
-
-1. Check if Treasury is enabled on the server prior to accessing its APIs:
+There are a few things you may want to add in your code. Firstly, check if Treasury is enabled on the server prior to accessing its APIs:
 
 ```java
 // global variable you can use throughout your project so that all code using the Treasury APIs can check this first.
@@ -46,12 +44,12 @@ if(Bukkit.getPluginManager().isPluginEnabled("Treasury")) {
 }
 ```
 
-2. Create a method which accesses the primary economy provider loaded on the server:
+Secondly, create a method which accesses the primary economy provider loaded on the server:
 
 ```java
 // Retrieves the primary economy provider registered through Treasury.
 // If no registration is found, a runtime exception is thrown.
-@NotNull
+// 'why create a method for this rather than just locating and storing the instance once?' -> the preferred economy provider can change over time if the server owner decides, best to keep it safe and just retrieve the preferred economy provider whenever we need to access it.
 public EconomyProvider getPrimaryEcoProvider() {
 
     // Try to find an economy provider service registration.
@@ -67,6 +65,46 @@ public EconomyProvider getPrimaryEcoProvider() {
 }
 ```
 
-3. Let's learn how to access a player account and manipulate their balance.
+Lastly, let's learn how to access a player account and manipulate their balance:
 
-### ... Work in Progress ...
+```java
+// handles logic when players join the server
+@EventHandler
+public void onJoin(final PlayerJoinEvent event) {
+    final Player player = event.getPlayer();
+  
+    // if the player has joined for the first time, award their newbie bonus.
+    if(!player.hasPlayedBefore()) {
+        awardNewbieBonus(player);
+    }
+}
+
+// awards newbie bonuses to players.
+// specifically, this bonus is $100 in whichever the primary currency the economy provider has set.
+// only meant to be applied to players who haven't joined the server previous to their current session.
+private void awardNewbieBonus(final Player player) {
+    // before we can give the player $100, we need to figure out a few things:
+    //  - if Treasury is installed on the server so we can update their balance in the first place
+    //  - the instance of the primary economy provider on the server
+    //  - the player's associated PlayerAccount
+    //  - the economy provider's primary balance
+
+    // let's make sure Treasury is installed
+    if(!useTreasury) {
+        // server admin has already been warned Treasury integration is disabled, so just return silently here
+        return;
+    }
+
+    // let's get the economy provider instance. conveniently we have the method from earlier...
+    final EconomyProvider ecoProvider = getPrimaryEcoProvider();
+
+    // fantastic, let's now get the player's economy PlayerAccount...
+    ---- TO BE CONTINUED ---
+
+    // and now let's deposit $100...
+    ---- TO BE CONTINUED ---
+    
+    // let's send them a message so they know their account has been updated
+    player.sendMessage(ChatColor.AQUA + "Welcome to the server! You have been awarded $100 for your first join.");
+}
+```
