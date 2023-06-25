@@ -119,10 +119,7 @@ private void awardNewbieBonus(final Player player) {
             player.sendMessage(ChatColor.RED + "Unable to deposit your welcome gift, please inform an admin.");
             getLogger().severe("Unable to award " + player.getName() + " with their newbie gift; see stack trace below");
             ex.printStackTrace();
-        })
-
-        // cool! let's let another thread handle this.
-        .runAsync();
+        });
     
 }
 ```
