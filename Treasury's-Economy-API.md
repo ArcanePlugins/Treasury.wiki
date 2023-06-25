@@ -1,23 +1,27 @@
-`This page is *incomplete* and is *invalid* as of Treasury v2.0.0.`
+`This page is incomplete and invalid as of Treasury v2.0.0.`
 
-# **Note**
+***
 
-We will improve this page over time. If you're having trouble understanding anything, please create a Discussion or contact us via other methods outlined on the Wiki. We're happy to help! 😄 
+# :warning: This page has not been updated for Treasury v2 :warning:
+
+Whilst we're working on updating all the documentation to the new API, please [contact us](https://github.com/ArcanePlugins/Treasury/wiki/Contact-Treasury's-Support-Team) if you have any questions.
+
+***
 
 # **Description**
 
 Treasury's main feature is its [Economy API](https://jd.mrivanplays.com/treasury/api/overview-tree.html). The Economy API facilitates the interaction between consumer plugins to economy providers. Instead of a plugin needing to provide individual support for each economy provider out there, they can simply do it all through Treasury, which acts as a middleman between an economy provider plugin and whichever consumer plugin desires to utilize it.
 
 Many Minecraft servers have adopted virtual economies over the years, necessitating the use of three main types of plugins to achieve it:
-1. An economy provider, such as [TheNewEconomy](https://github.com/TheNewEconomy/TNE-Bukkit), [EssentialsX](https://github.com/EssentialsX/Essentials/) or [ElementalEconomy](https://github.com/lokka30/ElementalEconomy). These store all of the player data for the economy (i.e. player's balances), and offers commands such as `/pay` and `/baltop` for simple balance management on an individual basis.
+1. An economy provider, such as [TheNewEconomy](https://github.com/TheNewEconomy/TNE-Bukkit), [EssentialsX](https://github.com/EssentialsX/Essentials/) or [Polyconomy](https://github.com/ArcanePlugins/Polyconomy). These store all of the player data for the economy (i.e. player's balances), and offers commands such as `/pay` and `/baltop` for simple balance management on an individual basis.
 2. An economy consumer plugin, such as [JobsReborn](https://github.com/Zrips/Jobs), [Shopkeepers](https://github.com/Shopkeepers/Shopkeepers) or [ChestShop](https://www.spigotmc.org/resources/chestshop.51856/). These create transactions (i.e. withdrawals and deposits) for players.
-3. An economy API, such as [Treasury](https://github.com/lokka30/Treasury), [Reserve](https://github.com/TheNewEconomy/Reserve) or [Vault](https://github.com/MilkBowl/Vault/). These sit in between the provider and consumer plugins to maintain very easy indirect integration between them.
+3. An economy API, such as [Treasury](https://github.com/ArcanePlugins/Treasury), [Reserve](https://github.com/TheNewEconomy/Reserve) or [Vault](https://github.com/MilkBowl/Vault/). These sit in between the provider and consumer plugins to maintain very easy indirect integration between them.
 
-The API is the result of multiple developers reflecting upon Vault's popular yet flawed API, then building a new API from scratch to solve all of the issues. Feel free to read more about the comparison with Vault's API [here](https://github.com/lokka30/Treasury/wiki/Comparison-to-other-APIs).
+The API is the result of multiple developers reflecting upon Vault's popular yet flawed API, then building a new API from scratch to solve all of the issues. Feel free to read more about the comparison with Vault's API [here](https://github.com/ArcanePlugins/Treasury/wiki/Comparison-to-other-APIs).
 
 > 📜 **Note:** Treasury is not an economy provider or consumer. It is intentionally designed not to fulfill any of these tasks, since it is a library plugin.
 
-> 🔗 **Link:** [Click here](https://lokka30.github.io/Treasury/javadocs/) to view Treasury's javadocs, which explain how all of the internals work.
+> 🔗 **Link:** [Click here](https://ArcanePlugins.github.io/Treasury/javadocs/) to view Treasury's javadocs, which explain how all of the internals work.
 
 # **Fundamental Systems**
 
@@ -25,7 +29,7 @@ Treasury's Economy API is made up of several components which interlink to facil
 
 ## **Accounts**
 
-An [Account](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/account/Account.html) is an object which holds balances in any amount of currencies [(currencies are described below)](https://github.com/lokka30/Treasury/wiki/Treasury's-Economy-API#currencies).
+An Account is an object which holds balances in any amount of currencies [(currencies are described below)](https://github.com/ArcanePlugins/Treasury/wiki/Treasury's-Economy-API#currencies).
 
 All accounts are bound by an identifier, which is simply any text (`String`), e.g. `MiningCompanyBank` or `ValleyTown`.
 
@@ -33,7 +37,7 @@ There are two types of accounts, and two sub-systems of the Accounts system. Rea
 
 ### **Type: Player Accounts**
 
-[Player accounts](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/account/PlayerAccount.html) are owned by an individual player, which is assumed to have full control over all of their balances. These accounts are bound to the owning player's unique ID (UUID) of their Minecraft account.
+Player accounts are owned by an individual player, which is assumed to have full control over all of their balances. These accounts are bound to the owning player's unique ID (UUID) of their Minecraft account.
 
 Example usage:
 * Player `Notch` joins the server for the **first time**. "Welcome!"
@@ -46,21 +50,21 @@ Example usage:
 
 ### **Type: Non-Player Accounts**
 
-[Non-player accounts](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/account/NonPlayerAccount.html) are different to player accounts in that they are not bound to any player. Instead, they can hold a list of 'account members' (this sub-system is described below), each of which has their own 'account permissions' (this sub-system is also described below).
+Non-player accounts are different to player accounts in that they are not bound to any player. Instead, they can hold a list of 'account members' (this sub-system is described below), each of which has their own 'account permissions' (this sub-system is also described below).
 
 Our Non-Player Accounts contrast against Vault's Bank Accounts, as the latter requires an owning player and has no permissions functionality. We believe our system is better since there are many cases where an account is desired which is not bound to a specific player, such as a town/faction balance.
 
 ### **Sub-System: Account Members**
 
-[Account Members](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/account/Account.html#isMember-java.util.UUID-me.lokka30.treasury.api.economy.response.EconomySubscriber-) are players who have at least one Account Permission [(described below)](https://github.com/lokka30/Treasury/wiki/Treasury's-Economy-API#sub-system-account-permissions) with an associated account. For example, a village could have a non-player account named `VillageBank`, with `Notch` and `jeb_` as account members.
+Account Members are players who have at least one Account Permission [(described below)](https://github.com/ArcanePlugins/Treasury/wiki/Treasury's-Economy-API#sub-system-account-permissions) with an associated account. For example, a village could have a non-player account named `VillageBank`, with `Notch` and `jeb_` as account members.
 
 > 📜 **Note:** By design, as a default, Treasury limits Player Accounts to only having one member, being the Player associated with each account. This can be easily overriden by the Provider, although it is not recommended. We advise consumer plugins to avoid modifying account members on Player Accounts.
 
 ### **Sub-System: Account Permissions**
 
-Account Members can have one or more [Account Permissions](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/account/AccountPermission.html). These signal what each account member is allowed to do with the account. For example, an account member may have the [`BALANCE`](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/account/AccountPermission.html#BALANCE) permission (to view its balance) and the [`DEPOSIT`](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/account/AccountPermission.html#DEPOSIT) permission, but not the [`WITHDRAW`](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/economy/account/AccountPermission.html#WITHDRAW) permission.
+Account Members can have one or more Account Permissions. These signal what each account member is allowed to do with the account. For example, an account member may have the `BALANCE` permission (to view its balance) and the `DEPOSIT` permission, but not the `WITHDRAW` permission.
 
-Account permissions are handled with [`TriState`](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/common/misc/TriState.html) values, being [`TRUE`](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/common/misc/TriState.html#TRUE), [`FALSE`](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/common/misc/TriState.html#FALSE) or [`UNSPECIFIED`](https://jd.mrivanplays.com/treasury/api/me/lokka30/treasury/api/common/misc/TriState.html#UNSPECIFIED).
+Account permissions are handled with `TriState` values, being `TRUE`, `FALSE` or `UNSPECIFIED`.
 
 > 📜 **Note:** By design, as a default, Treasury limits Player Accounts to having the Player associated with each PlayerAccount to hold all available Account Permissions. This can be easily overriden by the Provider, although it is not recommended. We advise consumer plugins to avoid modifying account permissions on Player Accounts.
 
