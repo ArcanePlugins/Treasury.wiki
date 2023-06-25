@@ -1,4 +1,12 @@
-`This page is *incomplete* and is *invalid* as of Treasury v2.0.0.`
+`This page is incomplete and invalid as of Treasury v2.0.0.`
+
+***
+
+# :warning: This page has not been updated for Treasury v2 :warning:
+
+Whilst we're working on updating all the documentation to the new API, please [contact us](https://github.com/ArcanePlugins/Treasury/wiki/Contact-Treasury's-Support-Team) if you have any questions.
+
+***
 
 # **Description**
 The way of calling and listening to Treasury's Events (at the time of writing, Treasury Economy API's events and Treasury Service API's events) is Treasury's Events API. It needed to be created because we aim the whole Treasury API to be completely platform independent. It is inspired by Velocity's Events API but it has been radically changed in order to simplify the implementation and the usage.
