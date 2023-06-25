@@ -1,4 +1,6 @@
-`This page is *incomplete* and is *invalid* as of Treasury v2.0.0.`
+`This page is complete and valid as of Treasury v2.0.0.`
+
+***
 
 # List
 
