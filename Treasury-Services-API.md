@@ -1,4 +1,12 @@
-`This page is *incomplete* and is *invalid* as of Treasury v2.0.0.`
+`This page is incomplete and invalid as of Treasury v2.0.0.`
+
+***
+
+# :warning: This page has not been updated for Treasury v2 :warning:
+
+Whilst we're working on updating all the documentation to the new API, please [contact us](https://github.com/ArcanePlugins/Treasury/wiki/Contact-Treasury's-Support-Team) if you have any questions.
+
+***
 
 # **Description**
 The way of retrieving any of the other Treasury API's (at the date of writing, the Treasury Economy API) is the Treasury Service API. 
