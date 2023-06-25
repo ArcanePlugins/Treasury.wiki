@@ -23,7 +23,7 @@
 
 # For Plugin Developers
 
-* **[Quickstart!](https://github.com/ArcanePlugins/Treasury/wiki/Quickstart)**
+* **[Quickstart your plugin's Treasury integration!](https://github.com/ArcanePlugins/Treasury/wiki/Quickstart)**
 * **[API Dependency Guide (Maven/Gradle)](https://github.com/ArcanePlugins/Treasury/wiki/API-Dependency-Guide)**
 * **API-Specific Guides**
   * **[Economy API](https://github.com/ArcanePlugins/Treasury/wiki/Treasury's-Economy-API)**
