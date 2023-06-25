@@ -1,4 +1,4 @@
-This page is incomplete and valid as of Treasury v2.0.0.
+This page is `incomplete` and `valid` as of Treasury `v2.0.0`.
 
 ***
 
