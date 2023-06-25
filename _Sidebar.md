@@ -1,6 +1,8 @@
-###### Wiki Navigation
+# *Wiki Navigation*
 
-## General
+***
+
+# General Pages
 
 * **[Frequently Asked Questions](https://github.com/ArcanePlugins/Treasury/wiki/Frequently-Asked-Questions)**
 * **[Contact Us](https://github.com/ArcanePlugins/Treasury/wiki/Contact-Treasury's-Support-Team)**
