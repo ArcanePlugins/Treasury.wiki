@@ -1,7 +1,5 @@
 <div align="center">
 
-## 👋 Hey there! Treasury's Wiki is currently being rewritten for the soon-to-come update for Treasury version 2. If you have any questions about Treasury v1, please ask our team on Discord. Please note that the Wiki will contain information that does not pertain to the latest released version (Treasury v1.x).
-
 ![Treasury Logo](https://i.ibb.co/gPN6x5P/Treasury250.png)
 
 # Welcome to the Treasury Wiki!
