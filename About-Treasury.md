@@ -44,7 +44,7 @@ We aim to make Treasury run on different server software. Treasury can currently
 
 ## Improved Concurrency
 
-If you're using Vault with an economy plugin that needs to query a database, your server will freeze whilst it waits for the request to arrive. With Treasury, we use a specialized interface, the [EconomySubscriber](https://github.com/lokka30/Treasury/blob/master/api/src/main/java/me/lokka30/treasury/api/economy/response/EconomySubscriber.java), to significantly decrease the potential for a plugin to lock the main thread with an API call.
+If you're using Vault with an economy plugin that needs to query a database, your server will freeze whilst it waits for the request to arrive. With Treasury, we use CompletableFutures to make a plugin *purposely* try if it wanted to lock the main thread.
 
 ## Multi-Currency
 
