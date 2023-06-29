@@ -43,9 +43,7 @@ Once that's all done, you can learn how to implement what you're after below.
 <tr>
     <td><i>I want access to a powerful platform-independent events system</i></td>
 </tr>
-<tr>
-    <td><a href="https://github.com/ArcanePlugins/Treasury/wiki/Quickstart:-Treasury-Events"><b>Click to view guide</b></a></td>
-</tr>
+<tr><td><code>Apologies, this page is currently unavailable.</code></td></tr>
 </table>
 
 <table>
@@ -55,9 +53,7 @@ Once that's all done, you can learn how to implement what you're after below.
 <tr>
     <td><i>I want access to a powerful platform-independent service registry system</i></td>
 </tr>
-<tr>
-    <td><a href="https://github.com/ArcanePlugins/Treasury/wiki/Quickstart:-Treasury-Services"><b>Click to view guide</b></a></td>
-</tr>
+<tr><td><code>Apologies, this page is currently unavailable.</code></td></tr>
 </table>
 
 </div>
