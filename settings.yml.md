@@ -1,4 +1,10 @@
-`This page is *incomplete* and is *invalid* as of Treasury v2.0.0.`
+***
+
+# :warning: Warning - Archived Page :warning:
+
+This page has been archived. It is only applicable for Treasury v1 and its contents are **not valid as of Treasury v2**.
+
+***
 
 # Default `settings.yml` file
 
