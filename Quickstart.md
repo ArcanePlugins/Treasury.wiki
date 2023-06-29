@@ -1,4 +1,4 @@
-This page is complete and valid as of Treasury v2.0.0.
+`This page is complete and valid as of Treasury v2.0.0.`
 
 > So, you're a developer who's looking to integrate your plugin with Treasury? Fantastic - here's a quick-start guide to get you going!
 
