@@ -15,9 +15,6 @@
 * 👉 **[Installation](https://github.com/ArcanePlugins/Treasury/wiki/Installing-Treasury)**
 * **[Commands](https://github.com/ArcanePlugins/Treasury/wiki/Commands)**
 * **[Permissions](https://github.com/ArcanePlugins/Treasury/wiki/Permissions)**
-* *Configuration Files*
-  * **[settings.yml](https://github.com/ArcanePlugins/Treasury/wiki/settings.yml)**
-  * **[messages.yml](https://github.com/ArcanePlugins/Treasury/wiki/messages.yml)**
 * **[Placeholders](https://github.com/ArcanePlugins/Treasury/wiki/Treasury-Placeholders)**
 * **[Support the Project](https://github.com/ArcanePlugins/Treasury/wiki/Support-Treasury-Development)**
 
