@@ -23,3 +23,4 @@
 * [[https://github.com/sgdc3.png|width=15px]] [@sgdc3](https://github.com/sgdc3) `⚪️ hosting`
 * [[https://github.com/Sliman4.png|width=15px]] [@Sliman4](https://github.com/Sliman4) `🔵 code`
 * [[https://github.com/montlikadani.png|width=15px]] [@montlikadani](https://github.com/montlikadani) `🔵 code` `🟣 concepts`
+* [[https://github.com/A248.png|width=15px]] [@A248](https://github.com/A248) `🔵 code` `🟣 concepts`
