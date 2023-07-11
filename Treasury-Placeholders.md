@@ -5,8 +5,8 @@
 You can use the [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) plugin to make various values from the Treasury API display in holograms, chat messages, etc! :)
 
 **NEW** You are now able to use [MiniPlaceholders](https://hangar.papermc.io/MiniPlaceholders/MiniPlaceholders/) plugin instead of PlaceholderAPI. This plugin is available in multiple platforms, too. The placeholders are the same as for PlaceholderAPI, with one minor difference: the formatting ; an example:
- - The basic balance placeholder for Treasury in PlaceholderAPI is the following: %treasury_eco_balance% ;
- - in MiniPlaceholders, that placeholder would look like the following: <treasury_eco:balance>
+ - The basic balance placeholder for Treasury in PlaceholderAPI is the following: `%treasury_eco_balance%` ;
+ - in MiniPlaceholders, that placeholder would look like the following: `<treasury_eco:balance>`
 
 This is applied for all placeholders Treasury provides.
 
