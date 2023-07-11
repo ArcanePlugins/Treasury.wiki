@@ -4,7 +4,7 @@
 
 You can use the [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) plugin to make various values from the Treasury API display in holograms, chat messages, etc! :)
 
-** NEW ** You are now able to use [MiniPlaceholders](https://hangar.papermc.io/MiniPlaceholders/MiniPlaceholders/) plugin instead of PlaceholderAPI. This plugin is available in multiple platforms, too. The placeholders are the same as for PlaceholderAPI, with one minor difference: the formatting ; an example:
+**NEW** You are now able to use [MiniPlaceholders](https://hangar.papermc.io/MiniPlaceholders/MiniPlaceholders/) plugin instead of PlaceholderAPI. This plugin is available in multiple platforms, too. The placeholders are the same as for PlaceholderAPI, with one minor difference: the formatting ; an example:
  - The basic balance placeholder for Treasury in PlaceholderAPI is the following: %treasury_eco_balance% ;
  - in MiniPlaceholders, that placeholder would look like the following: <treasury_eco:balance>
 
@@ -20,6 +20,7 @@ In order to enable the baltop placeholders, please see below:
 > Treasury's PlaceholderAPI hook settings are in PlaceholderAPI's config.yml - enable baltop placeholders as shown below:
 >
 > ![PAPI config showcase](https://i.ibb.co/WnXpBqY/treasury.png)
+> 
 > Same settings for MiniPlaceholders are available in a special config file available in the directory where Treasury stores it's
 > settings, called `miniplaceholders-hook.yml`
 
