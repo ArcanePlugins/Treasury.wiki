@@ -21,7 +21,7 @@
   * [Ko-fi.com](https://ko-fi.com/lokka30)
 
 ### **[@MrIvanPlays](https://github.com/MrIvanPlays)**
-  * [PayPal](https://paypal.me/IvanMrIvanPlays) - for all kinds of donations
+  * [PayPal](https://paypal.me/IvanPekov) - for all kinds of donations
 
 ### **[@Jikoo](https://github.com/Jikoo)**
   * `(No links available.)`
