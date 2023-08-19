@@ -2,7 +2,7 @@ This page is `incomplete` and `valid` as of Treasury `v2.0.0`.
 
 ***
 
-So, you've got a plugin which directly controls the virtual economy of a server? Something along the lines of [Polyconomy](https://github.com/ArcanePlugins/Polyconomy/), [TheNewEconomy](https://github.com/TheNewEconomy/TNE-Bukkit), or [PlayerPoints](https://www.spigotmc.org/resources/playerpoints.80745/)?
+So, you've got a plugin which directly controls the virtual economy of a server? Something along the lines of [Polyconomy](https://github.com/ArcanePlugins/Polyconomy/), [TheNewEconomy](https://github.com/TheNewEconomy/EconomyCore), or [PlayerPoints](https://www.spigotmc.org/resources/playerpoints.80745/)?
 
 #### Not the page you were looking for? Perhaps your plugin was just an [Economy Consumer](https://github.com/ArcanePlugins/Treasury/wiki/Quickstart:-Economy-Consumer)? Otherwise, [click here to go back](https://github.com/ArcanePlugins/Treasury/wiki/Quickstart).
 
